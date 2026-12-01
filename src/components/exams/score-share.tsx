@@ -23,6 +23,14 @@ function cardCopy(examSlug: string) {
       level: "IELTS Academic Reading",
     };
   }
+  if (examSlug.includes("practitioner-simulator")) {
+    return {
+      title: "Practitioner Exam Simulator",
+      edition: "PRINCE2® 7TH EDITION PRACTITIONER",
+      passMark: "56% pass mark",
+      level: "PRINCE2 Practitioner",
+    };
+  }
   const practitioner = examSlug.includes("practitioner");
   return {
     title: practitioner

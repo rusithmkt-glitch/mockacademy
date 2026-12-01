@@ -4,6 +4,7 @@ import {
   FOUNDATION_MOCK_ID,
   IELTS_READING_MOCK_ID,
   PRACTITIONER_MOCK_ID,
+  PRACTITIONER_SIMULATOR_ID,
 } from "./exams/config";
 import { practitionerReferenceMaterials } from "./exams/practitioner-scenario";
 import { ieltsReadingPassages } from "./exams/ielts-reading-passages";
@@ -47,6 +48,25 @@ export const examSets: ExamSet[] = [
     level: "practitioner",
     totalMarks: 68,
     passMark: 38,
+    isOpenBook: true,
+    referenceMaterials: practitionerReferenceMaterials,
+  },
+  {
+    id: PRACTITIONER_SIMULATOR_ID,
+    slug: "prince2-7th-edition-practitioner-simulator",
+    title: "PRINCE2 7th Edition Practitioner Exam Simulator",
+    description:
+      "A fresh Practitioner paper every sitting: 56 questions drawn at random from a bank of 84 against the Fern & Flour scenario, open book, with 2 hours 30 on the clock and a 56% pass mark.",
+    questionCount: 56,
+    durationMinutes: 150,
+    format: "Multiple choice & matching · open book",
+    difficulty: "Full simulation",
+    topics: ["Principles in context", "Seven themes", "Seven processes"],
+    free: true,
+    maxAttempts: 10,
+    feedbackAttempts: 10,
+    certification: "PRINCE2",
+    level: "practitioner",
     isOpenBook: true,
     referenceMaterials: practitionerReferenceMaterials,
   },

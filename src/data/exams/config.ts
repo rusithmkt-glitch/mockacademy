@@ -4,10 +4,12 @@ import { foundationMockQuestions } from "./foundation-mock";
 import { practitionerMockQuestions } from "./practitioner-mock";
 import { simulatorPoolQuestions } from "./simulator-pool";
 import { ieltsReadingMockQuestions } from "./ielts-reading-mock";
+import { practitionerSimulatorQuestions } from "./practitioner-simulator-pool";
 
 export const FOUNDATION_MOCK_ID = "foundation-mock";
 export const PRACTITIONER_MOCK_ID = "practitioner-mock";
 export const EXAM_SIMULATOR_ID = "exam-simulator";
+export const PRACTITIONER_SIMULATOR_ID = "practitioner-simulator";
 export const IELTS_READING_MOCK_ID = "ielts-reading-mock";
 
 export const examConfigs: Record<string, ExamConfig> = {
@@ -43,6 +45,17 @@ export const examConfigs: Record<string, ExamConfig> = {
     selection: {
       mode: "random",
       poolQuestionIds: simulatorPoolQuestions.map((question) => question.id),
+    },
+    attemptPolicy: { formalFromAttempt: 11, scope: "per-exam" },
+  },
+  [PRACTITIONER_SIMULATOR_ID]: {
+    examId: PRACTITIONER_SIMULATOR_ID,
+    questionCount: 56,
+    durationMinutes: 150,
+    passMarkPercent: 56,
+    selection: {
+      mode: "random",
+      poolQuestionIds: practitionerSimulatorQuestions.map((question) => question.id),
     },
     attemptPolicy: { formalFromAttempt: 11, scope: "per-exam" },
   },

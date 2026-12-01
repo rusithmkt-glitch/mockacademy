@@ -1,6 +1,7 @@
 import { foundationMockQuestions } from "./foundation-mock";
 import { practitionerMockQuestions } from "./practitioner-mock";
 import { simulatorPoolQuestions } from "./simulator-pool";
+import { practitionerSimulatorQuestions } from "./practitioner-simulator-pool";
 import { ieltsReadingMockQuestions } from "./ielts-reading-mock";
 
 /**
@@ -12,6 +13,7 @@ export const examQuestionBank = [
   ...foundationMockQuestions,
   ...practitionerMockQuestions,
   ...simulatorPoolQuestions,
+  ...practitionerSimulatorQuestions,
   ...ieltsReadingMockQuestions,
 ];
 

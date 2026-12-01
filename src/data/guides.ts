@@ -330,6 +330,162 @@ export const guides: Guide[] = [
     primaryCta: { label: "Prepare for Foundation free", href: "/learning/prince2-foundation" },
     secondaryCta: { label: "Try a Foundation mock exam", href: "/mock-exams" },
   },
+  {
+    slug: "prince2-practitioner-exam-format-pass-mark",
+    title: "PRINCE2 Practitioner exam format and pass mark (7th edition)",
+    metaTitle: "PRINCE2 Practitioner Exam Format & Pass Mark (7th Ed)",
+    description:
+      "PRINCE2 7th edition Practitioner exam: 68 marks in 2 hours 30, pass at 38 marks (56%), open book. Scenario format, matching questions and how to prepare.",
+    intro: [
+      "The PRINCE2 Practitioner exam is a different animal from Foundation. Instead of asking what PRINCE2 says, it hands you a project and asks what you would do — and every question hangs off one long scenario you must actually read.",
+      "Here is the exact shape of the 7th edition paper, what open book really means, and where candidates lose marks.",
+    ],
+    sections: [
+      {
+        heading: "The paper at a glance",
+        paragraphs: [
+          "The Practitioner exam is a two-and-a-half-hour, open-book paper worth 68 marks. You need 38 marks — 56% — to pass. There is no negative marking, so every question deserves an answer, even a guessed one.",
+          "The paper is built around a single project scenario: a few pages describing an organisation, its project, the people involved and the trouble brewing. Every question refers back to it. The scenario is released with the paper, not before, so preparation means practising the skill of applying PRINCE2 to unfamiliar projects — not memorising one case study.",
+        ],
+        bullets: [
+          "68 marks total; 38 marks (56%) to pass.",
+          "2 hours 30 minutes on the clock.",
+          "Open book: the PRINCE2 7th edition manual is allowed — annotated, tabbed and ready.",
+          "Most items are worth one mark; matching sets are worth three (one mark per correct pairing).",
+          "Question styles include classic multiple choice, \"which two statements are correct?\" lists, and matching exercises that pair situations to documents, roles or responses.",
+        ],
+      },
+      {
+        heading: "What the questions actually test",
+        paragraphs: [
+          "Roughly half the marks sit in the seven themes — business case, organisation, quality, plans, risk, change and progress. Processes take around a quarter, principles-in-context the rest. The weighting tells you where to spend revision time.",
+          "Each question gives you a situation from the scenario and four options that all sound plausible. Usually two are clearly wrong to a prepared candidate, leaving a genuine choice between the PRINCE2-correct action and the tempting real-world shortcut. The exam rewards the method, not your instincts about how projects really run.",
+        ],
+      },
+      {
+        heading: "What open book really means",
+        paragraphs: [
+          "Open book is a trap for the unprepared. There is no time to leaf through the manual hunting for answers — around two minutes per mark at best. The manual helps only if you already know roughly where the answer lives and have tabbed your way there.",
+          "Before exam day, build a navigation system in your manual: tabs for each theme and process, a one-page summary of roles, and notes on the management products. In the exam, use it to confirm, not to discover.",
+        ],
+        bullets: [
+          "Practise with the manual open so you learn its layout under time pressure.",
+          "Tab the themes, the processes and the appendix on products.",
+          "If a lookup will take more than a minute, guess, flag and move on.",
+        ],
+      },
+      {
+        heading: "Where candidates lose marks",
+        paragraphs: [
+          "The most common failure pattern is answering from memory of Foundation definitions instead of reading the question in front of you. Practitioner questions turn on small details — who is asking, at which stage boundary, within whose tolerance — and the scenario changes what \"correct\" means.",
+          "The second pattern is time. Candidates who read the scenario once, slowly, at the start leave themselves short. Read it once properly, note who is who, then refer back per question. The scenario stays beside you throughout, so skim to orient, then let the questions guide your re-reading.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is the pass mark for PRINCE2 Practitioner?",
+        answer:
+          "38 marks out of 68 — 56%. There is no negative marking, so answer every question even if you are guessing.",
+      },
+      {
+        question: "Can I take the manual into the exam?",
+        answer:
+          "Yes. The paper is open book: the PRINCE2 7th edition manual is permitted. Annotate and tab it beforehand — you will not have time to browse it cold in the exam.",
+      },
+      {
+        question: "Do I need Foundation first?",
+        answer:
+          "Yes. You must hold PRINCE2 Foundation, or another qualification PeopleCert accepts as equivalent, before sitting Practitioner.",
+      },
+      {
+        question: "How is Practitioner different from Foundation?",
+        answer:
+          "Foundation tests whether you know the method; Practitioner tests whether you can apply it to a project scenario. Foundation is closed book and recall-heavy; Practitioner is open book, longer, and judgement-heavy.",
+      },
+    ],
+    updated: "2026-12-01",
+    primaryCta: { label: "Sit a free Practitioner paper", href: "/mock-exams/prince2-7th-edition-practitioner-mock" },
+    secondaryCta: { label: "Study the Practitioner course", href: "/learning/prince2-practitioner" },
+  },
+  {
+    slug: "how-to-pass-prince2-practitioner",
+    title: "How to pass PRINCE2 Practitioner: a four-week study plan",
+    metaTitle: "How to Pass PRINCE2 Practitioner — 4-Week Plan",
+    description:
+      "A practical four-week plan to pass PRINCE2 7th edition Practitioner: manual setup, scenario practice, theme-by-theme drilling and timed open-book simulations.",
+    intro: [
+      "Passing Foundation proves you can remember PRINCE2. Passing Practitioner proves you can use it — under time pressure, with a scenario you have never seen, and four plausible options competing for your tick.",
+      "The good news: Practitioner rewards preparation more than talent. This four-week plan assumes you already hold Foundation (or are close to sitting it) and can study about an hour on weekdays plus a longer weekend session.",
+    ],
+    sections: [
+      {
+        heading: "Week 1 — set up your manual and relearn the shape",
+        paragraphs: [
+          "Start with the tool you will carry into the exam. Tab your PRINCE2 7th edition manual by theme and process, mark the pages for each management product, and write a one-page map of the project board roles. Every minute this saves you in the exam is a minute of thinking time.",
+          "Then rebuild your mental framework at Practitioner depth: for each theme, be able to say what it must produce on a real project, who owns it, and how it interacts with the others. Foundation-level definitions are no longer enough — the paper tests relationships, not recall.",
+        ],
+        bullets: [
+          "Tab the manual: seven themes, seven processes, products appendix.",
+          "For each theme, write three sentences on what it produces and who owns it.",
+          "Sit one Practitioner mock cold to baseline yourself — expect it to feel slow.",
+        ],
+      },
+      {
+        heading: "Week 2 — the themes, with scenario practice",
+        paragraphs: [
+          "The seven themes carry roughly half the marks, so this is the week that matters most. Take them in pairs: business case and organisation on one day, quality and plans on another, risk and change next, progress to finish.",
+          "After each pair, practise scenario questions on exactly that material. The point is not the score — it is noticing how the questions twist theme knowledge into decisions: who approves, what triggers escalation, which document records this. Keep a list of every question you got wrong and why.",
+        ],
+      },
+      {
+        heading: "Week 3 — processes, matching sets and weak spots",
+        paragraphs: [
+          "Cover the seven processes with the same method, paying attention to the decision points that belong to the board: authorising initiation, authorising each stage, handling exceptions, and closure. Practitioner loves asking who decides what, and at which moment.",
+          "Spend dedicated time on matching questions. They are the highest-value items on the paper — three marks each — and they punish half-knowledge, since a stem you leave unpaired is a mark you cannot recover. Practise reading all stems before committing to any single pairing, because options are consumed as you go.",
+          "End the week by working through your wrong-answer list. Every item on it is a mark the exam will try to take from you again.",
+        ],
+      },
+      {
+        heading: "Week 4 — timed simulations, open book",
+        paragraphs: [
+          "Now rehearse the real thing. Sit full-length papers under exam conditions: 2 hours 30, manual open, no phone, one sitting. Random-draw simulators are ideal here because a fresh paper every time is exactly what exam day will feel like — you cannot coast on memory of a previous sitting.",
+          "Between attempts, review every wrong answer with the scenario in front of you and ask what you misread: the question, the situation, or the options. Most late-stage improvement comes from reading accuracy, not new knowledge.",
+          "Aim to score comfortably above 56% on fresh papers before you book confidence into your exam slot — around 65% or better leaves room for a bad question or a slow patch.",
+        ],
+        bullets: [
+          "At least two full timed simulations in the final week.",
+          "Practise the read-the-scenario-once method: one proper read, then refer back per question.",
+          "Stop new material two days out; review your tabs and your wrong-answer list only.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "How long should I leave between Foundation and Practitioner?",
+        answer:
+          "Most candidates sit Practitioner within a few months of Foundation, while the method is still fresh. If more than a year has passed, budget an extra week to rebuild the framework before starting scenario practice.",
+      },
+      {
+        question: "Can I pass Practitioner without the manual?",
+        answer:
+          "The exam is open book, and candidates who skip the manual give up a real advantage — but the manual only helps if you can navigate it fast. An unprepared candidate with a pristine manual usually runs out of time.",
+      },
+      {
+        question: "What score should I aim for in practice?",
+        answer:
+          "Target around 65% on fresh scenario papers. The pass mark is 56% (38 of 68), and a practice buffer absorbs exam-day nerves and one or two questions that read awkwardly under pressure.",
+      },
+      {
+        question: "What happens if I fail?",
+        answer:
+          "You can retake the exam; PeopleCert sets the retake rules and waiting periods, so check the current position with them. Your preparation gap usually shows up in the topic breakdown of your score, which tells you what to fix before the next attempt.",
+      },
+    ],
+    updated: "2026-12-01",
+    primaryCta: { label: "Practise with the simulator", href: "/mock-exams/prince2-7th-edition-practitioner-simulator" },
+    secondaryCta: { label: "Study the Practitioner course", href: "/learning/prince2-practitioner" },
+  },
 ];
 
 export const guideBySlug = new Map(guides.map((guide) => [guide.slug, guide]));
