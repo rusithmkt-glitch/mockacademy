@@ -64,37 +64,34 @@ const EXAM_COLUMNS =
 
 export async function listPublishedExams(): Promise<ExamSummary[]> {
   if (!isSupabaseConfigured()) return [];
-  try {
-    const supabase = await createSupabaseServerClient();
-    const { data, error } = await supabase
-      .from("exam_sets")
-      .select(EXAM_COLUMNS)
-      .eq("is_published", true)
-      .order("created_at", { ascending: true });
+  const supabase = await createSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("exam_sets")
+    .select(EXAM_COLUMNS)
+    .eq("is_published", true)
+    .order("created_at", { ascending: true });
 
-    if (error || !data) return [];
-    return (data as ExamRow[]).map(toExamSummary);
-  } catch {
-    return [];
-  }
+  // An outage must fail loudly: returning [] renders an empty catalogue that
+  // the edge cache then pins as if it were real content.
+  if (error) throw new Error(`exam_sets list: ${error.message}`);
+  return (data ?? []).map((row) => toExamSummary(row as ExamRow));
 }
 
 export async function getExamBySlug(slug: string): Promise<ExamSummary | null> {
   if (!isSupabaseConfigured()) return null;
-  try {
-    const supabase = await createSupabaseServerClient();
-    const { data, error } = await supabase
-      .from("exam_sets")
-      .select(EXAM_COLUMNS)
-      .eq("slug", slug)
-      .eq("is_published", true)
-      .maybeSingle();
+  const supabase = await createSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("exam_sets")
+    .select(EXAM_COLUMNS)
+    .eq("slug", slug)
+    .eq("is_published", true)
+    .maybeSingle();
 
-    if (error || !data) return null;
-    return toExamSummary(data as ExamRow);
-  } catch {
-    return null;
-  }
+  // A query error is an outage (loud 500, not cached); a missing row is a
+  // genuine 404. Swallowing the difference let a paused database freeze 404
+  // pages in the edge cache.
+  if (error) throw new Error(`exam_sets slug=${slug}: ${error.message}`);
+  return data ? toExamSummary(data as ExamRow) : null;
 }
 
 export async function getExamPageState(
