@@ -41,7 +41,7 @@ export const instant = false;
 export const metadata: Metadata = {
   title: "Free PRINCE2 Foundation and Practitioner learning",
   description:
-    "Study the complete PRINCE2 7th edition syllabus for free: 13 Foundation modules and a full Practitioner course, with illustrated sessions and knowledge checks.",
+    "Study PRINCE2 7th edition and PRINCE2 Agile for free: Foundation and Practitioner courses for both, with illustrated sessions, knowledge checks and mock exams.",
 };
 
 function CoursePickerPanel({

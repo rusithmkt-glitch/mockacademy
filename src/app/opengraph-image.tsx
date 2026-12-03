@@ -124,7 +124,7 @@ export default async function Image() {
             Free mock exams and illustrated lessons.
           </div>
           <div style={{ display: "flex", gap: 14, marginTop: 28 }}>
-            {["60-question papers", "66 illustrated sessions", "£0 forever"].map((chip) => (
+            {["Exam-realistic papers", "Illustrated sessions", "£0 forever"].map((chip) => (
               <div
                 key={chip}
                 style={{

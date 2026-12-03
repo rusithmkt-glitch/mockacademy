@@ -16,7 +16,7 @@ const content = {
     description:
       "Everything you need to prepare for PRINCE2 Foundation, without a subscription or a sales call.",
     points: [
-      "66 illustrated sessions across 13 modules",
+      "Illustrated sessions across four free courses",
       "A free mock exam and a random exam simulator",
       "A single syllabus that tracks your progress",
     ],

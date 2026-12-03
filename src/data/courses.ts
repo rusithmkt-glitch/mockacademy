@@ -1,8 +1,12 @@
 import type { Course } from "./types";
 import { prince2Foundation } from "./prince2-foundation";
 import { prince2Practitioner } from "./prince2-practitioner";
+import { prince2AgileFoundation } from "./prince2-agile-foundation";
+import { prince2AgilePractitioner } from "./prince2-agile-practitioner";
 import { examTopicModules } from "./exams/build";
 import { practitionerTopicModules } from "./exams/practitioner-mock";
+import { agileFoundationTopicModules } from "./exams/agile-foundation-mock";
+import { agilePractitionerTopicModules } from "./exams/agile-practitioner-mock";
 
 export interface RegistryCourse {
   course: Course;
@@ -23,6 +27,14 @@ export const courses: Record<string, RegistryCourse> = {
   "prince2-practitioner": {
     course: prince2Practitioner,
     topicModules: { ...practitionerTopicModules },
+  },
+  "prince2-agile-foundation": {
+    course: prince2AgileFoundation,
+    topicModules: { ...agileFoundationTopicModules },
+  },
+  "prince2-agile-practitioner": {
+    course: prince2AgilePractitioner,
+    topicModules: { ...agilePractitionerTopicModules },
   },
 };
 

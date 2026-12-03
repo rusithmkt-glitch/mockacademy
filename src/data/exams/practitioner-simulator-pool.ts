@@ -654,21 +654,21 @@ mc(
 
 match(
   "Theme: Change",
-  "Classify each event as a change request or an issue.",
+  "Classify each event as a change request, an issue or a risk.",
   [
     "Northgate asks for 1,600 loaves a week instead of 1,200",
     "Trial-bake batch fails chiller calibration",
-    "Fern formally requests a shelf-life label not in the product description",
+    "The chiller supplier warns that delivery may slip by a week",
   ],
   [
     "Change request",
     "Issue",
-    "Change request",
-    "Issue",
-    "Neither — it is a risk",
+    "Risk",
+    "Lesson",
+    "Exception report",
   ],
   [0, 1, 2],
-  "Proposed baseline alterations (volume, new label) are change requests; a realised fault is an issue. None is merely uncertain, so none stays a risk.",
+  "A proposed alteration to an agreed baseline is a change request; an event that has already happened and needs a response is an issue; an uncertain future event that would matter if it occurred is a risk. Lessons and exception reports are records and escalations, not classifications of events.",
 );
 
 // ---------------------------------------------------------------------------

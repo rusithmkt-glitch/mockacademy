@@ -23,6 +23,22 @@ function cardCopy(examSlug: string) {
       level: "IELTS Academic Reading",
     };
   }
+  if (examSlug.includes("agile-practitioner")) {
+    return {
+      title: "PRINCE2 Agile Practitioner Mock Exam",
+      edition: "PRINCE2® AGILE PRACTITIONER",
+      passMark: "30-mark pass mark",
+      level: "PRINCE2 Agile Practitioner",
+    };
+  }
+  if (examSlug.includes("agile")) {
+    return {
+      title: "PRINCE2 Agile Foundation Mock Exam",
+      edition: "PRINCE2® AGILE FOUNDATION",
+      passMark: "24-mark pass mark",
+      level: "PRINCE2 Agile Foundation",
+    };
+  }
   if (examSlug.includes("practitioner-simulator")) {
     return {
       title: "Practitioner Exam Simulator",

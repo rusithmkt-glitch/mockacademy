@@ -1,5 +1,7 @@
 import type { ExamSet } from "./types";
 import {
+  AGILE_FOUNDATION_MOCK_ID,
+  AGILE_PRACTITIONER_MOCK_ID,
   EXAM_SIMULATOR_ID,
   FOUNDATION_MOCK_ID,
   IELTS_READING_MOCK_ID,
@@ -7,6 +9,7 @@ import {
   PRACTITIONER_SIMULATOR_ID,
 } from "./exams/config";
 import { practitionerReferenceMaterials } from "./exams/practitioner-scenario";
+import { agilePractitionerReferenceMaterials } from "./exams/agile-practitioner-scenario";
 import { ieltsReadingPassages } from "./exams/ielts-reading-passages";
 
 const elements = ["Principles", "People", "Practices", "Processes", "Project context"];
@@ -69,6 +72,57 @@ export const examSets: ExamSet[] = [
     level: "practitioner",
     isOpenBook: true,
     referenceMaterials: practitionerReferenceMaterials,
+  },
+  {
+    id: AGILE_FOUNDATION_MOCK_ID,
+    slug: "prince2-agile-foundation-mock",
+    title: "PRINCE2 Agile Foundation Mock Exam",
+    description:
+      "A 40-question paper drawn from our 50-item bank across the whole PRINCE2 Agile syllabus — the manifesto and Cynefin, Scrum, Kanban and Lean, the blend with PRINCE2 and the focus areas. Mirrors the real paper: 40 multiple-choice questions, 60 minutes, closed book, pass with 24.",
+    questionCount: 40,
+    durationMinutes: 60,
+    format: "Multiple choice · closed book",
+    difficulty: "Full simulation",
+    topics: [
+      "Agile concepts",
+      "Frameworks",
+      "Behaviours and techniques",
+      "Blending",
+      "Focus areas",
+    ],
+    free: true,
+    maxAttempts: 3,
+    feedbackAttempts: 2,
+    certification: "PRINCE2 Agile",
+    level: "foundation",
+    totalMarks: 40,
+    passMark: 24,
+  },
+  {
+    id: AGILE_PRACTITIONER_MOCK_ID,
+    slug: "prince2-agile-practitioner-mock",
+    title: "PRINCE2 Agile Practitioner Mock Exam",
+    description:
+      "50 objective-test questions in 2 hours 30 against the Digital Shopfront scenario, open book like the real paper: capacity arithmetic, authority calls and trade-offs across the blended themes and processes. Pass with 30 marks.",
+    questionCount: 50,
+    durationMinutes: 150,
+    format: "Multiple choice & multiple response · open book",
+    difficulty: "Full simulation",
+    topics: [
+      "Behaviours in context",
+      "Themes in an agile context",
+      "Requirements and metrics",
+      "Processes in agile",
+    ],
+    free: true,
+    maxAttempts: 3,
+    feedbackAttempts: 2,
+    certification: "PRINCE2 Agile",
+    level: "practitioner",
+    totalMarks: 50,
+    passMark: 30,
+    isOpenBook: true,
+    referenceMaterials: agilePractitionerReferenceMaterials,
   },
   {
     id: EXAM_SIMULATOR_ID,

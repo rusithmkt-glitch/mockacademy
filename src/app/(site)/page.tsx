@@ -368,9 +368,10 @@ export default function HomePage() {
                 Lessons that make the method click.
               </h2>
               <p className="mt-4 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground">
-                Sixty-six short sessions take you from the seven principles
-                to project closure. Each one explains the idea in plain English,
-                shows it in context and ends with a quick knowledge check.
+                Four free courses and over a hundred short sessions take you
+                from the seven principles to agile delivery. Each one explains
+                the idea in plain English, shows it in context and ends with a
+                quick knowledge check.
               </p>
               <ul className="mt-7 space-y-3.5">
                 {[
