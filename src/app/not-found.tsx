@@ -5,11 +5,12 @@ import { SiteHeader } from "@/components/site-header";
 import { PageMotion } from "@/components/motion/page-motion";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
+import { getHeaderNav } from "@/data/nav-catalog";
 
 export default function NotFound() {
   return (
     <>
-      <SiteHeader />
+      <SiteHeader nav={getHeaderNav()} />
       <main id="main" className="flex-1">
         <PageMotion />
         <div className="shell flex min-h-[calc(100dvh-4rem)] items-center py-16">

@@ -2,6 +2,7 @@ import { connection } from "next/server";
 import { SiteHeader } from "@/components/site-header";
 import { ScrollEffects } from "@/components/motion/scroll-effects";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
+import { getHeaderNav } from "@/data/nav-catalog";
 import { getViewer } from "@/lib/auth/session";
 
 // The header reflects the signed-in student on every page, so the public shell
@@ -29,7 +30,7 @@ export default async function SiteLayout({
       >
         Skip to content
       </a>
-      <SiteHeader viewer={viewer} />
+      <SiteHeader viewer={viewer} nav={getHeaderNav()} />
       {children}
     </>
   );
