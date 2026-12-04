@@ -125,7 +125,14 @@ function NavDropdown({
         {item.label}
         <ChevronDown ref={chevronRef} className="size-3.5" aria-hidden="true" />
       </Link>
-      <div className="absolute left-0 top-full z-50 pt-2.5">
+      {/* The wrapper keeps its layout box while the panel is hidden, so it
+          must not catch the pointer until the panel is actually open. */}
+      <div
+        className={cn(
+          "absolute left-0 top-full z-50 pt-2.5",
+          open ? "pointer-events-auto" : "pointer-events-none",
+        )}
+      >
         <div
           ref={panelRef}
           style={{ visibility: "hidden" }}
