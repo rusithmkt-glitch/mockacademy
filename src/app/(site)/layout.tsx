@@ -1,5 +1,6 @@
 import { connection } from "next/server";
 import { SiteHeader } from "@/components/site-header";
+import { FestiveRibbon, FestiveSnow } from "@/components/motion/festive";
 import { ScrollEffects } from "@/components/motion/scroll-effects";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
 import { getHeaderNav } from "@/data/nav-catalog";
@@ -24,6 +25,8 @@ export default async function SiteLayout({
       <div className="scroll-progress" data-scroll-progress aria-hidden="true" />
       <SmoothScroll />
       <ScrollEffects />
+      <FestiveSnow />
+      <FestiveRibbon />
       <a
         href="#main"
         className="sr-only z-[60] rounded-full bg-navy px-4 py-2 text-sm font-medium text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"

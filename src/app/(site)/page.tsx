@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { SiteFooter } from "@/components/site-footer";
 import { PageMotion } from "@/components/motion/page-motion";
+import { FestiveBadge, FestiveGarland } from "@/components/motion/festive";
 import { CtaBand } from "@/components/cta-band";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
@@ -136,6 +137,7 @@ export default function HomePage() {
         <PageMotion />
         {/* Hero */}
         <section className="relative overflow-hidden">
+          <FestiveGarland />
           <div
             aria-hidden="true"
             data-parallax="0.05"
@@ -153,7 +155,7 @@ export default function HomePage() {
 
           <div className="shell grid items-center gap-14 pb-14 pt-12 sm:pt-16 lg:grid-cols-[1.02fr_0.98fr] lg:gap-10 lg:pb-24 lg:pt-20">
             <div>
-              <div data-hero-item>
+              <div data-hero-item className="flex flex-wrap items-center gap-2">
                 <Badge
                   tone="lavender"
                   className="px-3.5 py-1.5 text-[0.66rem] uppercase tracking-[0.14em]"
@@ -161,6 +163,7 @@ export default function HomePage() {
                   <span className="size-1.5 rounded-full bg-plum" />
                   Free PRINCE2® Foundation preparation
                 </Badge>
+                <FestiveBadge />
               </div>
               <h1
                 data-hero-item
