@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
+import gsap from "gsap";
 import {
   ArrowUpRight,
   Award,
@@ -151,72 +152,145 @@ function ExamTile({ exam, index }: { exam: ExamSummary; index: number }) {
   );
 }
 
+function sortExams(exams: ExamSummary[]) {
+  return [...exams].sort(
+    (a, b) =>
+      levelWeight(a.level) - levelWeight(b.level) ||
+      a.certification.localeCompare(b.certification) ||
+      a.title.localeCompare(b.title),
+  );
+}
+
+function joinList(values: string[]) {
+  if (values.length <= 1) return values.join("");
+  if (values.length === 2) return `${values[0]} and ${values[1]}`;
+  return `${values.slice(0, -1).join(", ")} and ${values[values.length - 1]}`;
+}
+
+function capitaliseList(values: string[]) {
+  return joinList(values.map(capitalise));
+}
+
 export function ExamLibrary({ exams }: { exams: ExamSummary[] }) {
-  const sections = useMemo(() => {
-    const map = new Map<string, { title: string; exams: ExamSummary[] }>();
+  const categories = useMemo(() => {
+    const map = new Map<string, ExamSummary[]>();
     for (const exam of exams) {
-      const title = `${exam.certification} ${capitalise(exam.level)}`;
-      const section = map.get(title);
-      if (section) {
-        section.exams.push(exam);
+      const list = map.get(exam.certification);
+      if (list) {
+        list.push(exam);
       } else {
-        map.set(title, { title, exams: [exam] });
+        map.set(exam.certification, [exam]);
       }
     }
-    return [...map.values()].sort(
-      (a, b) =>
-        levelWeight(a.exams[0]?.level ?? "") -
-          levelWeight(b.exams[0]?.level ?? "") ||
-        a.title.localeCompare(b.title),
-    );
+    return [...map.entries()]
+      .map(([certification, list]) => ({
+        certification,
+        exams: sortExams(list),
+      }))
+      .sort(
+        (a, b) =>
+          levelWeight(a.exams[0]?.level ?? "") -
+            levelWeight(b.exams[0]?.level ?? "") ||
+          a.certification.localeCompare(b.certification),
+      );
   }, [exams]);
 
-  const showHeadings = sections.length > 1;
+  const [active, setActive] = useState("all");
+  const gridRef = useRef<HTMLDivElement>(null);
+  const mounted = useRef(false);
+
+  const showTabs = categories.length > 1;
+  const shown = useMemo(() => {
+    if (!showTabs || active === "all") return sortExams(exams);
+    return (
+      categories.find((category) => category.certification === active)?.exams ??
+      sortExams(exams)
+    );
+  }, [active, categories, exams, showTabs]);
+
+  useEffect(() => {
+    if (!mounted.current) {
+      mounted.current = true;
+      return;
+    }
+    const grid = gridRef.current;
+    if (!grid) return;
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (reduceMotion) {
+      gsap.set(grid, { autoAlpha: 1, y: 0 });
+    } else {
+      gsap.fromTo(
+        grid,
+        { autoAlpha: 0, y: 12 },
+        { autoAlpha: 1, y: 0, duration: 0.3, ease: "power2.out" },
+      );
+    }
+  }, [active]);
+
+  const levels = [...new Set(shown.map((exam) => exam.level))];
+  const heading =
+    !showTabs || active === "all"
+      ? "Every free paper"
+      : `${active} papers`;
 
   return (
-    <div className={cn("mt-9", showHeadings ? "space-y-14" : "")}>
-      {sections.map((section, sectionIndex) => (
-        <section key={section.title} aria-labelledby={`library-${sectionIndex}`}>
-          {showHeadings ? (
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2
-                id={`library-${sectionIndex}`}
-                className="font-heading text-[1.3rem] text-foreground"
+    <div className="mt-9">
+      {showTabs ? (
+        <div
+          aria-label="Exam categories"
+          className="flex flex-wrap items-center justify-center gap-2"
+        >
+          {[{ key: "all", label: "All papers" }, ...categories.map((category) => ({
+            key: category.certification,
+            label: category.certification,
+          }))].map((tab) => {
+            const selected = active === tab.key;
+            return (
+              <button
+                key={tab.key}
+                type="button"
+                aria-pressed={selected}
+                onClick={() => setActive(tab.key)}
+                className={cn(
+                  "rounded-xl border px-4 py-2 text-[0.8rem] font-semibold transition-colors",
+                  selected
+                    ? "border-navy bg-navy text-white shadow-soft"
+                    : "border-border bg-card text-foreground/70 hover:border-navy/30 hover:text-foreground",
+                )}
               >
-                {section.title} papers
-              </h2>
-              <p className="text-[0.72rem] text-muted-foreground">
-                {section.exams.length} free
-                {section.exams.length === 1 ? " paper" : " papers"} ·{" "}
-                {(() => {
-                  const first = section.exams[0];
-                  const binding = first?.isOpenBook ? "open book" : "closed book";
-                  const marks =
-                    first && first.totalMarks !== first.questionCount
-                      ? "weighted marks"
-                      : "one mark each";
-                  return `${binding}, ${marks}`;
-                })()}
-              </p>
-            </div>
-          ) : null}
+                {tab.label}
+              </button>
+            );
+          })}
+        </div>
+      ) : null}
 
-          <div
-            data-reveal
-            className={cn(
-              showHeadings ? "mt-5" : "",
-              "grid items-stretch gap-5 sm:grid-cols-2",
-              section.exams.length > 2
-                ? "lg:grid-cols-3"
-                : !showHeadings && "mx-auto max-w-4xl",
-            )}
-          >
-            {section.exams.map((exam, index) => (
-              <ExamTile key={exam.id} exam={exam} index={index} />
-            ))}
-          </div>
-        </section>
-      ))}
+      <div className="mt-8 flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="font-heading text-[1.3rem] text-foreground">
+          {heading}
+        </h2>
+        <p className="text-[0.72rem] text-muted-foreground">
+          {shown.length} free{shown.length === 1 ? " paper" : " papers"}
+          {levels.length ? ` · ${capitaliseList(levels)}` : ""} ·{" "}
+          {shown.some((exam) => exam.isOpenBook)
+            ? shown.some((exam) => !exam.isOpenBook)
+              ? "open and closed book"
+              : "open book"
+            : "closed book"}
+        </p>
+      </div>
+
+      <div
+        ref={gridRef}
+        data-reveal
+        className="mt-5 grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3"
+      >
+        {shown.map((exam, index) => (
+          <ExamTile key={exam.id} exam={exam} index={index} />
+        ))}
+      </div>
     </div>
   );
 }
