@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# exam research agent workspace (drafts and reports stay local, never committed)
+/exam-agent/drafts/
+/exam-agent/reports/

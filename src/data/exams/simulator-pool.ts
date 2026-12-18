@@ -1181,7 +1181,7 @@ mc(
   "The end project report reviews how the project performed against its targets and the business case, and includes lessons.",
 );
 
-// Tailoring (4)
+// Tailoring (11)
 mc(
   "Tailoring",
   "Who approves the tailoring proposed by the project manager?",
@@ -1221,6 +1221,84 @@ mc(
     "PRINCE2 dictates the agile techniques the team must use",
   ],
   "PRINCE2 provides the direction, management and control, while agile methods shape how the team delivers. The principles still apply.",
+);
+mc(
+  "Tailoring",
+  "The York shop project is a standalone project — it is not part of a programme or portfolio. What can act as its business layer?",
+  "Corporate management, or the operational side of Fern & Flour",
+  [
+    "The project board, because it directs the project",
+    "The senior supplier, because it holds the supply contracts",
+    "Nothing — a business layer only exists above programmes",
+  ],
+  "Every project is commissioned from somewhere above it. When there is no programme or portfolio, corporate management or operations takes on the business-layer duties, such as setting project tolerances and owning the strategic context. The project board is the directing layer, not the business layer, and a standalone project still has one.",
+);
+mc(
+  "Tailoring",
+  "Sam is deciding which management products the York project will use. Which statement about tailoring management products is correct?",
+  "Products may be combined or simplified, as long as their purpose and content are met",
+  [
+    "PRINCE2 7th edition fixes a list of products that must never change",
+    "Products must keep their official names, so reviewers can find them",
+    "Only the business layer may decide which products are used",
+  ],
+  "PRINCE2 cares about the information each product holds, not its format or name — products can be merged, simplified or kept in tools rather than documents. What cannot be lost is the purpose and content behind them. The project manager proposes these tailoring decisions and the project board approves them; they are not reserved for the business layer.",
+);
+mc(
+  "Tailoring",
+  "The York counter fit-out will be delivered in iterative cycles, each designing, building and testing part of the shop. Which statement about stages is correct?",
+  "Technical stages do not have to line up with management stages, which are the project board's control points",
+  [
+    "Each delivery cycle must be authorised as its own management stage",
+    "Management stages are replaced by technical stages when delivery is iterative",
+    "The project board must authorise the start of every technical stage",
+  ],
+  "Management stages exist to give the board control: each is planned, monitored and authorised as a unit. Technical stages describe how the specialist work is delivered, and several may sit inside one management stage. Forcing the two to match, or asking the board to authorise every delivery cycle, would add exactly the overhead tailoring is meant to remove.",
+);
+mc(
+  "Tailoring",
+  "When is tailoring of PRINCE2 first considered on a project?",
+  "During starting up a project, when the delivery approach and project management team are designed",
+  [
+    "At the first stage boundary, once actual progress is known",
+    "Only during initiation, when the PID is produced",
+    "After the project board has authorised initiation, so start-up is not delayed",
+  ],
+  "The starting up a project process shapes the project: the delivery approach, the project management team and the plans for initiation are all tailoring choices. Those choices are then refined and recorded in the PID during initiation, and reviewed at each stage boundary. Leaving tailoring until later would mean setting the project up with a method nobody had chosen.",
+);
+mc(
+  "Tailoring",
+  "Fern & Flour's directors ask whether the seven principles can be dropped for the small York project to keep it light. What is the correct answer?",
+  "No — tailoring adapts roles, products and processes, but all seven principles always apply",
+  [
+    "Yes — any principle can be removed if the project board approves",
+    "Yes — the principles apply only to large, high-risk projects",
+    "No — the principles apply only during initiation and closure",
+  ],
+  "The principles are the foundation of the method: every PRINCE2 project applies all seven, whatever its size or risk. Tailoring scales how they are put into practice — through roles, management products, processes and approaches — never whether they apply. A project board can approve a lighter method, but it cannot set a principle aside.",
+);
+two(
+  "Tailoring",
+  "Which two statements about tailoring are correct?",
+  [
+    "Tailoring includes choosing the delivery approach and which management products to use",
+    "Tailoring decisions are made once and must not change after the PID is approved",
+    "The project context, such as sector, scale and organisational culture, shapes how the method is tailored",
+    "The project board, rather than the project manager, designs the tailored approach",
+  ],
+  [1, 3],
+  "The project manager designs the tailored approach — delivery approach, products, roles and processes — in response to the project's context, and the board approves it. Statement 2 is wrong because tailoring is reviewed at each stage boundary as the project changes. Statement 4 reverses who does the design work.",
+);
+mc(
+  "Tailoring",
+  "The York project is small, has a single supplier and involves low-risk fitting work. Which tailoring decision is appropriate?",
+  "Combine some management products and simplify reporting, while keeping board authorisation at each stage boundary",
+  [
+    "Drop the business case, because the sums involved are small",
+    "Remove independent project assurance, because there is only one supplier",
+    "Replace the stage boundaries with a single final review at handover",
+  ],
+  "Proportionate tailoring simplifies documents, reporting and cadence, but never removes a control. The business case keeps the project justified, project assurance keeps independent challenge for the board, and stage boundaries keep the board's commitment points. Removing any of them is not tailoring — it breaks the method.",
 );
 
 export const simulatorPoolQuestions = questions;

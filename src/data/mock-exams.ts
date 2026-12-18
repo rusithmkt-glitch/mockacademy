@@ -129,7 +129,7 @@ export const examSets: ExamSet[] = [
     slug: "prince2-foundation-exam-simulator",
     title: "PRINCE2 Foundation Exam Simulator",
     description:
-      "As close to exam day as practice gets: 60 questions drawn at random from a bank of 120, with 60 minutes on the clock and a 60% pass mark. Every attempt is a new paper.",
+      "As close to exam day as practice gets: 60 questions drawn at random from a bank of 127, with 60 minutes on the clock and a 60% pass mark. Every attempt is a new paper.",
     questionCount: 60,
     durationMinutes: 60,
     format: "Multiple choice · closed book",
