@@ -10,16 +10,25 @@ import {
   ShieldCheck,
   Users,
 } from "lucide-react";
-import { listAdminExamSets, loadAdminOverview } from "@/lib/admin/queries";
+import {
+  listAdminExamSets,
+  loadAdminOverview,
+  loadAdminPaperStats,
+} from "@/lib/admin/queries";
 
 export const metadata: Metadata = { title: "Admin overview" };
 
 export const instant = false;
 
+function percent(passed: number, total: number) {
+  return total > 0 ? `${Math.round((passed / total) * 100)}%` : "—";
+}
+
 export default async function AdminOverviewPage() {
-  const [{ overview, error }, examSets] = await Promise.all([
+  const [{ overview, error }, examSets, paperStats] = await Promise.all([
     loadAdminOverview(),
     listAdminExamSets(),
+    loadAdminPaperStats(),
   ]);
 
   const stats = [
@@ -56,7 +65,7 @@ export default async function AdminOverviewPage() {
     {
       label: "Pass rate",
       value: `${overview.passRate}%`,
-      hint: "across submitted papers",
+      hint: "all attempts, submitted papers",
       icon: CheckCircle2,
     },
   ];
@@ -64,6 +73,7 @@ export default async function AdminOverviewPage() {
   const readiness = examSets.map((exam) => ({
     ...exam,
     ready: exam.activeQuestions >= exam.questionCount,
+    stats: paperStats.bySet.get(exam.id) ?? null,
   }));
   const notReady = readiness.filter((exam) => !exam.ready);
 
@@ -138,6 +148,34 @@ export default async function AdminOverviewPage() {
                       {exam.activeQuestions} active of {exam.questionCount} needed
                       {exam.isPublished ? " · published" : " · draft"}
                     </p>
+                    <p className="mt-0.5 text-[0.66rem] text-muted-foreground">
+                      {exam.stats ? (
+                        <>
+                          {exam.stats.students}{" "}
+                          {exam.stats.students === 1 ? "student" : "students"}
+                          {exam.stats.submitted > 0 ? (
+                            <>
+                              {" "}
+                              · first sits{" "}
+                              <span className="font-semibold text-foreground">
+                                {percent(
+                                  exam.stats.firstPassed,
+                                  exam.stats.firstSubmitted,
+                                )}
+                              </span>{" "}
+                              pass ({exam.stats.firstPassed} of{" "}
+                              {exam.stats.firstSubmitted}) · all attempts{" "}
+                              {percent(exam.stats.passed, exam.stats.submitted)}{" "}
+                              ({exam.stats.passed} of {exam.stats.submitted})
+                            </>
+                          ) : (
+                            " · no submissions yet"
+                          )}
+                        </>
+                      ) : (
+                        "No attempts yet"
+                      )}
+                    </p>
                   </div>
                   {exam.ready ? (
                     <span className="inline-flex items-center gap-1 rounded-full bg-mint px-2 py-0.5 text-[0.62rem] font-semibold text-navy">
@@ -159,6 +197,12 @@ export default async function AdminOverviewPage() {
         <section className="rounded-2xl border border-border bg-card p-5">
           <h2 className="font-heading text-lg text-foreground">Activity</h2>
           <dl className="mt-4 space-y-3 text-[0.78rem]">
+            <div className="flex items-baseline justify-between gap-3">
+              <dt className="text-muted-foreground">Students who sat papers</dt>
+              <dd className="font-semibold text-foreground">
+                {paperStats.totalStudents}
+              </dd>
+            </div>
             <div className="flex items-baseline justify-between gap-3">
               <dt className="text-muted-foreground">Session completions</dt>
               <dd className="font-semibold text-foreground">

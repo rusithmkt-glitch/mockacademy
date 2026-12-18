@@ -64,6 +64,87 @@ export async function loadAdminOverview(): Promise<{
   }
 }
 
+export interface AdminPaperStats {
+  submitted: number;
+  passed: number;
+  firstSubmitted: number;
+  firstPassed: number;
+  students: number;
+}
+
+export interface AdminPaperStatsSummary {
+  bySet: Map<string, AdminPaperStats>;
+  totalStudents: number;
+}
+
+export async function loadAdminPaperStats(): Promise<AdminPaperStatsSummary> {
+  const statsBySet = new Map<string, AdminPaperStats>();
+  if (!isSupabaseConfigured()) {
+    return { bySet: statsBySet, totalStudents: 0 };
+  }
+  try {
+    const supabase = await createSupabaseServerClient();
+    const [{ data, error }, { data: attempts }] = await Promise.all([
+      supabase
+        .from("exam_results")
+        .select("passed, exam_attempts(attempt_number, exam_set_id)"),
+      supabase.from("exam_attempts").select("user_id, exam_set_id"),
+    ]);
+    if (error || !data) {
+      return { bySet: statsBySet, totalStudents: 0 };
+    }
+
+    const studentsBySet = new Map<string, Set<string>>();
+    const allStudents = new Set<string>();
+    for (const row of (attempts ?? []) as {
+      user_id: string;
+      exam_set_id: string;
+    }[]) {
+      const set = studentsBySet.get(row.exam_set_id) ?? new Set<string>();
+      set.add(row.user_id);
+      studentsBySet.set(row.exam_set_id, set);
+      allStudents.add(row.user_id);
+    }
+
+    for (const row of data as unknown as {
+      passed: boolean;
+      exam_attempts: { attempt_number: number; exam_set_id: string } | null;
+    }[]) {
+      const attempt = row.exam_attempts;
+      if (!attempt) continue;
+      const stats = statsBySet.get(attempt.exam_set_id) ?? {
+        submitted: 0,
+        passed: 0,
+        firstSubmitted: 0,
+        firstPassed: 0,
+        students: 0,
+      };
+      stats.submitted += 1;
+      if (row.passed) stats.passed += 1;
+      if (attempt.attempt_number === 1) {
+        stats.firstSubmitted += 1;
+        if (row.passed) stats.firstPassed += 1;
+      }
+      statsBySet.set(attempt.exam_set_id, stats);
+    }
+
+    for (const [setId, students] of studentsBySet) {
+      const stats = statsBySet.get(setId) ?? {
+        submitted: 0,
+        passed: 0,
+        firstSubmitted: 0,
+        firstPassed: 0,
+        students: 0,
+      };
+      stats.students = students.size;
+      statsBySet.set(setId, stats);
+    }
+    return { bySet: statsBySet, totalStudents: allStudents.size };
+  } catch {
+    return { bySet: statsBySet, totalStudents: 0 };
+  }
+}
+
 interface ExamSetRow {
   id: string;
   slug: string;
