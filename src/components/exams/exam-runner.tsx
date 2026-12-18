@@ -10,6 +10,7 @@ import {
   toggleFlag,
 } from "@/lib/exam/responses";
 import { isLowTime } from "@/lib/exam/timer";
+import { courseSlugFor } from "@/lib/exam/recommendations";
 import type {
   ActiveAttemptPayload,
   AttemptQuestionView,
@@ -370,7 +371,9 @@ export function ExamRunner({
       <ExamResults
         examTitle={submitted.attempt.examTitle}
         examSlug={submitted.attempt.examSlug}
-        courseSlug={`prince2-${submitted.attempt.level}`}
+        courseSlug={
+          courseSlugFor(submitted.attempt.certification, submitted.attempt.level) ?? ""
+        }
         participantName={participantName}
         result={toExamResult(submitted)}
         attemptNumber={submitted.attempt.attemptNumber}

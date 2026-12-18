@@ -17,7 +17,10 @@ import {
 import type { AttemptMode, ExamResult } from "@/lib/exam/types";
 import type { ExamFeedback } from "./exam-session";
 import type { PresentedQuestion } from "@/lib/exam/presentation";
-import { getRecommendedLessons } from "@/lib/exam/recommendations";
+import {
+  getRecommendedLessons,
+  getTopicLessons,
+} from "@/lib/exam/recommendations";
 import { passThreshold } from "@/lib/exam/scoring";
 import { formatClock } from "@/lib/exam/timer";
 import { Badge } from "@/components/ui/badge";
@@ -60,6 +63,10 @@ export function ExamResults({
     result.total,
     result.passMarkPercent,
     result.passMark,
+  );
+  const topicLessons = getTopicLessons(result.topics, courseSlug);
+  const lessonByTopic = new Map(
+    topicLessons.map((lesson) => [lesson.topic, lesson]),
   );
   const recommendations = getRecommendedLessons(result.topics, 3, courseSlug);
 
@@ -188,23 +195,40 @@ export function ExamResults({
             </h2>
           </div>
           <div className="mt-4 space-y-3.5">
-            {result.topics.map((topic) => (
-              <div key={topic.topic}>
-                <div className="flex items-baseline justify-between gap-3">
-                  <p className="text-[0.8rem] font-medium text-foreground">
-                    {topic.topic}
-                  </p>
-                  <p className="text-[0.68rem] tabular-nums text-muted-foreground">
-                    {topic.correct} of {topic.total} · {topic.percent}%
-                  </p>
+            {result.topics.map((topic) => {
+              const lesson =
+                topic.percent < 100 ? lessonByTopic.get(topic.topic) : undefined;
+              return (
+                <div key={topic.topic}>
+                  <div className="flex items-baseline justify-between gap-3">
+                    <p className="text-[0.8rem] font-medium text-foreground">
+                      {topic.topic}
+                    </p>
+                    <p className="text-[0.68rem] tabular-nums text-muted-foreground">
+                      {topic.correct} of {topic.total} · {topic.percent}%
+                    </p>
+                  </div>
+                  <ProgressBar
+                    value={topic.percent}
+                    label={`${topic.topic} score`}
+                    className="mt-1.5 h-1.5"
+                  />
+                  {lesson ? (
+                    <Link
+                      href={lesson.href}
+                      className="group mt-1.5 inline-flex items-center gap-1 text-[0.66rem] font-medium text-primary transition-colors hover:underline"
+                    >
+                      <BookOpen className="size-3" aria-hidden="true" />
+                      Revise this before your retake: {lesson.sessionTitle}
+                      <ArrowRight
+                        className="size-3 transition-transform group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  ) : null}
                 </div>
-                <ProgressBar
-                  value={topic.percent}
-                  label={`${topic.topic} score`}
-                  className="mt-1.5 h-1.5"
-                />
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -243,18 +267,20 @@ export function ExamResults({
               <p className="mt-2 text-[0.76rem] leading-relaxed text-muted-foreground">
                 {result.topics.every((topic) => topic.percent === 100)
                   ? "Every topic is at 100%. Browse the course for a fresh perspective or sit another paper."
-                  : "Course lessons for this paper are on the way. Re-read the scenario notes and the topic breakdown above between attempts."}
+                  : courseSlug
+                    ? "Course lessons for this paper are on the way. Re-read the scenario notes and the topic breakdown above between attempts."
+                    : "This paper has no linked course yet. Re-read the passages and the topic breakdown above between attempts."}
               </p>
             )}
             <Link
-              href={`/learning/${courseSlug}`}
+              href={courseSlug ? `/learning/${courseSlug}` : "/learning"}
               className={cn(
                 buttonVariants({ variant: "outline", size: "cta" }),
                 "mt-3 w-full",
               )}
             >
               <BookOpen className="size-4" aria-hidden="true" />
-              Browse the course
+              {courseSlug ? "Browse the course" : "Browse all courses"}
             </Link>
           </div>
 

@@ -10,32 +10,44 @@ export interface RecommendedLesson {
   href: string;
 }
 
+export function courseSlugFor(
+  certification: string,
+  level: string,
+): string | undefined {
+  const prefix =
+    certification.toLowerCase() === "prince2 agile"
+      ? "prince2-agile-"
+      : certification.toLowerCase() === "prince2"
+        ? "prince2-"
+        : undefined;
+  if (!prefix) return undefined;
+  const slug = `${prefix}${level.toLowerCase()}`;
+  return getCourseBySlug(slug) ? slug : undefined;
+}
+
 /**
- * Maps the weakest exam topics to the first lesson in the matching course
- * module. This keeps recommendations data-driven instead of hand-written,
- * and works for every course registered in the catalogue.
+ * Maps every weak exam topic to the first lesson in the matching course
+ * module, weakest first. Topics sharing a module each get their own entry so
+ * per-topic links never go missing.
  */
-export function getRecommendedLessons(
+export function getTopicLessons(
   topics: TopicResult[],
-  limit = 3,
-  courseSlug = "prince2-foundation",
+  courseSlug: string,
 ): RecommendedLesson[] {
   const course = getCourseBySlug(courseSlug);
   if (!course) return [];
   const topicModules = getCourseTopicModules(courseSlug);
-  const seen = new Set<string>();
-  const recommendations: RecommendedLesson[] = [];
+  const lessons: RecommendedLesson[] = [];
 
   for (const topic of [...topics].sort((a, b) => a.percent - b.percent)) {
     if (topic.percent >= 100) continue;
     const moduleSlug = topicModules[topic.topic];
-    if (!moduleSlug || seen.has(moduleSlug)) continue;
+    if (!moduleSlug) continue;
     const courseModule = course.modules.find((item) => item.slug === moduleSlug);
     const session = courseModule?.sessions[0];
     if (!courseModule || !session) continue;
 
-    seen.add(moduleSlug);
-    recommendations.push({
+    lessons.push({
       moduleId: courseModule.slug,
       moduleTitle: courseModule.title,
       topic: topic.topic,
@@ -43,8 +55,24 @@ export function getRecommendedLessons(
       sessionTitle: session.title,
       href: `/learning/${courseSlug}/${courseModule.slug}/${session.slug}`,
     });
-    if (recommendations.length === limit) break;
   }
 
+  return lessons;
+}
+
+/** Weakest topics deduped to one lesson per module, for recommendation lists. */
+export function getRecommendedLessons(
+  topics: TopicResult[],
+  limit = 3,
+  courseSlug = "prince2-foundation",
+): RecommendedLesson[] {
+  const seen = new Set<string>();
+  const recommendations: RecommendedLesson[] = [];
+  for (const lesson of getTopicLessons(topics, courseSlug)) {
+    if (seen.has(lesson.moduleId)) continue;
+    seen.add(lesson.moduleId);
+    recommendations.push(lesson);
+    if (recommendations.length === limit) break;
+  }
   return recommendations;
 }
