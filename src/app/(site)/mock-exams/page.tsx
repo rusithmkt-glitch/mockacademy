@@ -21,9 +21,9 @@ import { isSupabaseConfigured } from "@/lib/env";
 import { listPublishedExams } from "@/lib/exams/queries";
 
 export const metadata: Metadata = {
-  title: "Free PRINCE2 and IELTS mock exams",
+  title: "Free PRINCE2, ITIL and IELTS mock exams",
   description:
-    "Free mock exams: a fixed 60-question PRINCE2 Foundation paper, a random simulator, an open-book Practitioner paper worth 68 marks, PRINCE2 Agile Foundation and Practitioner papers against the Digital Shopfront, and an IELTS Academic Reading test with three original passages.",
+    "Free mock exams: a fixed 60-question PRINCE2 Foundation paper, a random simulator, an open-book Practitioner paper worth 68 marks, PRINCE2 Agile Foundation and Practitioner papers against the Digital Shopfront, an ITIL 5 Foundation simulator and an IELTS Academic Reading test with three original passages.",
 };
 
 export const instant = false;
@@ -106,7 +106,7 @@ export default async function MockExamsPage() {
                       ? `${exams.length} ${exams.length === 1 ? "paper" : "papers"}. One clear goal: exam readiness.`
                       : "Free mock papers. One clear goal: exam readiness."
                 }
-                description="A fixed Foundation mock to measure your progress, a random simulator that feels like exam day, an open-book Practitioner paper built around a project scenario, two PRINCE2 Agile papers against the Digital Shopfront, and an Academic Reading test built from three original passages. All free, all built from original questions."
+                description="A fixed Foundation mock to measure your progress, a random simulator that feels like exam day, an open-book Practitioner paper built around a project scenario, two PRINCE2 Agile papers against the Digital Shopfront, an ITIL 5 Foundation simulator that draws a fresh 40-question paper every attempt, and an Academic Reading test built from three original passages. All free, all built from original questions."
               >
                 <div className="mt-6 flex flex-wrap justify-center gap-2">
                   <Badge tone="lavender">
@@ -118,7 +118,9 @@ export default async function MockExamsPage() {
                     <Badge key={certification} tone="outline">
                       {certification === "PRINCE2"
                         ? "PRINCE2 7th edition"
-                        : certification}
+                        : certification === "ITIL"
+                          ? "ITIL (Version 5)"
+                          : certification}
                     </Badge>
                   ))}
                 </div>

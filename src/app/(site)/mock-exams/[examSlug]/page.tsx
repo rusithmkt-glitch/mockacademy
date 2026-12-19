@@ -124,7 +124,9 @@ export default async function MockExamPage({
               <Badge tone="outline">
                 {exam.certification === "PRINCE2"
                   ? "PRINCE2 7th edition"
-                  : exam.certification}
+                  : exam.certification === "ITIL"
+                    ? "ITIL (Version 5)"
+                    : exam.certification}
               </Badge>
             </div>
 

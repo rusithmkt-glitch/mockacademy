@@ -81,6 +81,7 @@ export function ScoreCard({
   examTitle,
   editionLine,
   passMarkLine,
+  trademarkLine = "PRINCE2® is a registered trademark of the PeopleCert group. MockAcademy is independent and not affiliated with, endorsed by or licensed by PeopleCert.",
   issued,
   ref,
 }: {
@@ -90,6 +91,7 @@ export function ScoreCard({
   examTitle: string;
   editionLine: string;
   passMarkLine: string;
+  trademarkLine?: string;
   issued: string;
   ref?: Ref<HTMLDivElement>;
 }) {
@@ -235,10 +237,7 @@ export function ScoreCard({
               <p style={{ margin: "0 0 4px" }}>
                 Practice result from a free MockAcademy paper — not an examination certification.
               </p>
-              <p style={{ margin: 0 }}>
-                PRINCE2® is a registered trademark of the PeopleCert group. MockAcademy is independent and
-                not affiliated with, endorsed by or licensed by PeopleCert.
-              </p>
+              <p style={{ margin: 0 }}>{trademarkLine}</p>
             </div>
           </footer>
         </section>

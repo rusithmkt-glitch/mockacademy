@@ -14,7 +14,23 @@ function LinkedInMark({ className }: { className?: string }) {
   );
 }
 
-function cardCopy(examSlug: string) {
+function cardCopy(examSlug: string): {
+  title: string;
+  edition: string;
+  passMark: string;
+  level: string;
+  trademark?: string;
+} {
+  if (examSlug.includes("itil")) {
+    return {
+      title: "ITIL 5 Foundation Exam Simulator",
+      edition: "ITIL® FOUNDATION (VERSION 5)",
+      passMark: "26 of 40 pass mark",
+      level: "ITIL Foundation",
+      trademark:
+        "ITIL® is a registered trademark of the PeopleCert group. MockAcademy is independent and not affiliated with, endorsed by or licensed by PeopleCert.",
+    };
+  }
   if (examSlug.includes("ielts")) {
     return {
       title: "IELTS Academic Reading Mock Test",
@@ -202,6 +218,7 @@ export function ScoreShare({
             examTitle={copy.title}
             editionLine={copy.edition}
             passMarkLine={copy.passMark}
+            trademarkLine={copy.trademark}
             issued={issued}
           />
         </div>

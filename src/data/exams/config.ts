@@ -7,6 +7,7 @@ import { ieltsReadingMockQuestions } from "./ielts-reading-mock";
 import { practitionerSimulatorQuestions } from "./practitioner-simulator-pool";
 import { agileFoundationMockQuestions } from "./agile-foundation-mock";
 import { agilePractitionerMockQuestions } from "./agile-practitioner-mock";
+import { itilFoundationSimulatorQuestions } from "./itil-foundation-simulator-pool";
 
 export const FOUNDATION_MOCK_ID = "foundation-mock";
 export const PRACTITIONER_MOCK_ID = "practitioner-mock";
@@ -15,6 +16,7 @@ export const PRACTITIONER_SIMULATOR_ID = "practitioner-simulator";
 export const IELTS_READING_MOCK_ID = "ielts-reading-mock";
 export const AGILE_FOUNDATION_MOCK_ID = "agile-foundation-mock";
 export const AGILE_PRACTITIONER_MOCK_ID = "agile-practitioner-mock";
+export const ITIL_FOUNDATION_SIMULATOR_ID = "itil-foundation-simulator";
 
 export const examConfigs: Record<string, ExamConfig> = {
   [FOUNDATION_MOCK_ID]: {
@@ -88,6 +90,19 @@ export const examConfigs: Record<string, ExamConfig> = {
       questionIds: agilePractitionerMockQuestions.map((question) => question.id),
     },
     attemptPolicy: { formalFromAttempt: 3, scope: "per-exam" },
+  },
+  [ITIL_FOUNDATION_SIMULATOR_ID]: {
+    examId: ITIL_FOUNDATION_SIMULATOR_ID,
+    questionCount: 40,
+    durationMinutes: 60,
+    passMarkPercent: 65,
+    passMark: 26,
+    totalMarks: 40,
+    selection: {
+      mode: "random",
+      poolQuestionIds: itilFoundationSimulatorQuestions.map((question) => question.id),
+    },
+    attemptPolicy: { formalFromAttempt: 11, scope: "per-exam" },
   },
   [IELTS_READING_MOCK_ID]: {
     examId: IELTS_READING_MOCK_ID,

@@ -5,12 +5,13 @@ import { practitionerSimulatorQuestions } from "./practitioner-simulator-pool";
 import { ieltsReadingMockQuestions } from "./ielts-reading-mock";
 import { agileFoundationMockQuestions } from "./agile-foundation-mock";
 import { agilePractitionerMockQuestions } from "./agile-practitioner-mock";
+import { itilFoundationSimulatorQuestions } from "./itil-foundation-simulator-pool";
 
 /**
  * Original practice questions written for MockAcademy around the PRINCE2 7th
  * edition Foundation and Practitioner syllabuses, the PRINCE2 Agile Foundation
- * and Practitioner syllabuses and the Academic Reading skill set. They are not
- * PeopleCert or IELTS exam items.
+ * and Practitioner syllabuses, ITIL Foundation (Version 5) and the Academic
+ * Reading skill set. They are not PeopleCert or IELTS exam items.
  */
 export const examQuestionBank = [
   ...foundationMockQuestions,
@@ -20,6 +21,7 @@ export const examQuestionBank = [
   ...ieltsReadingMockQuestions,
   ...agileFoundationMockQuestions,
   ...agilePractitionerMockQuestions,
+  ...itilFoundationSimulatorQuestions,
 ];
 
 export const examQuestionById = new Map(
