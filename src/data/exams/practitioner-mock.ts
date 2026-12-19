@@ -35,14 +35,14 @@ const { mc, two, match } = bank;
 
 mc(
   "Principles in practice",
-  "Ruth's re-forecast at the stage boundary shows payback slipping from fourteen months to twenty. Tom insists on proceeding because £160,000 has already been spent. Which principle is being violated?",
-  "Continue, brief the board and put a reduced-scope variant to them as an option",
+  "Ruth's re-forecast at the stage boundary shows payback slipping from fourteen months to twenty, beyond Tom's eighteen-month limit. Tom wants to proceed unchanged because £160,000 has already been spent. Which response best applies continued business justification?",
+  "The board reviews the updated business case and decides between options, such as a reduced scope, revised terms or closure, before authorising the next stage",
   [
-    "Stop the project immediately; the business case is no longer valid",
-    "Proceed unchanged — the principle of learn from experience says sunk costs count",
+    "Stop the project immediately, because a forecast beyond the limit closes the business case automatically",
+    "Proceed unchanged, because the £160,000 already spent has to be recovered",
     "Hand the decision to Sam, because the project manager owns the business case",
   ],
-  "Continued business justification means the case is re-tested at each stage boundary. A worse forecast is not automatic closure: the right behaviour is to brief the board and weigh options, including re-scoping. Tom's sunk-cost argument and handing ownership to the project manager both break the principle. Note the executive, not the project manager, owns the business case.",
+  "Continued business justification means the case is re-tested at each stage boundary on current numbers. A twenty-month payback breaks Tom's eighteen-month limit, so the project is not justified as it stands, and the board must decide what happens next. Closure is one of the options, not an automatic result. Money already spent is a sunk cost and is never a reason to continue. The executive, not the project manager, owns the business case.",
 );
 
 mc(

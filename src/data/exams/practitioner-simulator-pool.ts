@@ -973,7 +973,7 @@ mc(
 
 mc(
   "Process: Delivering a Product",
-  "Sam asks Dev's team to confirm they can achieve the portal release date before issuing the work package. Which step of Delivering a Product is this?",
+  "Sam asks Kit's team to confirm they can achieve the portal release date before issuing the work package. Which step of Delivering a Product is this?",
   "Accepting the work package only after confirming delivery capability, resources and plan",
   [
     "Producing the product, because the portal is being built",
