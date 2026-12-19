@@ -59,7 +59,7 @@ export const examSets: ExamSet[] = [
     slug: "prince2-7th-edition-practitioner-simulator",
     title: "PRINCE2 7th Edition Practitioner Exam Simulator",
     description:
-      "A fresh Practitioner paper every sitting: 56 questions drawn at random from a bank of 84 against the Fern & Flour scenario, open book, with 2 hours 30 on the clock and a 56% pass mark.",
+      "A fresh Practitioner paper every sitting: 56 questions drawn at random from a bank of 92 against the Fern & Flour scenario, open book, with 2 hours 30 on the clock and a 56% pass mark.",
     questionCount: 56,
     durationMinutes: 150,
     format: "Multiple choice & matching · open book",

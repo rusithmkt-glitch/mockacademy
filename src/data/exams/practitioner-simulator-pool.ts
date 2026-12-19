@@ -1138,4 +1138,114 @@ mc(
   "Premature closure follows a justification failure — the case no longer holds. Schedule variance, demand fluctuation or audit timing are managed within the project, not ends of it.",
 );
 
+// ---------------------------------------------------------------------------
+// Processes (additional scenario items)
+// ---------------------------------------------------------------------------
+
+mc(
+  "Process: Starting Up a Project",
+  "Before the project brief was written, Sam reviewed the lessons from the York shop fit-out and asked Dev what had gone wrong on the Headingley build. Why does this belong in Starting Up a Project?",
+  "Previous lessons are captured at the outset so they can shape the brief, the approach and the initiation stage plan",
+  [
+    "It is premature, because lessons are only gathered during Closing a Project",
+    "Lessons are reviewed at the start so the board can skip initiation on a familiar type of project",
+    "It belongs here because the senior supplier must approve the project brief before it goes to the board",
+  ],
+  "Starting Up a Project deliberately looks back before looking forward: lessons from similar projects are sought so the brief and initiation plan avoid known mistakes. Closing a Project records lessons for future projects, but it is not the only point they are used. Familiarity never removes initiation, and the brief is the executive's product, not something the senior supplier signs off.",
+);
+
+mc(
+  "Process: Directing a Project",
+  "On Wednesday Tom phones Sam: Northgate's request for 1,600 loaves a week excites Tom, and he wants to know whether to promise it to Northgate now. The impact assessment is not due until Monday's checkpoint. Which response best reflects Directing a Project?",
+  "Tom gives ad hoc direction — no commitment to Northgate until the assessment is complete, and an early warning if it threatens tolerance — then decides formally once the evidence is in",
+  [
+    "Tom accepts the request on the call, because the executive owns the business case and the change budget",
+    "Tom convenes a full board to authorise an additional stage for the extra volume",
+    "Tom leaves the matter entirely to Sam, because the board should not communicate between stage boundaries",
+  ],
+  "Directing a Project includes giving ad hoc direction between formal decision points, so Tom can steer Sam without waiting for a boundary. Committing before the impact on cost, time and chiller capacity is known bypasses change control, even though Tom holds the change budget. A new stage is unwarranted for an unassessed request, and the board is not silent between boundaries.",
+);
+
+mc(
+  "Process: Initiating a Project",
+  "During initiation Sam records that Northgate is updated on go-live readiness at each stage boundary, that Priya receives the cleaning schedules and batch traceability evidence before 22 January, and that the board receives a weekly email report. Which initiation product holds these arrangements?",
+  "The communication management approach",
+  [
+    "The quality management approach, because Priya's evidence concerns food safety",
+    "The project plan, because the 22 January audit date is a schedule milestone",
+    "The risk management approach, because missing the audit would delay go-live by six weeks",
+  ],
+  "The communication management approach defines who receives what information, when and how — internal reporting and external stakeholders alike. The quality management approach covers how quality is planned, controlled and assured, not who is told about it; the project plan schedules the audit but not the information flows around it. The six-week delay is a risk, but recording it does not set the reporting arrangements.",
+);
+
+mc(
+  "Process: Controlling a Stage",
+  "The failed batch of morning goods is recorded as an issue. Sam forecasts that re-running the trial bakes after the engineer's Thursday visit will add £1,200 and one day, and the stage still forecasts to finish within its ±£4,000 and ±1 week tolerance. What should Sam do?",
+  "Take corrective action within delegated authority — re-plan the trial bakes, update the issue register and stage plan, and report it in the next weekly highlight report",
+  [
+    "Raise an exception report to the board, because a product has failed its quality check",
+    "Raise a change request, because the morning goods did not meet the recipe card",
+    "Hold the problem until the end stage report, because corrective action is decided at boundaries",
+  ],
+  "Controlling a Stage gives the project manager authority to deal with problems that stay inside stage tolerance: take corrective action, keep the registers and plan current, and keep the board informed through highlight reports. Exception reports are for a forecast breach, which this is not. The baseline recipe has not changed, so there is nothing to change-request, and waiting for the boundary would let the problem drift.",
+);
+
+two(
+  "Process: Delivering a Product",
+  "Kit's Oakline team builds the order portal in two-week cycles with daily stand-ups. Which two arrangements are consistent with managing product delivery on this project?",
+  [
+    "Kit may reprioritise features across the whole portal without reference to Sam, because Oakline works to a signed contract",
+    "Before each cycle starts, Kit and Sam agree the work package, including the acceptance criteria for that cycle's features",
+    "Completed portal features are handed straight to the board for approval, bypassing Sam",
+    "Kit reports progress to Sam at the agreed checkpoint frequency, drawing on what the daily stand-ups surface",
+  ],
+  [2, 4],
+  "The team manager accepts work packages from the project manager, agrees what will be delivered and to what criteria, and reports through checkpoints — the stand-ups can feed those reports rather than replace them. A supplier contract does not give Kit authority to reshape scope outside the work package, and completed work is handed back to the project manager, who controls the stage, rather than to the board.",
+);
+
+mc(
+  "Process: Managing a Stage Boundary",
+  "Suppose Monday's impact assessment shows that 1,600 loaves a week needs a second blast chiller, and the stage forecast breaches its ±£4,000 tolerance. After Sam's exception report, Tom asks for an exception plan. In which process is it produced, and what does it replace once approved?",
+  "Managing a Stage Boundary; it replaces the current stage plan",
+  [
+    "Controlling a Stage; it is attached to the next highlight report",
+    "Managing a Stage Boundary; it replaces the business case for the rest of the project",
+    "Directing a Project; the board writes it and it replaces the project plan",
+  ],
+  "Exception plans are produced in Managing a Stage Boundary, because the board needs a re-planned stage to authorise before work continues. An exception plan replaces the plan at the level where tolerance was breached — here the stage plan — while the business case is updated, not replaced. The project manager prepares the plan; the board approves it under Directing a Project.",
+);
+
+mc(
+  "Process: Closing",
+  "At the handover meeting Nadia again offers Fern & Flour a depot-and-driver contract if delivery volumes double. The offer is outside the project's scope. How should Sam treat it in Closing a Project?",
+  "Record it as a follow-on action recommendation for the business to consider after the project closes",
+  [
+    "Raise a change request so the project can add the contract before go-live",
+    "Accept the offer, because it would support Northgate's on-time delivery target",
+    "Leave it out of the closure records, because only accepted products are reported at closure",
+  ],
+  "Closing a Project hands unfinished business to the people who will own it: follow-on action recommendations capture worthwhile ideas that fall outside scope. Adding the contract now would expand scope days before a fixed go-live, and a project manager cannot commit the business to a new operating arrangement. Closure reporting covers more than accepted products — it includes open issues, risks and recommendations.",
+);
+
+match(
+  "Process: Directing a Project",
+  "Match each board action on the Fern & Flour project to the Directing a Project activity it represents.",
+  [
+    "Tom reviews the project brief and agrees to fund a short planning stage before any refit work",
+    "Tom and Fern approve the project initiation documentation, committing to the project as a whole",
+    "Between boundaries, Fern asks Sam to make sure trial loaves are tasted against the Headingley recipe card before any are shown to Northgate",
+    "The board confirms handover to Fern's team, accepts the end project report and notifies the business that the project will end",
+  ],
+  [
+    "Authorise initiation",
+    "Authorise the project",
+    "Authorise a stage or exception plan",
+    "Give ad hoc direction",
+    "Authorise project closure",
+    "Managing a Stage Boundary",
+  ],
+  [0, 1, 3, 4],
+  "Funding the planning work is authorising initiation; approving the PID authorises the project. Fern's mid-stage instruction is ad hoc direction from a board member. Confirming handover and the end project report authorises closure. Authorising a stage is not shown, and Managing a Stage Boundary is the project manager's process, not a board activity.",
+);
+
 export const practitionerSimulatorQuestions = bank.questions;
