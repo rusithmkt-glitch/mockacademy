@@ -82,7 +82,7 @@ mc(
   "Tom chairs the board and signs off change budget spend, while Sam runs day-to-day delivery and reports forecasts",
   [
     "Tom writes the stage plans and Sam chairs the board meetings",
-    "Fern approves her own supplier's invoices to keep decisions fast",
+    "Fern approves invoices from Fern's own supplier to keep decisions fast",
     "Ruth sets project tolerances alone, without board involvement",
   ],
   "The executive owns investment decisions and chairs the board; the project manager runs day-to-day work within tolerances. Swapping or self-approving those duties breaks the principle.",
@@ -175,13 +175,13 @@ mc(
 mc(
   "Theme: Business Case",
   "Who is accountable for the business case on this project, and what does that mean in practice?",
-  "Tom as executive: he owns the investment case and ensures the board keeps testing it",
+  "Tom as executive: Tom owns the investment case and ensures the board keeps testing it",
   [
-    "Ruth as benefits lead: she owns the case because she maintains the numbers",
-    "Sam as project manager: she owns the case because she writes the forecasts",
+    "Ruth as benefits lead: Ruth owns the case by maintaining the numbers",
+    "Sam as project manager: Sam owns the case by writing the forecasts",
     "The senior supplier: Dev owns the case because refit costs dominate it",
   ],
-  "The executive owns the business case; support roles maintain models and forecasts, but accountability for the investment decision sits with the executive and, through him, the board.",
+  "The executive owns the business case; support roles maintain models and forecasts, but accountability for the investment decision sits with the executive and, through the executive, the board.",
 );
 
 mc(
@@ -258,7 +258,7 @@ mc(
 
 mc(
   "Theme: Organisation",
-  "Fern represents the cafés' needs and will use the wholesale kitchen's output daily. Which role is she holding, and what is its core interest?",
+  "Fern represents the cafés' needs and will use the wholesale kitchen's output daily. Which role is Fern holding, and what is its core interest?",
   "Senior user: ensuring the products deliver the benefits the business expects in use",
   [
     "Project executive: funding the investment from retail profits",
@@ -273,7 +273,7 @@ mc(
   "Who should provide independent project assurance on the refit's quality criteria, and why?",
   "Assurance appointed by the board, separate from Sam's delivery team, to check interests objectively",
   [
-    "Sam herself, because the project manager knows the criteria best",
+    "Sam alone, because the project manager knows the criteria best",
     "Dev, because the builder's reputation guarantees the work",
     "Priya, because the external auditor already visits the site",
   ],
@@ -612,7 +612,7 @@ mc(
     "Northgate, because it is their contract request",
     "Dev and Kit jointly, because suppliers deliver the change",
   ],
-  "Change authority follows delegated budgets and tolerances: here the executive holds the change budget, so material changes rise to him or the board. Customers request; the project decides.",
+  "Change authority follows delegated budgets and tolerances: here the executive holds the change budget, so material changes rise to the executive or the board. Customers request; the project decides.",
 );
 
 mc(
@@ -726,11 +726,11 @@ two(
 
 mc(
   "Theme: Progress",
-  "Tom wants boards 'short'. Which progress mechanism lets him keep them short without losing control?",
+  "Tom wants boards 'short'. Which progress mechanism lets Tom keep them short without losing control?",
   "Delegated tolerances with exception reporting: the board intervenes on forecast breach, not routine detail",
   [
     "Skipping highlight reports entirely",
-    "Reading the daily log himself each morning",
+    "Reading the daily log in person each morning",
     "Approving every work package personally",
   ],
   "Manage by exception is what makes short boards possible: routine progress flows in highlights, and board time concentrates on decisions and exceptions.",
@@ -1095,7 +1095,7 @@ mc(
   "Benefit ownership and measurement are formally transferred to the business, with reviews scheduled post-project",
   [
     "The project stays open until the benefit is measured",
-    "Sam keeps responsibility because he wrote the benefits approach",
+    "Sam keeps responsibility because Sam wrote the benefits approach",
     "Benefits are written off if the project closes early",
   ],
   "Projects close on time; benefits live on in business ownership. Closure transfers the measurement duty and diary, rather than extending the project.",
@@ -1156,7 +1156,7 @@ mc(
 
 mc(
   "Process: Directing a Project",
-  "On Wednesday Tom phones Sam: Northgate's request for 1,600 loaves a week excites Tom, and he wants to know whether to promise it to Northgate now. The impact assessment is not due until Monday's checkpoint. Which response best reflects Directing a Project?",
+  "On Wednesday Tom phones Sam: Northgate's request for 1,600 loaves a week excites Tom, who wants to know whether to promise it to Northgate now. The impact assessment is not due until Monday's checkpoint. Which response best reflects Directing a Project?",
   "Tom gives ad hoc direction — no commitment to Northgate until the assessment is complete, and an early warning if it threatens tolerance — then decides formally once the evidence is in",
   [
     "Tom accepts the request on the call, because the executive owns the business case and the change budget",

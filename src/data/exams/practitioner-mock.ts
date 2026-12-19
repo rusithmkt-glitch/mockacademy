@@ -83,7 +83,7 @@ mc(
 
 mc(
   "Principles in practice",
-  "Fern refuses to accept the trial-baked morning goods because the crumb differs from the Headingley recipe card, even though the blast chiller now holds temperature. Which principle gives her that standing, and through which document?",
+  "Fern refuses to accept the trial-baked morning goods because the crumb differs from the Headingley recipe card, even though the blast chiller now holds temperature. Which principle gives Fern that standing, and through which document?",
   "Focus on products — acceptance criteria are fixed in the project product description, and the senior user defines quality",
   [
     "Continued business justification — because the refusal changes the business case",
@@ -196,14 +196,14 @@ match(
 
 mc(
   "Theme: Organisation",
-  "Nadia keeps proposing her depot-and-driver contract at handover meetings, and it is starting to distract the team. What should Sam do with her interest?",
-  "Review the stakeholder engagement approach and work to move her from current level to a supported, informed position on her interest",
+  "Nadia keeps proposing a depot-and-driver contract at handover meetings, and it is starting to distract the team. What should Sam do about Nadia's interest?",
+  "Review the stakeholder engagement approach and work to move Nadia from the current level to a supported, informed position on that interest",
   [
-    "Ban her from handover meetings to protect the team's focus",
-    "Accept the proposal as a project change to keep her quiet",
-    "Ask Tom to answer her directly, as she is an external supplier",
+    "Ban Nadia from handover meetings to protect the team's focus",
+    "Accept the proposal as a project change to keep Nadia quiet",
+    "Ask Tom to answer Nadia directly, as Nadia is an external supplier",
   ],
-  "Stakeholder management is about desired levels of engagement, not suppression. Nadia is a supplier with a commercial interest — the engagement approach exists precisely to place people like her. Silencing, buying off, or ducking the relationship all lose value or create risk.",
+  "Stakeholder management is about desired levels of engagement, not suppression. Nadia is a supplier with a commercial interest — the engagement approach exists precisely to place stakeholders like Nadia. Silencing, buying off, or ducking the relationship all lose value or create risk.",
 );
 
 mc(
@@ -215,7 +215,7 @@ mc(
     "Sam, because the project manager chases everything",
     "Airedale's own contracts manager, with no project interface",
   ],
-  "Work packages are agreed with team managers, and supplier-side management of their own subcontractors is their job — within the package's requirements. Sam's route is through Dev, not by skipping the line to Airedale, and the auditor receives what she needs when it is produced, but does not own its creation.",
+  "Work packages are agreed with team managers, and supplier-side management of their own subcontractors is their job — within the package's requirements. Sam's route is through Dev, not by skipping the line to Airedale, and the auditor receives what the audit needs when it is produced, but does not own its creation.",
 );
 
 mc(

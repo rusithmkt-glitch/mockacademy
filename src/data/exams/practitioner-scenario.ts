@@ -42,7 +42,7 @@ The refit finished on 20 December, two days late, and the gas upgrade came in £
       },
       {
         label: "Ruth — benefits and finance lead",
-        value: "A management accountant engaged two days a month. Re-forecasts the benefits at every stage boundary before the board meets. Quiet in meetings, but her exception report last quarter changed a supplier decision.",
+        value: "A management accountant engaged two days a month. Re-forecasts the benefits at every stage boundary before the board meets. Quiet in meetings, but Ruth's exception report last quarter changed a supplier decision.",
       },
       {
         label: "Sam — project manager",
@@ -62,7 +62,7 @@ The refit finished on 20 December, two days late, and the gas upgrade came in £
       },
       {
         label: "Priya — external auditor (accreditation body)",
-        value: "Assesses the Thorn Edge unit against the food safety standard. Her audit on 22 January is fixed; missing it means waiting six weeks for the next slot. She expects documented cleaning schedules and traceable batches before she arrives.",
+        value: "Assesses the Thorn Edge unit against the food safety standard. Priya's audit on 22 January is fixed; missing it means waiting six weeks for the next slot. Priya expects documented cleaning schedules and traceable batches before the visit.",
       },
       {
         label: "Northgate Coffee — key customer",

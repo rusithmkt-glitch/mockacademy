@@ -28,7 +28,7 @@ export const agilePractitionerMindsetModule: CourseModule = {
           id: "pap-m1-s1-1",
           paragraphs: [
             "Meet the project you will live in for this course: **Fern & Flour's Digital Shopfront** — the Leeds bakery replacing phone and fax wholesale ordering with an online portal. £180,000 of funding, a sixteen-month payback forecast, six two-week sprints grouped into three stages, and a release at the end of every second sprint because twenty pilot wholesalers have been promised early access.",
-            "The people: **Tom** owns the business case as executive; **Fern** is senior user *and* product owner; **Ruth** holds finance and benefits; **Sam** is project manager; **Ada** is scrum master; **Dev** leads the Mistry Build suppliers inside the delivery team; **Priya** reviews payment compliance from outside, and her check gates release two.",
+            "The people: **Tom** owns the business case as executive; **Fern** is senior user *and* product owner; **Ruth** holds finance and benefits; **Sam** is project manager; **Ada** is scrum master; **Dev** leads the Mistry Build suppliers inside the delivery team; **Priya** reviews payment compliance from outside, and that check gates release two.",
           ],
           scenario: {
             question: "The clock starts. Which numbers do you anchor first?",

@@ -89,7 +89,7 @@ export const agilePractitionerReferenceMaterials: NonNullable<
       },
       {
         label: "External gate",
-        value: "Priya reviews payment compliance; her check gates release 2",
+        value: "Priya reviews payment compliance; Priya's check gates release 2",
       },
     ],
   },

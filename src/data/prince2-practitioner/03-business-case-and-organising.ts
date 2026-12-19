@@ -303,7 +303,7 @@ export const businessCaseOrganisingModule: CourseModule = {
           id: "pm3-s3-3",
           heading: "Supplier and business views, honestly opposed",
           paragraphs: [
-            "Dev's Mistry Build wants the chiller bay procured early — it's clean margin and easy scheduling. Fern wants the bay *conditional* on contracted volumes, because idle capacity is her rent. Neither view is obstruction; they are the theme's two classic interests doing exactly what they're designed to do: argue, while the board decides.",
+            "Dev's Mistry Build wants the chiller bay procured early — it's clean margin and easy scheduling. Fern wants the bay *conditional* on contracted volumes, because idle capacity is Fern's rent. Neither view is obstruction; they are the theme's two classic interests doing exactly what they're designed to do: argue, while the board decides.",
             "The organising skill is keeping the argument visible and the decision single. When supplier preference silently becomes the plan because it was easiest to implement, the project has lost its balance of interests — and a question like 'what has gone wrong here?' has its answer.",
           ],
         },
