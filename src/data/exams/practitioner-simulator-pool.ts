@@ -21,7 +21,7 @@ mc(
   "At the stage two boundary, Ruth's updated forecast shows payback at seventeen months against Tom's eighteen-month limit. Which behaviour best applies continued business justification?",
   "The board reviews the updated business case and decides whether to continue, with the change request's impact assessed before any commitment",
   [
-    "Sam confirms continuation himself, because the project manager owns the business case",
+    "Sam confirms continuation without the board, because the project manager owns the business case",
     "The project continues automatically, because payback is still inside the limit",
     "Tom asks Dev to reduce the refit scope so the forecast improves before the board meets",
   ],
