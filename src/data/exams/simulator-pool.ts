@@ -1300,5 +1300,460 @@ mc(
   ],
   "Proportionate tailoring simplifies documents, reporting and cadence, but never removes a control. The business case keeps the project justified, project assurance keeps independent challenge for the board, and stage boundaries keep the board's commitment points. Removing any of them is not tailoring — it breaks the method.",
 );
+mc(
+  "Organising",
+  "A small project proposes one person as both executive and project manager. How must the project board respond?",
+  "Reject the combination, because the executive and project manager roles must be held by different people",
+  [
+    "Approve it, because small projects may combine any board and management roles",
+    "Approve it if project assurance is bought in from an external auditor",
+    "Reject it unless the senior user agrees to chair the stage boundaries",
+  ],
+  "The project manager is accountable to the project board, so the executive who leads that board cannot also manage the project. Direction and day-to-day management must stay separate.",
+);
+mc(
+  "Business case",
+  "Which is NOT a minimum requirement of the business case practice?",
+  "Delegating all financial risk tolerances to the senior supplier",
+  [
+    "Maintaining a business justification from start to finish",
+    "Defining management actions so outcomes are achieved and benefits realised",
+    "Defining who is responsible for the business case and benefits management",
+  ],
+  "The minimum requirements keep the justification alive, plan the benefits management actions and name the roles accountable for them. Tolerances are set by the board and corporate, not handed to a supplier.",
+);
+mc(
+  "Business case",
+  "Fern & Flour sets a range for how many new wholesale customers the York shop must win for the project to stay worthwhile. Where is this benefits tolerance recorded?",
+  "At project level, in the business case",
+  [
+    "At stage level, in each stage plan",
+    "At work package level, in the work package descriptions",
+    "At product level, in the product descriptions",
+  ],
+  "Benefits tolerance is set at project level and documented in the business case. Stage and work package tolerances cover time, cost and scope, not benefits.",
+);
+mc(
+  "Organising",
+  "Which is NOT a minimum requirement of the organisation practice?",
+  "Ensuring every project board member holds a PRINCE2 Practitioner qualification",
+  [
+    "Defining a project management team structure that covers every PRINCE2 role",
+    "Defining how the project will communicate with and engage its stakeholders",
+    "Documenting how change authority will be delegated, if it is delegated at all",
+  ],
+  "PRINCE2 requires the structure, roles and stakeholder communication to be defined, plus clear delegation of change authority where it is used. It never mandates qualifications for board members.",
+);
+mc(
+  "Progress",
+  "Kit forecasts the York fit-out stage will finish five days late. Stage time tolerance is ±2 days, although the project as a whole remains within project tolerance. What must Kit do?",
+  "Raise an exception report to the project board",
+  [
+    "Escalate straight to corporate management, skipping the board",
+    "Absorb the delay using the remaining project-level time tolerance",
+    "Ask the team manager to issue an exception plan to the board",
+  ],
+  "A forecast breach of stage tolerance is an exception the project manager cannot absorb, so it goes to the project board in an exception report. Project tolerance belongs to corporate or programme management, and only the board decides what happens next.",
+);
+mc(
+  "Risk",
+  "A contractor warns that ambiguous test results could trigger an extra £600 inspection. The stage budget is £12,400 with an upper tolerance of £12,800. How should the project manager treat the warning?",
+  "Assess its probability and response options, rather than booking it as a forecast stage exception",
+  [
+    "Report a forecast stage exception of £13,000 to the project board immediately",
+    "Pay the £600 now from the risk budget to make the warning go away",
+    "Instruct the team manager to rebaseline the stage plan budget at once",
+  ],
+  "A risk is not yet a forecast breach: its probability and response options are assessed and recorded in the risk register. Only a forecast breach of stage tolerance triggers an exception report.",
+);
+mc(
+  "Starting and initiating",
+  "Which product is NOT part of the project initiation documentation?",
+  "End stage report",
+  [
+    "Detailed business case",
+    "Quality management approach",
+    "Communication management approach",
+  ],
+  "The PID assembles the project definition, management approaches, plans and detailed business case at initiation. End stage reports are produced later, at each stage boundary.",
+);
+mc(
+  "Quality",
+  "How does PRINCE2 distinguish quality assurance from project assurance?",
+  "Quality assurance is independent of the project, while project assurance is independent of the project manager but reports to the project board",
+  [
+    "Quality assurance is done by the project manager and project assurance by team managers",
+    "Quality assurance covers specialist products only, while project assurance covers management products only",
+    "Quality assurance is mandatory, while project assurance can be dropped on agile projects",
+  ],
+  "Quality assurance checks that corporate standards and processes are followed, from outside the project. Project assurance gives the board its own independent view, so it sits inside the project but outside the project manager's control.",
+);
+mc(
+  "Principles",
+  "An organisation is adapting PRINCE2 to its own environment. Which element must never be tailored away?",
+  "The principles",
+  ["The practices", "The process flow", "The role descriptions"],
+  "Practices, processes, roles and products can all be tailored to suit the project. The seven principles are universal: a project that drops them is not being managed with PRINCE2.",
+);
+mc(
+  "Risk",
+  "Which is NOT a minimum requirement for managing risk on a PRINCE2 project?",
+  "Buying commercial insurance for every high-impact risk",
+  [
+    "Defining a risk management approach covering identification, assessment and communication",
+    "Maintaining a risk register of threats, opportunities, analysis and status",
+    "Checking whether risks could affect the continued business justification",
+  ],
+  "PRINCE2 requires a defined approach, a live register and a link back to the business case. Insurance is one possible risk response, never a mandatory one.",
+);
+mc(
+  "Issues",
+  "The board delegates a £10,000 change budget to the project manager, with a £1,500 limit per individual change. A request for change arrives costing £2,200, and £6,000 of the change budget remains. Can the project manager approve it?",
+  "No, because £2,200 exceeds the delegated limit of £1,500 per change",
+  [
+    "Yes, because the remaining £6,000 of change budget covers it",
+    "Yes, if the senior user confirms the change is operationally necessary",
+    "No, because project managers may never spend a change budget",
+  ],
+  "Delegation carries two limits: the total change budget and the value per decision. Exceeding either sends the decision up to the change authority or board, however much budget remains.",
+);
+mc(
+  "Progress",
+  "Which is NOT a minimum requirement of the progress practice?",
+  "Tracking every team member on automated Gantt software daily",
+  [
+    "Managing the project by stages",
+    "Setting tolerances and managing by exception against them",
+    "Reviewing the business justification whenever an exception is raised",
+  ],
+  "The progress practice requires stages, tolerances with manage-by-exception, and justification reviews at exceptions and stage boundaries. The tooling is the organisation's choice.",
+);
+mc(
+  "Progress",
+  "Which technique plots cumulative actual cost and progress against time, so tolerance breaches can be forecast early?",
+  "S-curve",
+  ["Milestone chart", "Product breakdown structure", "Probability-impact grid"],
+  "An S-curve charts cumulative cost or effort against time, making slippage and spend trends visible. Milestone charts show dates only, and the other two are planning and risk tools.",
+);
+mc(
+  "Progress",
+  "An agile team finishes a two-week sprint and releases a build to the test environment. How does PRINCE2 view that sprint?",
+  "As a delivery iteration inside an authorised management stage, not a stage boundary",
+  [
+    "As a formal stage boundary needing board authorisation before the next sprint",
+    "As an exception requiring an exception plan, because sprints replace stage plans",
+    "As a trigger to review the corporate portfolio objectives",
+  ],
+  "Management stages are governance checkpoints set by the board, and delivery iterations happen inside them. The board does not re-authorise the project every sprint.",
+);
+mc(
+  "Quality",
+  "In the project product description, how do customer quality expectations differ from acceptance criteria?",
+  "Expectations state the broad quality standards required, while acceptance criteria are a prioritised, measurable list of targets",
+  [
+    "Acceptance criteria describe broad standards, while expectations list measurable targets",
+    "Expectations apply to work packages, while acceptance criteria apply to corporate policy",
+    "Acceptance criteria may be tailored freely, while expectations are frozen once drafted",
+  ],
+  "Expectations capture the standards and experience the customer wants from the result; acceptance criteria turn them into a measurable, prioritised list used to accept the project product.",
+);
+mc(
+  "Principles",
+  "Which is NOT one of the seven PRINCE2 principles?",
+  "Mandatory use of critical path software",
+  ["Continued business justification", "Focus on products", "Manage by stages"],
+  "The seven principles include continued business justification, focus on products and manage by stages. PRINCE2 is tool-agnostic: no software is ever mandated.",
+);
+mc(
+  "Business case",
+  "Midway through the York shop project a new competitor opens and the forecast payback collapses, so the justification no longer holds. What must happen?",
+  "The executive stops or changes the project, following a project board review",
+  [
+    "The project manager continues until the stage funds are spent",
+    "The senior supplier absorbs the remaining costs",
+    "The team manager raises an exception report to corporate management",
+  ],
+  "Continued business justification is a principle: if the justification fails, the board reviews and the executive decides whether to stop or reshape the project. Spending remaining funds on a dead justification wastes money.",
+);
+mc(
+  "Organising",
+  "The project board represents three primary interests. Which role is NOT one of them?",
+  "Project support",
+  [
+    "Executive, representing the business interest",
+    "Senior user, representing those who will use the products",
+    "Senior supplier, representing those who will provide them",
+  ],
+  "The board balances business, user and supplier interests through the executive, senior user and senior supplier. Project support assists the project manager and holds no board interest.",
+);
+mc(
+  "Business case",
+  "Which statement about the benefits management approach is NOT correct?",
+  "It is written exclusively by external quality assurance auditors",
+  [
+    "It defines the management actions that will achieve the outcomes and realise the benefits",
+    "It is produced during initiating a project",
+    "After the project it is maintained by corporate, programme management or the customer",
+  ],
+  "The benefits management approach is a project product created at initiation and handed on for post-project benefits tracking. Auditors may review it but never own it.",
+);
+mc(
+  "Progress",
+  "What is the managing a stage boundary process mainly for?",
+  "Giving the board enough information to review the stage, approve the next stage plan and reconfirm the justification",
+  [
+    "Directing the day-to-day work packages inside a stage",
+    "Running post-project benefits reviews years after handover",
+    "Replacing the initiation stage on simple projects",
+  ],
+  "At each boundary the project manager reports on the closing stage and plans the next, so the board can authorise continued investment. Day-to-day direction happens in controlling a stage.",
+);
+mc(
+  "Plans",
+  "How can a product breakdown structure be expressed on an agile project?",
+  "As epics or user stories",
+  ["As team velocity charts", "As burn-down ledgers", "As organisational charts"],
+  "Product-based planning still applies in agile: the product breakdown structure simply appears as the backlog of epics and user stories rather than a product tree.",
+);
+mc(
+  "People",
+  "The new till software passes every functional test, yet counter staff say they have never practised the morning rush workflow on it. How should management read this?",
+  "Technical completion is not adoption: user readiness needs its own management attention",
+  [
+    "Close the project, because test evidence outweighs how users feel",
+    "Log a forecast cost exception before anyone uses the system",
+    "Hand the project manager's role to the software supplier",
+  ],
+  "PRINCE2 separates delivering products from preparing people to use them. Adoption and readiness sit with the senior user and the change approach, not with test scripts.",
+);
+mc(
+  "Quality",
+  "Which is NOT a minimum requirement of the quality practice?",
+  "Delegating every quality check to an external regulator",
+  [
+    "Defining a quality management approach covering quality control and assurance roles",
+    "Specifying quality criteria in each product description",
+    "Keeping records, such as a quality register, of planned and completed quality activities",
+  ],
+  "The quality practice requires a defined approach, criteria per product and evidence of what was checked. External regulators sit outside PRINCE2's requirements.",
+);
+mc(
+  "Risk",
+  "Which role owns the risk register day to day?",
+  "Project manager",
+  ["Senior supplier", "Executive", "Project board"],
+  "The project manager maintains the risk register and keeps it current. The board sets the risk approach and tolerances, and project support may help with the records.",
+);
+mc(
+  "Quality",
+  "What is the key structural difference between a product description and the project product description?",
+  "The project product description covers the whole project product with customer expectations and acceptance criteria, while product descriptions cover individual products",
+  [
+    "Team managers write the project product description and corporate writes product descriptions",
+    "Product descriptions are optional and the project product description is used only outside PRINCE2",
+    "The project product description holds stage tolerances and product descriptions hold benefits tolerances",
+  ],
+  "Every product gets a description with its quality criteria and method. The project product description sits above them, defining what the customer expects of the finished result and how it will be accepted.",
+);
+mc(
+  "Tailoring",
+  "When tailoring PRINCE2, which element may NOT be adapted, combined or split?",
+  "The seven principles",
+  ["Processes and their activities", "Roles and their appointments", "Management products and their formats"],
+  "Processes, roles and products flex to fit the project, as long as accountability and governance survive. The principles are the non-negotiable core.",
+);
+mc(
+  "Foundations",
+  "An assessment finds every project manager invents their own method from scratch. The organisation now adopts one standard PRINCE2-based corporate method. In P3M3 terms, what changes?",
+  "It moves from per-project processes to at least level 3, a defined corporate process",
+  [
+    "It drops from level 5 to level 1 because standardisation is rigid",
+    "Nothing changes, because PRINCE2 cannot affect a P3M3 score",
+    "It jumps straight to level 5 without embedding the method",
+  ],
+  "P3M3 level 2 is repeatable but project-by-project, while level 3 needs a standard corporate process. Reaching the higher levels still requires the method to be managed and embedded in practice.",
+);
+two(
+  "Starting and initiating",
+  "Which two describe what the lessons log is for?",
+  [
+    "Capturing lessons from earlier similar projects to inform the current plans",
+    "Recording new experience from this project so others can reuse it",
+    "Acting as a legally binding contract with suppliers",
+    "Replacing the need for a risk register",
+  ],
+  [1, 2],
+  "The lessons log looks both ways: it brings in experience from past projects and passes current experience on. It has no contractual force and never replaces risk management.",
+);
+mc(
+  "Issues",
+  "A change authority is appointed for the York shop. Which power is NOT delegated to it?",
+  "Extending the project-level finish date on its own authority",
+  [
+    "Approving or rejecting requests for change and off-specifications within its limits",
+    "Spending the change budget under the board's rules",
+    "Referring decisions upwards when its limits or the change budget would be exceeded",
+  ],
+  "The change authority decides within delegated limits and escalates beyond them. Project-level tolerances belong to corporate or programme management and are never the change authority's to move.",
+);
+mc(
+  "Business case",
+  "When is the outline business case created, and when does it become the detailed business case?",
+  "Created in starting up a project, refined in initiating a project",
+  [
+    "Created in directing a project, refined in closing a project",
+    "Created in managing product delivery, refined in controlling a stage",
+    "Created in managing a stage boundary, refined before the project exists",
+  ],
+  "The outline business case justifies the initiation work; during initiation it is developed into the detailed business case that the board approves with the PID.",
+);
+mc(
+  "Foundations",
+  "How does PRINCE2 treat specialist work such as software development lifecycles or engineering models?",
+  "It excludes them from its scope, expecting them to be integrated alongside the management products",
+  [
+    "It mandates one proprietary engineering lifecycle for all IT projects",
+    "It renames specialist deliverables as management products",
+    "It prohibits agile development methods",
+  ],
+  "PRINCE2 manages the management layer only. Specialist lifecycles slot in around it, which is why PRINCE2 blends with agile, engineering and other delivery methods.",
+);
+mc(
+  "Plans",
+  "Which factor does NOT influence how long a management stage should be?",
+  "A rule that every stage must last exactly 30 calendar days",
+  [
+    "The risk, uncertainty and complexity ahead",
+    "Where key decision points and investment gates fall",
+    "The balance between management overhead and level of control",
+  ],
+  "Stage length follows risk, decision points and the overhead-versus-control trade-off. PRINCE2 sets no fixed calendar length for stages.",
+);
+mc(
+  "Quality",
+  "What is the operational difference between quality control and quality assurance?",
+  "Quality control checks products against their agreed criteria, while quality assurance independently checks that the management and quality processes follow corporate policy",
+  [
+    "Quality control is done by corporate audit and quality assurance by team managers",
+    "Quality control applies to software and quality assurance to hardware",
+    "Quality control sets risk tolerances and quality assurance sets benefits tolerances",
+  ],
+  "Quality control is product-focused and happens inside the project; quality assurance is process-focused and independent of the project team.",
+);
+mc(
+  "Risk",
+  "A threat is estimated to cost £160,000 if it occurs, with a 25% probability. What is its expected value?",
+  "£40,000",
+  ["£160,000", "£400,000", "£120,000"],
+  "Expected value multiplies impact by probability: £160,000 × 0.25 = £40,000. It gives a single comparable figure for prioritising risks.",
+);
+two(
+  "Organising",
+  "Which two statements about business justification are correct?",
+  [
+    "The executive is ultimately accountable for the project's success and value for money",
+    "The senior user specifies the benefits and ensures the products are adopted to realise them",
+    "The executive writes the technical code for team work packages",
+    "The senior user approves the organisation's commercial loan terms",
+  ],
+  [1, 2],
+  "The executive owns the business case and value for money, while the senior user owns the benefits and makes sure operations actually adopt the products. Technical delivery and corporate finance sit elsewhere.",
+);
+mc(
+  "Organising",
+  "Which is NOT a core competency expected of a PRINCE2 project manager?",
+  "Deep specialist mastery of legal or engineering delivery tasks",
+  [
+    "Planning and time management",
+    "People management and communication",
+    "Problem solving and negotiation",
+  ],
+  "The project manager manages; specialists deliver the specialist work. PRINCE2 expects planning, communication and negotiation skills, not technical mastery of every trade.",
+);
+mc(
+  "Issues",
+  "A minor documentation deviation affects no other product, costs nothing extra and sits inside stage tolerance. What should the project manager do?",
+  "Take corrective action within their authority and record it, without escalating to the board",
+  [
+    "Stop all work and raise an exception report",
+    "Ask corporate management to disband the project board",
+    "Move the project-level finish date without approval",
+  ],
+  "Issues within delegated tolerance are resolved and logged by the project manager. Escalation is for forecast breaches, not for everything that goes slightly off.",
+);
+two(
+  "Delivering and closing",
+  "Which two trigger the closing a project process?",
+  [
+    "The final management stage approaching its planned end",
+    "A premature closure instruction from the project board",
+    "Every weekly checkpoint report being completed",
+    "The project mandate being submitted",
+  ],
+  [1, 2],
+  "Closure is planned at the end of the final stage, or forced early if the board instructs premature closure. Checkpoint reports and the mandate belong to other processes.",
+);
+mc(
+  "Business case",
+  "Which sequence correctly links project deliverables to strategic objectives?",
+  "Outputs enable business changes, which create outcomes, measured as benefits that contribute to objectives",
+  [
+    "Objectives create outputs, which generate dis-benefits without any business change",
+    "Benefits produce outputs, which let stage plans skip outcomes",
+    "Outcomes produce specialist outputs, which remove the need for a business case",
+  ],
+  "The chain runs outputs, business changes, outcomes, benefits, objectives. Skipping the business changes is why benefits so often fail to appear.",
+);
+mc(
+  "Progress",
+  "Which is NOT a progress evaluation technique recognised in PRINCE2?",
+  "Probability-impact grid",
+  ["Milestone chart", "S-curve", "Earned value analysis"],
+  "Milestone charts, S-curves and earned value analysis are the recognised progress techniques. Probability-impact grids belong to risk assessment.",
+);
+mc(
+  "Business case",
+  "The York shop project sits inside a wider expansion programme. How may the benefits management approach be handled?",
+  "It may sit within the programme's benefits realisation plan and be executed at programme level",
+  [
+    "It must be deleted, because programmes forbid project-level benefit tracking",
+    "It is handed to suppliers to execute during construction",
+    "It replaces the project initiation documentation",
+  ],
+  "Where a programme already tracks benefits, the project's approach can fold into the programme's plan rather than duplicate it.",
+);
+mc(
+  "Starting and initiating",
+  "Which set lists the four management approaches defined in the PID?",
+  "Quality, change control, risk and communication",
+  [
+    "Quality, benefits, risk and procurement",
+    "Change control, communication, lessons and configuration",
+    "Risk, communication, stage and benefits",
+  ],
+  "Initiation defines the quality, change control, risk and communication management approaches, alongside the benefits management approach that sits with the business case.",
+);
+mc(
+  "Delivering and closing",
+  "During planned closure, which activity is NOT the project manager's?",
+  "Authorising funding for the next project lifecycle",
+  [
+    "Preparing the end project report against the PID baseline",
+    "Confirming handover and operational acceptance are complete",
+    "Reviewing lessons and recommending follow-on actions",
+  ],
+  "The project manager reports, hands over and captures lessons. Authorising future investment belongs to the board and corporate or programme management.",
+);
+mc(
+  "Principles",
+  "Why must a PRINCE2 project have at least two management stages?",
+  "So planning and governance are in place before major delivery spend is committed",
+  [
+    "Because PRINCE2 software cannot process single-stage projects",
+    "So suppliers can take ownership of the business case",
+    "Because starting up a project counts as the delivery stage",
+  ],
+  "The initiation stage proves the project is worth planning in detail; the board then commits to delivery stages with eyes open. Starting up a project is pre-project work, not a stage.",
+);
 
 export const simulatorPoolQuestions = questions;
