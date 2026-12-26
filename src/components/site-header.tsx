@@ -2,14 +2,22 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import gsap from "gsap";
-import { ArrowRight, ChevronDown, LogOut, Menu, ShieldCheck, X } from "lucide-react";
+import {
+  ArrowRight,
+  ChevronDown,
+  ChevronRight,
+  LogOut,
+  Menu,
+  ShieldCheck,
+  X,
+} from "lucide-react";
 import { Logo } from "@/components/logo";
 import { buttonVariants } from "@/components/ui/button";
 import { signOut } from "@/lib/auth/actions";
 import type { Viewer } from "@/lib/auth/session";
-import type { HeaderNav, HeaderNavLink } from "@/data/nav-catalog";
+import type { HeaderNav, HeaderNavCategory } from "@/data/nav-catalog";
 import { cn } from "@/lib/utils";
 
 const navItems = [
@@ -23,22 +31,59 @@ function isActive(pathname: string, href: string) {
 }
 
 /**
- * Desktop hover dropdown for a primary nav item. The trigger still navigates
- * to the hub page; the panel opens on pointer enter and on keyboard focus,
- * animates with GSAP, and never renders in the mobile menu.
+ * A flyout panel that animates in with GSAP on mount. Used for the second and
+ * third cascade levels, which mount only while their parent row is hovered.
+ */
+function FlyoutPanel({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      gsap.set(el, { autoAlpha: 1, x: 0 });
+      return;
+    }
+    gsap.fromTo(
+      el,
+      { autoAlpha: 0, x: -6 },
+      { autoAlpha: 1, x: 0, duration: 0.16, ease: "power2.out" },
+    );
+  }, []);
+
+  return (
+    <div ref={ref} style={{ visibility: "hidden" }} className={className}>
+      {children}
+    </div>
+  );
+}
+
+/**
+ * Desktop hover cascade for a primary nav item: the trigger opens a panel of
+ * discipline categories; hovering a category flies out its certification
+ * families; hovering a family flies out its papers. Keyboard focus opens the
+ * first level and Escape closes everything. Never renders in the mobile menu.
  */
 function NavDropdown({
   item,
-  links,
+  categories,
   footer,
   pathname,
 }: {
   item: { href: string; label: string };
-  links: HeaderNavLink[];
+  categories: HeaderNavCategory[];
   footer: { href: string; label: string };
   pathname: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [openCategory, setOpenCategory] = useState<string | null>(null);
+  const [openFamily, setOpenFamily] = useState<string | null>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   const chevronRef = useRef<SVGSVGElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -59,7 +104,21 @@ function NavDropdown({
 
   function scheduleClose() {
     clearCloseTimer();
-    closeTimer.current = window.setTimeout(() => setOpen(false), 120);
+    closeTimer.current = window.setTimeout(() => {
+      setOpen(false);
+      setOpenCategory(null);
+      setOpenFamily(null);
+    }, 120);
+  }
+
+  function enterCategory(category: string) {
+    setOpenCategory(category);
+    setOpenFamily(null);
+  }
+
+  function leaveCategory() {
+    setOpenCategory(null);
+    setOpenFamily(null);
   }
 
   useEffect(() => {
@@ -89,7 +148,11 @@ function NavDropdown({
   useEffect(() => {
     if (!open) return;
     function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape") {
+        setOpen(false);
+        setOpenCategory(null);
+        setOpenFamily(null);
+      }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -107,6 +170,8 @@ function NavDropdown({
       onBlur={(event) => {
         if (!rootRef.current?.contains(event.relatedTarget as Node | null)) {
           setOpen(false);
+          setOpenCategory(null);
+          setOpenFamily(null);
         }
       }}
     >
@@ -136,26 +201,76 @@ function NavDropdown({
         <div
           ref={panelRef}
           style={{ visibility: "hidden" }}
-          className="w-[23rem] rounded-2xl border border-border bg-card p-2 shadow-soft"
+          className="w-[15rem] rounded-2xl border border-border bg-card p-2 shadow-soft"
         >
-          {links.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={cn(
-                "block rounded-xl px-3.5 py-2.5 transition-colors",
-                isActive(pathname, link.href)
-                  ? "bg-accent"
-                  : "hover:bg-muted",
-              )}
+          {categories.map((category) => (
+            <div
+              key={category.category}
+              className="relative"
+              onMouseEnter={() => enterCategory(category.category)}
+              onMouseLeave={leaveCategory}
             >
-              <span className="block text-sm font-medium leading-snug text-foreground">
-                {link.title}
-              </span>
-              <span className="mt-0.5 block text-xs text-muted-foreground">
-                {link.meta}
-              </span>
-            </Link>
+              <button
+                type="button"
+                className="flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-sm font-medium text-foreground transition-colors hover:bg-muted"
+              >
+                {category.category}
+                <ChevronRight
+                  className="size-3.5 text-muted-foreground"
+                  aria-hidden="true"
+                />
+              </button>
+              {openCategory === category.category ? (
+                <div className="absolute left-full top-0 z-10 pl-2">
+                  <FlyoutPanel className="w-[13rem] rounded-2xl border border-border bg-card p-2 shadow-soft">
+                    {category.families.map((family) => (
+                      <div
+                        key={family.family}
+                        className="relative"
+                        onMouseEnter={() => setOpenFamily(family.family)}
+                        onMouseLeave={() => setOpenFamily(null)}
+                      >
+                        <button
+                          type="button"
+                          className="flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-sm font-medium text-foreground transition-colors hover:bg-muted"
+                        >
+                          {family.family}
+                          <ChevronRight
+                            className="size-3.5 text-muted-foreground"
+                            aria-hidden="true"
+                          />
+                        </button>
+                        {openFamily === family.family ? (
+                          <div className="absolute left-full top-0 z-10 pl-2">
+                            <FlyoutPanel className="max-h-[70vh] w-[22rem] overflow-y-auto rounded-2xl border border-border bg-card p-2 shadow-soft">
+                              {family.links.map((link) => (
+                                <Link
+                                  key={link.href}
+                                  href={link.href}
+                                  className={cn(
+                                    "block rounded-xl px-3.5 py-2.5 transition-colors",
+                                    isActive(pathname, link.href)
+                                      ? "bg-accent"
+                                      : "hover:bg-muted",
+                                  )}
+                                >
+                                  <span className="block text-sm font-medium leading-snug text-foreground">
+                                    {link.title}
+                                  </span>
+                                  <span className="mt-0.5 block text-xs text-muted-foreground">
+                                    {link.meta}
+                                  </span>
+                                </Link>
+                              ))}
+                            </FlyoutPanel>
+                          </div>
+                        ) : null}
+                      </div>
+                    ))}
+                  </FlyoutPanel>
+                </div>
+              ) : null}
+            </div>
           ))}
           <div className="mt-1 border-t border-border/70 pt-1">
             <Link
@@ -210,19 +325,19 @@ export function SiteHeader({
           <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
             {navItems.map((item) => {
               const active = isActive(pathname, item.href);
-              const links =
+              const categories =
                 item.href === "/mock-exams"
                   ? nav?.exams
                   : item.href === "/learning"
                     ? nav?.courses
                     : undefined;
 
-              if (links?.length) {
+              if (categories?.length) {
                 return (
                   <NavDropdown
                     key={item.href}
                     item={item}
-                    links={links}
+                    categories={categories}
                     pathname={pathname}
                     footer={{
                       href: item.href,
