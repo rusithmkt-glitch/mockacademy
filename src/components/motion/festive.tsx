@@ -5,15 +5,23 @@ import gsap from "gsap";
 import { Badge } from "@/components/ui/badge";
 
 /**
- * Seasonal cheer, on from 1 December until Boxing Day. Everything is
- * decorative only: a candy ribbon above the header, real snowfall behind the
- * content, and a string of lights across the homepage hero. Nothing moves
- * for users who prefer reduced motion, and nothing captures clicks.
+ * Seasonal cheer, on from New Year's Eve until 2 January. Everything is
+ * decorative only: a gold-and-navy ribbon above the header, real confetti
+ * behind the content, and a string of sparkles across the homepage hero.
+ * Nothing moves for users who prefer reduced motion, and nothing captures
+ * clicks.
  */
 export function inFestiveSeason(now = new Date()) {
   const month = now.getMonth();
   const day = now.getDate();
-  return month === 11 && day <= 26;
+  // getMonth is 0-indexed: 11 = December, 0 = January. The window wraps the
+  // year, so it spans 31 Dec through 2 Jan.
+  return (month === 11 && day >= 31) || (month === 0 && day <= 2);
+}
+
+/** The year being welcomed: next year while still in December, else this one. */
+export function festiveYear(now = new Date()) {
+  return now.getMonth() === 11 ? now.getFullYear() + 1 : now.getFullYear();
 }
 
 /**
@@ -28,7 +36,7 @@ function useFestiveSeason() {
   );
 }
 
-/** Thin candy-cane stripe across the very top of the viewport. */
+/** Thin gold-and-navy celebratory stripe across the very top of the viewport. */
 export function FestiveRibbon() {
   const show = useFestiveSeason();
   if (!show) return null;
@@ -38,18 +46,21 @@ export function FestiveRibbon() {
       className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[5px]"
       style={{
         background:
-          "repeating-linear-gradient(115deg, #C9443F 0 14px, #FBF8F1 14px 22px, #3E7B5A 22px 36px, #FBF8F1 36px 44px)",
+          "repeating-linear-gradient(115deg, #1F2B59 0 16px, #F2C230 16px 26px, #1F2B59 26px 42px, #EE3F80 42px 48px)",
       }}
     />
   );
 }
 
+const confettiColors = ["#F2C230", "#EE3F80", "#A65EA4", "#3E7B5A", "#1F2B59"];
+
 /**
- * Snowfall overlay with two depth layers: far flakes are small, dim and
- * slow; near flakes are larger, brighter and quicker. Built imperatively
- * with GSAP after mount so the date gate never causes a hydration mismatch.
+ * Confetti overlay with two depth layers: far pieces are small, dim and slow;
+ * near pieces are larger, brighter and quicker. Each strip tumbles (spin) as it
+ * falls and sways side to side. Built imperatively with GSAP after mount so the
+ * date gate never causes a hydration mismatch.
  */
-export function FestiveSnow() {
+export function FestiveConfetti() {
   const layerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -60,28 +71,30 @@ export function FestiveSnow() {
     const ctx = gsap.context(() => {
       const isNarrow = window.innerWidth < 768;
       const layers = [
-        { count: isNarrow ? 18 : 34, size: [3, 6], opacity: [0.45, 0.65], dur: [16, 26] },
-        { count: isNarrow ? 12 : 22, size: [7, 12], opacity: [0.7, 1], dur: [9, 15] },
+        { count: isNarrow ? 20 : 40, size: [5, 9], opacity: [0.5, 0.75], dur: [14, 24] },
+        { count: isNarrow ? 14 : 26, size: [9, 15], opacity: [0.85, 1], dur: [8, 14] },
       ];
 
       for (const spec of layers) {
         for (let i = 0; i < spec.count; i += 1) {
-          const flake = document.createElement("span");
+          const piece = document.createElement("span");
           const size = spec.size[0] + Math.random() * (spec.size[1] - spec.size[0]);
-          flake.style.position = "absolute";
-          flake.style.width = `${size}px`;
-          flake.style.height = `${size}px`;
-          flake.style.borderRadius = "9999px";
-          flake.style.background = "#ffffff";
-          flake.style.boxShadow = `0 0 ${size * 2.2}px rgba(255,255,255,0.9)`;
-          flake.style.top = "-3vh";
-          flake.style.left = `${Math.random() * 100}vw`;
-          layer.appendChild(flake);
+          const width = size * (0.45 + Math.random() * 0.35);
+          piece.style.position = "absolute";
+          piece.style.width = `${width}px`;
+          piece.style.height = `${size}px`;
+          piece.style.borderRadius = "2px";
+          piece.style.background = confettiColors[i % confettiColors.length];
+          piece.style.top = "-4vh";
+          piece.style.left = `${Math.random() * 100}vw`;
+          layer.appendChild(piece);
 
-          gsap.set(flake, { opacity: 0 });
-          gsap.to(flake, {
+          const spin = (Math.random() < 0.5 ? -1 : 1) * (360 + Math.random() * 720);
+          gsap.set(piece, { opacity: 0, rotation: Math.random() * 360 });
+          gsap.to(piece, {
             y: "108vh",
-            x: `+=${(Math.random() - 0.5) * 160}`,
+            x: `+=${(Math.random() - 0.5) * 180}`,
+            rotation: `+=${spin}`,
             opacity:
               spec.opacity[0] +
               Math.random() * (spec.opacity[1] - spec.opacity[0]),
@@ -90,9 +103,9 @@ export function FestiveSnow() {
             repeat: -1,
             delay: Math.random() * 14,
           });
-          gsap.to(flake, {
-            x: `+=${24 + Math.random() * 36}`,
-            duration: 2.5 + Math.random() * 2.5,
+          gsap.to(piece, {
+            x: `+=${20 + Math.random() * 40}`,
+            duration: 2 + Math.random() * 2.5,
             ease: "sine.inOut",
             yoyo: true,
             repeat: -1,
@@ -116,17 +129,21 @@ export function FestiveSnow() {
   );
 }
 
-const bulbColors = ["#F2C230", "#C9443F", "#A65EA4", "#3E7B5A", "#EE3F80"];
+const sparkColors = ["#F2C230", "#F2C230", "#EE3F80", "#F2C230", "#A65EA4"];
+
+/** A four-point sparkle centred on the origin, sized in user units. */
+const SPARKLE_PATH =
+  "M0 -7 L1.9 -1.9 L7 0 L1.9 1.9 L0 7 L-1.9 1.9 L-7 0 L-1.9 -1.9 Z";
 
 /**
- * A string of lights slung across the hero. The wire renders statically;
- * bulbs are placed along the path after mount and twinkle via GSAP.
+ * A string of sparkles slung across the hero. The wire renders statically;
+ * sparkles are placed along the path after mount and twinkle via GSAP.
  */
 export function FestiveGarland() {
   const show = useFestiveSeason();
   const pathRef = useRef<SVGPathElement>(null);
   const groupRef = useRef<SVGGElement>(null);
-  const [bulbs, setBulbs] = useState<{ x: number; y: number }[]>([]);
+  const [sparks, setSparks] = useState<{ x: number; y: number; s: number }[]>([]);
 
   useEffect(() => {
     const path = pathRef.current;
@@ -136,18 +153,18 @@ export function FestiveGarland() {
     const points = Array.from({ length: count }, (_, i) => {
       const t = (i + 0.5) / count;
       const p = path.getPointAtLength(total * t);
-      return { x: p.x, y: p.y };
+      return { x: p.x, y: p.y, s: 0.75 + Math.random() * 0.55 };
     });
-    setBulbs(points);
+    setSparks(points);
   }, [show]);
 
   useEffect(() => {
     const group = groupRef.current;
-    if (!group || !bulbs.length) return;
+    if (!group || !sparks.length) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const ctx = gsap.context(() => {
-      gsap.to(group.querySelectorAll("circle"), {
-        opacity: 0.35,
+      gsap.to(group.querySelectorAll("path"), {
+        opacity: 0.3,
         duration: () => 0.8 + Math.random() * 1.4,
         yoyo: true,
         repeat: -1,
@@ -156,7 +173,7 @@ export function FestiveGarland() {
       });
     }, group);
     return () => ctx.revert();
-  }, [bulbs]);
+  }, [sparks]);
 
   if (!show) return null;
 
@@ -171,33 +188,22 @@ export function FestiveGarland() {
         ref={pathRef}
         d="M-20 8 C 200 62, 420 66, 620 30 C 820 -6, 1020 30, 1220 64"
         fill="none"
-        stroke="#3E7B5A"
-        strokeWidth="2.5"
+        stroke="#1F2B59"
+        strokeWidth="2"
         strokeLinecap="round"
-        opacity="0.85"
+        opacity="0.55"
       />
       <g ref={groupRef}>
-        {bulbs.map((bulb, index) => (
-          <g key={`${bulb.x}-${index}`}>
-            <line
-              x1={bulb.x}
-              y1={bulb.y}
-              x2={bulb.x}
-              y2={bulb.y + 9}
-              stroke="#1F2B59"
-              strokeWidth="1.4"
-              opacity="0.55"
-            />
-            <circle
-              cx={bulb.x}
-              cy={bulb.y + 15}
-              r="5.5"
-              fill={bulbColors[index % bulbColors.length]}
-              style={{
-                filter: `drop-shadow(0 0 5px ${bulbColors[index % bulbColors.length]})`,
-              }}
-            />
-          </g>
+        {sparks.map((spark, index) => (
+          <path
+            key={`${spark.x}-${index}`}
+            transform={`translate(${spark.x} ${spark.y}) scale(${spark.s})`}
+            d={SPARKLE_PATH}
+            fill={sparkColors[index % sparkColors.length]}
+            style={{
+              filter: `drop-shadow(0 0 5px ${sparkColors[index % sparkColors.length]})`,
+            }}
+          />
         ))}
       </g>
     </svg>
@@ -213,19 +219,19 @@ export function FestiveBadge() {
   if (!show) return null;
 
   return (
-    <Badge tone="mint" className="px-3.5 py-1.5 text-[0.66rem] uppercase tracking-[0.14em]">
+    <Badge tone="gold" className="px-3.5 py-1.5 text-[0.66rem] uppercase tracking-[0.14em]">
       <svg
         viewBox="0 0 24 24"
-        className="size-3 text-plum"
+        className="size-3"
         fill="none"
         stroke="currentColor"
         strokeWidth="2"
         strokeLinecap="round"
         aria-hidden="true"
       >
-        <path d="M12 2v20M4 6l16 12M20 6L4 18M12 6l-3-3M12 6l3-3M12 18l-3 3M12 18l3 3" />
+        <path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3" />
       </svg>
-      Merry studying — happy holidays
+      Happy {festiveYear()} — new year, new skills
     </Badge>
   );
 }
