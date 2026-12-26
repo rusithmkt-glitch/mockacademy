@@ -14,17 +14,31 @@ export interface Guide {
   title: string;
   metaTitle: string;
   description: string;
+  /** Certification chip shown above the title, e.g. "PRINCE2 7th edition". */
+  badge: string;
   intro: string[];
   sections: GuideSection[];
   faq: GuideFaq[];
   updated: string;
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
+  /** Trademark + independence notice rendered at the foot of the guide. */
+  disclaimer: string;
 }
+
+const PRINCE2_BADGE = "PRINCE2 7th edition";
+const ITIL_BADGE = "ITIL 5 Foundation";
+
+const PRINCE2_DISCLAIMER =
+  "PRINCE2® is a registered trademark of the PeopleCert group. MockAcademy is independent and not affiliated with, endorsed by or licensed by PeopleCert. Always confirm current exam rules with PeopleCert before booking.";
+const ITIL_DISCLAIMER =
+  "ITIL® is a registered trademark of the PeopleCert group. MockAcademy is independent and not affiliated with, endorsed by or licensed by PeopleCert. Always confirm current exam rules with PeopleCert before booking.";
 
 export const guides: Guide[] = [
   {
     slug: "free-prince2-foundation-mock-exam",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "Free PRINCE2 7th edition Foundation mock exams",
     metaTitle: "Free PRINCE2 Foundation Mock Exam (7th Edition)",
     description:
@@ -82,6 +96,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "prince2-foundation-exam-format-pass-mark",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "PRINCE2 Foundation exam format and pass mark (7th edition)",
     metaTitle: "PRINCE2 Foundation Exam Format & Pass Mark (7th Ed)",
     description:
@@ -147,6 +163,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "prince2-7-principles-explained",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "The seven PRINCE2 principles, explained simply",
     metaTitle: "The 7 PRINCE2 Principles Explained (7th Edition)",
     description:
@@ -217,6 +235,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "how-to-pass-prince2-foundation",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "How to pass PRINCE2 Foundation: a four-week study plan",
     metaTitle: "How to Pass PRINCE2 Foundation — 4-Week Study Plan",
     description:
@@ -278,6 +298,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "prince2-foundation-vs-practitioner",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "PRINCE2 Foundation vs Practitioner: which should you take?",
     metaTitle: "PRINCE2 Foundation vs Practitioner (7th Edition)",
     description:
@@ -332,6 +354,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "prince2-practitioner-exam-format-pass-mark",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "PRINCE2 Practitioner exam format and pass mark (7th edition)",
     metaTitle: "PRINCE2 Practitioner Exam Format & Pass Mark (7th Ed)",
     description:
@@ -410,6 +434,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "how-to-pass-prince2-practitioner",
+    badge: PRINCE2_BADGE,
+    disclaimer: PRINCE2_DISCLAIMER,
     title: "How to pass PRINCE2 Practitioner: a four-week study plan",
     metaTitle: "How to Pass PRINCE2 Practitioner — 4-Week Plan",
     description:
@@ -485,6 +511,326 @@ export const guides: Guide[] = [
     updated: "2026-12-01",
     primaryCta: { label: "Practise with the simulator", href: "/mock-exams/prince2-7th-edition-practitioner-simulator" },
     secondaryCta: { label: "Study the Practitioner course", href: "/learning/prince2-practitioner" },
+  },
+  {
+    slug: "free-itil-5-foundation-mock-exam",
+    badge: ITIL_BADGE,
+    disclaimer: ITIL_DISCLAIMER,
+    title: "Free ITIL 5 Foundation mock exam",
+    metaTitle: "Free ITIL 5 Foundation Mock Exam",
+    description:
+      "Sit a free ITIL Foundation (Version 5) mock exam: 40 questions, 60 minutes, 65% pass mark. A random-draw simulator with a fresh paper every attempt and full answer review.",
+    intro: [
+      "The quickest way to find out whether you are ready for the ITIL Foundation exam is to sit a full paper under exam conditions. Reading the syllabus feels productive; a timed mock tells you the truth.",
+      "MockAcademy offers a free ITIL Foundation (Version 5) simulator built around the current syllabus. No payment, no trial, no card — create a free account and start. Every attempt draws a fresh paper, so you cannot pass it from memory.",
+    ],
+    sections: [
+      {
+        heading: "How the simulator works",
+        paragraphs: [
+          "The simulator draws 40 multiple-choice questions at random from a bank of 118 on every attempt. You have 60 minutes, the paper is closed book, and you need 26 of 40 — 65% — to pass. That matches the shape of the live ITIL Foundation (Version 5) exam.",
+          "Because each attempt is a new paper, the simulator is the closer check of exam readiness in your final weeks. You can sit it up to ten times, and every attempt comes with a full answer review.",
+        ],
+        bullets: [
+          "40 single-answer multiple-choice questions, 60 minutes, closed book.",
+          "Pass mark: 26 correct (65%).",
+          "A fresh random paper on each of up to ten attempts.",
+          "Questions are original practice items written around the Version 5 syllabus — not copies of live exam questions.",
+          "Answers save as you go, the timer runs on the server, and scoring happens securely after you submit.",
+        ],
+      },
+      {
+        heading: "How to get the most out of a mock",
+        paragraphs: [
+          "Treat the first attempt like the real thing: one sitting, no notes, no pausing. A comfortable open-book score tells you very little about exam day, and ITIL Foundation is closed book.",
+          "Afterwards, the review is where the learning happens. Every question comes with an explanation, and your result breaks down by syllabus area so you know exactly where to study next.",
+        ],
+        bullets: [
+          "Note the syllabus area behind each wrong answer, not just the correct letter.",
+          "Revisit the weak areas — key concepts, the four dimensions, the guiding principles, the practices — then sit another fresh paper.",
+          "Finish with back-to-back attempts: new questions every time prove the knowledge stuck rather than the paper did.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is the mock exam really free?",
+        answer:
+          "Yes. The ITIL Foundation simulator is free with a MockAcademy account, which is also free. There is no card requirement and no trial period.",
+      },
+      {
+        question: "Are these real PeopleCert exam questions?",
+        answer:
+          "No. Every question is an original practice item written around the ITIL Foundation (Version 5) syllabus. Real exam items are confidential and are never published.",
+      },
+      {
+        question: "Is this ITIL 4 or ITIL 5?",
+        answer:
+          "Version 5 only. ITIL 4 modules are being retired and sunset on 31 December 2027, so practising on Version 4 material would prepare you for an exam that is going away.",
+      },
+      {
+        question: "How many attempts do I get?",
+        answer:
+          "Ten, each drawing a different random paper and each with a full answer review and syllabus-area breakdown.",
+      },
+    ],
+    updated: "2026-12-26",
+    primaryCta: { label: "Sit the free ITIL simulator", href: "/mock-exams/itil-5-foundation-exam-simulator" },
+    secondaryCta: { label: "Browse all mock exams", href: "/mock-exams" },
+  },
+  {
+    slug: "itil-5-foundation-exam-format-pass-mark",
+    badge: ITIL_BADGE,
+    disclaimer: ITIL_DISCLAIMER,
+    title: "ITIL 5 Foundation exam format and pass mark",
+    metaTitle: "ITIL 5 Foundation Exam Format & Pass Mark",
+    description:
+      "ITIL Foundation (Version 5) exam: 40 multiple-choice questions, 60 minutes, 26 marks to pass (65%), closed book. Format, the eight syllabus areas and how to prepare.",
+    intro: [
+      "Before you book the ITIL Foundation exam, know exactly what you are walking into. The Version 5 Foundation paper is short, sharp and entirely multiple choice — there are no essays and no scenario booklets to manage.",
+      "Version 5 is now the live Foundation exam, and ITIL 4 modules sunset on 31 December 2027. Here is the shape of the paper, and what each rule means for your preparation.",
+    ],
+    sections: [
+      {
+        heading: "The paper at a glance",
+        paragraphs: [
+          "The Foundation exam is a one-hour, closed-book paper of 40 multiple-choice questions. Each question has four options and one correct answer, and you need 26 of 40 — 65% — to pass. There is no negative marking, so never leave a question blank.",
+        ],
+        bullets: [
+          "40 questions, each with four options and one correct answer.",
+          "60 minutes — about ninety seconds per question on average.",
+          "Pass mark: 26 correct (65%).",
+          "Closed book: no manual, no notes.",
+          "Question styles include classic single-answer and list questions asking which option does or does not apply.",
+        ],
+      },
+      {
+        heading: "The eight syllabus areas",
+        paragraphs: [
+          "The paper samples broadly across the Version 5 syllabus. Candidates who fail usually do so because whole areas were skipped, not because the questions were obscure. Know what each area covers and you can spread your revision evenly.",
+        ],
+        bullets: [
+          "Key concepts — value, services, outcomes, outputs, utility and warranty.",
+          "The four dimensions — organisations and people; information and technology; partners and suppliers; value streams and processes.",
+          "Lifecycle and value streams — how value is planned, delivered and improved.",
+          "The seven guiding principles.",
+          "Value system and governance.",
+          "Management practices.",
+          "Continual improvement.",
+          "AI and other frameworks.",
+        ],
+      },
+      {
+        heading: "What the 65% pass mark really demands",
+        paragraphs: [
+          "Sixty-five percent is a higher bar than many Foundation exams, and the syllabus is broad. You cannot afford to leave two or three areas untouched. Aim to score comfortably above the threshold in practice — around 72–75% on fresh questions — so exam-day nerves have room to cost you a few marks without costing you the pass.",
+        ],
+      },
+      {
+        heading: "Time management on the day",
+        paragraphs: [
+          "Ninety seconds per question is comfortable if you work in passes. Answer everything you know immediately, flag anything that needs thought, and return to the flagged questions with your remaining time.",
+          "Do not spend four minutes wrestling one question while easy marks sit unanswered at the end of the paper. Every question is worth the same single mark.",
+        ],
+        bullets: [
+          "First pass: answer the questions you know cold.",
+          "Second pass: work through your flagged questions.",
+          "Final minutes: guess anything still blank — there is no penalty.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Is the ITIL Foundation exam open book?",
+        answer:
+          "No. Foundation is closed book. You cannot take the publication or any notes into the exam.",
+      },
+      {
+        question: "Should I study ITIL 4 or ITIL 5?",
+        answer:
+          "Study Version 5. It is the live Foundation exam, and ITIL 4 modules sunset on 31 December 2027. Version 4 material would prepare you for a syllabus that is being retired.",
+      },
+      {
+        question: "Do I need experience or prerequisites?",
+        answer:
+          "No. ITIL Foundation has no prerequisites — you do not need service-management experience or a prior qualification to sit it.",
+      },
+      {
+        question: "How much does the exam cost?",
+        answer:
+          "PeopleCert sets the exam fee and it varies by region and booking route, often bundled with training. Check the current price with PeopleCert before booking. MockAcademy's practice papers are free.",
+      },
+    ],
+    updated: "2026-12-26",
+    primaryCta: { label: "Practise under exam conditions", href: "/mock-exams/itil-5-foundation-exam-simulator" },
+    secondaryCta: { label: "Browse all mock exams", href: "/mock-exams" },
+  },
+  {
+    slug: "itil-5-guiding-principles-explained",
+    badge: ITIL_BADGE,
+    disclaimer: ITIL_DISCLAIMER,
+    title: "The seven ITIL guiding principles, explained simply",
+    metaTitle: "The 7 ITIL Guiding Principles Explained (Version 5)",
+    description:
+      "The seven ITIL guiding principles explained in plain English with a bakery example: focus on value, start where you are, progress iteratively, collaborate, think holistically, keep it simple, optimise and automate.",
+    intro: [
+      "The seven guiding principles are the backbone of ITIL. Practices can be adapted and processes scaled, but the principles are the habits of mind that make service management work. Learn these properly and much of the syllabus falls into place.",
+      "To keep them concrete, imagine Fern & Flour, a Leeds bakery running its online ordering service and opening a second shop in York. Every principle below is applied to that one organisation.",
+    ],
+    sections: [
+      {
+        heading: "1. Focus on value",
+        paragraphs: [
+          "Everything you do should link back to value for the customer or stakeholder. Before starting any work, ask who it is for and what outcome it creates. Value is perceived by the person receiving it, not by the team producing the output.",
+          "At Fern & Flour, a faster checkout is only valuable if customers actually abandon fewer baskets. A feature nobody uses creates cost, not value.",
+        ],
+      },
+      {
+        heading: "2. Start where you are",
+        paragraphs: [
+          "Do not throw away what already works. Assess the current state through direct observation where possible, and reuse or improve existing services rather than starting from scratch every time.",
+          "Before rebuilding its ordering page, Fern & Flour looks at how customers use the one that exists today. The data is useful, but watching a few real orders tells the team more than any report.",
+        ],
+      },
+      {
+        heading: "3. Progress iteratively with feedback",
+        paragraphs: [
+          "Organise work into smaller, manageable pieces and use feedback at each step to shape what comes next. A series of small improvements beats one big-bang change you cannot evaluate until it is too late.",
+          "Fern & Flour rolls the new delivery-slot booking out to one neighbourhood first, reads the feedback, and only then widens it across Leeds and York.",
+        ],
+      },
+      {
+        heading: "4. Collaborate and promote visibility",
+        paragraphs: [
+          "Work across boundaries and share information openly. Hidden work and siloed teams produce duplicated effort and surprises. Involve the people who do and use the work, and make progress visible to everyone affected.",
+          "When the bakery changes its allergen-labelling process, the bakers, the delivery drivers and the customer-service team all see the change and the reason for it — not just the final instruction.",
+        ],
+      },
+      {
+        heading: "5. Think and work holistically",
+        paragraphs: [
+          "No service stands alone. Consider all four dimensions — organisations and people, information and technology, partners and suppliers, and value streams and processes — because a change in one ripples through the others.",
+          "A brilliant new ordering system still fails if the staff are not trained to use it, or if the courier contract cannot support the delivery volumes it promises.",
+        ],
+      },
+      {
+        heading: "6. Keep it simple and practical",
+        paragraphs: [
+          "Use the minimum number of steps necessary to accomplish an objective. If a process, step or control provides no value, eliminate it. Simplicity is not laziness — it is removing everything that does not earn its place.",
+          "Fern & Flour's online order takes three taps, not nine. Every extra field is a chance for a customer to give up mid-order.",
+        ],
+      },
+      {
+        heading: "7. Optimise and automate",
+        paragraphs: [
+          "Make the work as effective as it can be before you automate it. Automating a broken process only produces broken results faster. First optimise the human steps, then automate what genuinely benefits — usually repetitive, high-volume work.",
+          "The bakery automates its order confirmations because they are frequent and rule-based. It keeps the decision on a bespoke wedding order with a person, because judgement does not automate well.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "How are the guiding principles tested in the exam?",
+        answer:
+          "Mostly through short scenarios that ask which principle best fits a situation, or which principle a described behaviour represents. Know each principle by name and by the behaviour it drives, not just by definition.",
+      },
+      {
+        question: "Do I need to memorise all seven?",
+        answer:
+          "Yes. You should be able to name all seven and recognise each one in a scenario. A common trap is an option that sounds sensible but belongs to another framework — 'manage by exception', for instance, is a PRINCE2 principle, not an ITIL one.",
+      },
+      {
+        question: "Are these the same principles as ITIL 4?",
+        answer:
+          "ITIL Foundation (Version 5) is built around these seven guiding principles. Study them as they appear in the current Version 5 syllabus rather than relying on older summaries.",
+      },
+    ],
+    updated: "2026-12-26",
+    primaryCta: { label: "Practise with the simulator", href: "/mock-exams/itil-5-foundation-exam-simulator" },
+    secondaryCta: { label: "Browse all mock exams", href: "/mock-exams" },
+  },
+  {
+    slug: "how-to-pass-itil-5-foundation",
+    badge: ITIL_BADGE,
+    disclaimer: ITIL_DISCLAIMER,
+    title: "How to pass ITIL 5 Foundation: a four-week study plan",
+    metaTitle: "How to Pass ITIL 5 Foundation — 4-Week Plan",
+    description:
+      "A practical four-week plan to pass ITIL Foundation (Version 5): learn the key concepts, drill the four dimensions and guiding principles, cover the practices and sit timed simulations.",
+    intro: [
+      "ITIL Foundation rewards preparation far more than talent. It is a closed-book, recall-and-recognition paper: you either know what a term means and can spot the right principle in a scenario, or you do not.",
+      "This four-week plan assumes no prior service-management background and about an hour on weekdays plus a longer weekend session. Work through the syllabus areas in order, then spend the final week on fresh timed papers.",
+    ],
+    sections: [
+      {
+        heading: "Week 1 — key concepts and a baseline",
+        paragraphs: [
+          "Start with the vocabulary the rest of the syllabus depends on: value, services, outcomes and outputs, utility and warranty, and the difference between a service provider and a service consumer. Everything later is built on these, so do not rush them.",
+          "Sit one simulator paper cold before you study, purely to baseline yourself. Expect it to feel slow and the score to be low — that is the point. You now know which syllabus areas to attack first.",
+        ],
+        bullets: [
+          "Learn the key concepts until you can explain each in one sentence with an example.",
+          "Use a running example — Fern & Flour's online ordering service works well — to anchor abstract terms.",
+          "Sit one cold simulator attempt for a baseline; note the syllabus-area breakdown.",
+        ],
+      },
+      {
+        heading: "Week 2 — the four dimensions and the guiding principles",
+        paragraphs: [
+          "These two areas carry a large share of the marks and are where scenario questions concentrate. For the four dimensions — organisations and people, information and technology, partners and suppliers, and value streams and processes — be able to recognise which dimension a problem belongs to.",
+          "For the seven guiding principles, learn each by name and by the behaviour it drives, then practise matching scenarios to principles. The exam rarely asks for a definition; it asks which principle a described action represents.",
+        ],
+        bullets: [
+          "Four dimensions: know what each covers and a one-line example.",
+          "Seven guiding principles: name them all and recognise each in a scenario.",
+          "Watch for distractors borrowed from other frameworks — 'manage by exception' is PRINCE2, not ITIL.",
+        ],
+      },
+      {
+        heading: "Week 3 — lifecycle, governance, practices and continual improvement",
+        paragraphs: [
+          "Cover the remaining syllabus areas: the service value system and governance, the lifecycle and value streams, the management practices, continual improvement, and the AI-and-other-frameworks area. Foundation tests breadth over depth here, so aim for confident recognition rather than expert detail.",
+          "Keep a running list of every question you get wrong and why. Most late-stage improvement comes from closing these specific gaps, not from re-reading material you already know.",
+        ],
+      },
+      {
+        heading: "Week 4 — timed simulations and weak spots",
+        paragraphs: [
+          "Now rehearse the real thing. Sit full-length papers under exam conditions: 40 questions, 60 minutes, closed book, one sitting. Random-draw simulators are ideal because a fresh paper every time is exactly what exam day feels like — you cannot coast on memory of a previous sitting.",
+          "Between attempts, review every wrong answer and work through your weak-area list. Aim to score comfortably above 65% on fresh papers before you book your exam slot — around 72% or better leaves room for a bad question or a slow patch.",
+        ],
+        bullets: [
+          "At least three full timed simulations in the final week.",
+          "Stop new material two days out; review your weak-area list only.",
+          "Book the exam once fresh-paper scores sit consistently above the pass mark.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "How long do most people need to prepare?",
+        answer:
+          "With no service-management background, around four weeks of an hour on weekdays plus a weekend session is realistic. Experienced practitioners can compress this, but the closed-book recall still needs deliberate practice.",
+      },
+      {
+        question: "Can I use my ITIL 4 study material?",
+        answer:
+          "Not for the Foundation exam. Study Version 5 material — ITIL 4 modules sunset on 31 December 2027 and the live Foundation paper is Version 5. Older summaries may mislead you on terminology and syllabus areas.",
+      },
+      {
+        question: "What score should I aim for in practice?",
+        answer:
+          "Target around 72% on fresh random papers. The pass mark is 65% (26 of 40), and a practice buffer absorbs exam-day nerves and one or two questions that read awkwardly under pressure.",
+      },
+      {
+        question: "What happens if I fail?",
+        answer:
+          "You can retake the exam; PeopleCert sets the retake rules and waiting periods, so check the current position with them. Your syllabus-area breakdown shows exactly which areas to fix before the next attempt.",
+      },
+    ],
+    updated: "2026-12-26",
+    primaryCta: { label: "Practise with the simulator", href: "/mock-exams/itil-5-foundation-exam-simulator" },
+    secondaryCta: { label: "Browse all mock exams", href: "/mock-exams" },
   },
 ];
 

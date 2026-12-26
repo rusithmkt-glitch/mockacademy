@@ -95,7 +95,7 @@ export default async function GuidePage({
           </nav>
 
           <header data-reveal className="mx-auto mt-10 max-w-3xl">
-            <Badge tone="lavender">PRINCE2 7th edition</Badge>
+            <Badge tone="lavender">{guide.badge}</Badge>
             <h1 className="display mt-4 text-balance text-3xl leading-[1.12] text-foreground sm:text-4xl">
               {guide.title}
             </h1>
@@ -198,10 +198,7 @@ export default async function GuidePage({
             </section>
 
             <p className="text-[0.68rem] leading-relaxed text-muted-foreground">
-              PRINCE2® is a registered trademark of the PeopleCert group.
-              MockAcademy is independent and not affiliated with, endorsed by or
-              licensed by PeopleCert. Always confirm current exam rules with
-              PeopleCert before booking.
+              {guide.disclaimer}
             </p>
 
             <nav aria-label="More guides" className="border-t border-border pt-6">
