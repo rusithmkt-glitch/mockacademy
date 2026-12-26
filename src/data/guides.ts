@@ -38,7 +38,7 @@ export const guides: Guide[] = [
         heading: "The two papers, and when to use each",
         paragraphs: [
           "The Foundation Mock Exam is a fixed 60-question paper. The questions stay the same on every attempt, so your score works like a benchmark: sit it early for a baseline, then retake it after studying to measure real progress.",
-          "The Foundation Exam Simulator draws 60 questions at random from a bank of 171 on every attempt. You cannot pass it from memory, which makes it the closer check of exam readiness in your final weeks.",
+          "The Foundation Exam Simulator draws 60 questions at random from a bank of 223 on every attempt. You cannot pass it from memory, which makes it the closer check of exam readiness in your final weeks.",
         ],
         bullets: [
           "Foundation papers: 60 multiple-choice questions, 60 minutes, 60% to pass, closed book. The Practitioner paper is 56 items worth 68 marks in 2 hours 30, open book, pass at 38 marks.",

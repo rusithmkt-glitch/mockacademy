@@ -1756,4 +1756,584 @@ mc(
   "The initiation stage proves the project is worth planning in detail; the board then commits to delivery stages with eyes open. Starting up a project is pre-project work, not a stage.",
 );
 
+// Additional practice batch (26)
+mc(
+  "Business case",
+  "A community pilot has spent £16,600 so far, but supplier delays mean another £20,000 is needed to finish. Analysis confirms the remaining benefits still justify the extra spend. How should the project board decide?",
+  "Judge only whether the future £20,000 is justified by the remaining benefits, risks and alternatives",
+  [
+    "Continue in order to recover the £16,600 already invested",
+    "Stop immediately, because any overspend ends the business case",
+    "Claim a refund of the £16,600 before funding the remainder",
+  ],
+  "Money already spent is a sunk cost and cannot be recovered either way. Continued business justification looks forward: the board compares the remaining investment against the remaining benefits, risks and options.",
+);
+mc(
+  "Issues",
+  "A team manager finds that a delivered component fails its approved specification but believes the flaw can be tolerated safely. Who can approve a concession for this off-specification?",
+  "The project board, or a change authority where the power has been delegated",
+  [
+    "The team manager, once it is noted in the next checkpoint report",
+    "The project manager, as part of day-to-day issue handling",
+    "The project assurance adviser, as it is a quality finding",
+  ],
+  "A concession accepts a departure from an approved quality baseline, so it sits with the project board unless the change control approach delegates it to a change authority. The project manager can record and recommend, not approve.",
+);
+mc(
+  "Starting and initiating",
+  "Which statement about the management approaches in the PID is NOT correct?",
+  "Corporate policies automatically override project controls, so tailoring never needs documenting in the PID",
+  [
+    "Where a corporate strategy exists, the PID should reference it rather than repeat its full text",
+    "Where no corporate strategy exists, a bespoke approach must be defined in the PID",
+    "The communication management approach must show how information flows to corporate, programme or customer layers",
+  ],
+  "The PID's management approaches either reference corporate strategies or define bespoke ones, and they always record how the project tailors and connects to the wider organisation. Corporate policy does not remove the need to document the project's own approaches.",
+);
+mc(
+  "Organising",
+  "Which of the following is NOT a responsibility of the executive?",
+  "Directly managing team managers and assigning their daily tasks",
+  [
+    "Holding ultimate accountability for the project and its business justification",
+    "Balancing business, user and supplier interests with a cost-conscious approach",
+    "Approving the project brief, the PID and stage plans",
+  ],
+  "The executive owns the business case, balances the three primary interests and approves the key plans, but never manages the day-to-day work. Directing team managers belongs to the project manager.",
+);
+mc(
+  "Progress",
+  "The board receives an exception report forecasting a stage six days late against a +3-day stage tolerance, while the project as a whole will still meet its target. Which is an authorised board decision?",
+  "Instruct the project manager to prepare an exception plan for board approval",
+  [
+    "Refer it automatically to corporate management, as all stage breaches escalate",
+    "Delegate the decision to the team manager to revise the work package",
+    "Withdraw the project manager's authority and run the stage directly",
+  ],
+  "Stage tolerance belongs to the project board, so it decides the exception: accept, instruct an exception plan, or change the project's direction. Only a forecast breach of project tolerance goes up to corporate, programme management or the customer.",
+);
+mc(
+  "Issues",
+  "Survey feedback shows users are frustrated by a complex online form, yet the form matches its approved product description exactly. How should this feedback be classified?",
+  "A request for change",
+  [
+    "An off-specification",
+    "A project assurance breach",
+    "A quality review defect",
+  ],
+  "Nothing is off-specification because the product meets its approved baseline. A proposal to alter an approved product, specification or plan is a request for change, handled through the change control approach.",
+);
+mc(
+  "Quality",
+  "Which of the following is NOT part of the PRINCE2 quality review technique?",
+  "The chair updates stage budget tolerances when defects are found",
+  [
+    "Reviewers prepare by examining the product against its quality criteria before the meeting",
+    "Agreed actions are completed, signed off and kept as quality records",
+    "The presenter walks the product through while the chair keeps the review focused on defects",
+  ],
+  "A quality review prepares, holds the meeting and follows up the agreed actions. Tolerances are set by the plans and the board, never adjusted by a review chair mid-stage.",
+);
+mc(
+  "Delivering and closing",
+  "A commercial event forces the board to instruct premature closure. What is the project manager's responsibility in closing the project?",
+  "Secure salvageable work, highlight the gaps and dependencies closure creates, and wind the project down in an orderly way",
+  [
+    "Stop all work immediately and disband the team without further spend",
+    "Produce an exception plan to reverse the board's decision",
+    "Hand the responsibilities to project support and leave",
+  ],
+  "Premature closure still needs a controlled shutdown: protecting work in progress that has value, telling corporate what the cancellation leaves unfinished, and completing the closure activities so nothing is simply abandoned.",
+);
+mc(
+  "Quality",
+  "A product description specifies light transmission of 70% with a tolerance of ±5%. Testing shows 62%. How is this treated?",
+  "An off-specification that must be logged and escalated for a decision",
+  [
+    "Conforming, because 62% is close to the nominal 70%",
+    "An automatic increase in stage cost tolerance to cover replacement",
+    "An automatic request for change to the product description",
+  ],
+  "62% falls outside the 65–75% tolerance range, so the product is off-specification. It is recorded as an issue and the project board, or delegated change authority, decides between repair, replacement or a concession.",
+);
+mc(
+  "Foundations",
+  "Which of the following is NOT outside the scope of PRINCE2?",
+  "Describing the roles on the project management team",
+  [
+    "Specialist work such as industry engineering models",
+    "Detailed techniques such as earned value analysis and critical path analysis",
+    "Leadership styles and interpersonal skills",
+  ],
+  "PRINCE2 excludes the specialist work, the detailed techniques used to perform it, and personal leadership and interpersonal skills. Defining project management roles and their accountabilities is core PRINCE2.",
+);
+mc(
+  "Plans",
+  "In product-based planning, what comes immediately after constructing the product breakdown structure?",
+  "Writing product descriptions for the identified products",
+  [
+    "Creating the product flow diagram",
+    "Drafting work packages for every leaf product",
+    "Assigning resource costs to the schedule",
+  ],
+  "The sequence is project product description, product breakdown structure, product descriptions, product flow diagram, then the schedule. Descriptions define each product's quality criteria before dependencies are mapped.",
+);
+mc(
+  "Foundations",
+  "Which of the following is NOT a criterion for a project to count as using PRINCE2?",
+  "Using MS Project to build the stage schedules",
+  [
+    "Applying all seven principles",
+    "Meeting the minimum requirements of each practice",
+    "Using the process model and tailoring it appropriately",
+  ],
+  "A PRINCE2 project applies all seven principles, meets the minimum requirements of the practices and uses the tailored process model. No particular software tool is required or implied.",
+);
+mc(
+  "People",
+  "A community stakeholder fears the library refurbishment will remove public internet stations, but the baseline design fully preserves them. What is the best engagement response?",
+  "Engage the stakeholder with clear, accurate communication showing that access is retained",
+  [
+    "Ignore the concern, because it is based on wrong information",
+    "Raise a request for change to add extra stations",
+    "Ask the executive to remove the stakeholder from the register",
+  ],
+  "The concern is real to the stakeholder even though the facts say otherwise, so the response is engagement and accurate communication. Changing the design or dropping the stakeholder would both be disproportionate.",
+);
+mc(
+  "Quality",
+  "Which of the following is NOT recorded in a product description?",
+  "The project's net present value",
+  [
+    "The purpose and composition of the product",
+    "Quality criteria and quality tolerances",
+    "The quality review method and the quality skills needed",
+  ],
+  "A product description covers purpose, composition, derivation, format, quality criteria, quality tolerance, quality method and quality skills. Financial appraisal such as net present value belongs in the business case.",
+);
+mc(
+  "Progress",
+  "An S-curve shows actual cost running well above the planned curve with a steep upward slope. What does this indicate?",
+  "Spending is running ahead of plan, signalling a possible cost overrun or tolerance breach",
+  [
+    "The project is consuming fewer resources and will finish under budget",
+    "Product quality has improved beyond its criteria",
+    "Managing product delivery has finished early",
+  ],
+  "An S-curve plots cumulative cost or progress against time. Actual spend above the planned curve means the project is consuming budget faster than planned, which may forecast a tolerance breach.",
+);
+mc(
+  "Risk",
+  "A risk register entry notes that approving double-shift working could finish site preparation five days early and save £2,000 in hire costs. Which response aims to guarantee the benefit is realised?",
+  "Exploit",
+  [
+    "Enhance",
+    "Share",
+    "Accept",
+  ],
+  "Exploiting an opportunity acts to make sure it happens. Enhancing only increases its probability or impact, sharing involves a third party in capturing it, and accepting takes no proactive action.",
+);
+mc(
+  "Issues",
+  "Which of the following is NOT a configuration management practice that supports change control?",
+  "Letting delivery teams edit baseline products directly without logging the change",
+  [
+    "Keeping accurate records of product versions, status and relationships",
+    "Periodically auditing products against the configuration records",
+    "Issuing product status accounts summarising the state of deliverables",
+  ],
+  "Configuration management records product information, audits it for accuracy and reports status through product status accounts. Unlogged edits to baselines defeat change control entirely.",
+);
+mc(
+  "Organising",
+  "A customer commissions an external supplier under a legal contract. What constraint does this commercial arrangement introduce?",
+  "Contract terms and legal rights may limit how the project manager directs supplier work and handles changes",
+  [
+    "The supplier's team manager takes over accountability for the business case",
+    "The project board is dissolved and procurement manages the contract alone",
+    "Quality criteria no longer need product descriptions",
+  ],
+  "A contract sets legal rights and duties that project management must work within, so direction and change handling may need contract mechanisms. Accountability for the business case stays with the executive and the board still governs the project.",
+);
+mc(
+  "Organising",
+  "Which of the following is NOT a responsibility of the senior user?",
+  "Providing technical guarantees for the specialist supplier resources",
+  [
+    "Specifying the needs of those who will use the project's outputs",
+    "Committing user resources to requirements definition, testing and transition",
+    "Monitoring that the solution will deliver the expected benefits",
+  ],
+  "The senior user represents those who will use the products: specifying needs, committing user resources and monitoring benefits. Technical guarantees for supplier resources belong to the senior supplier.",
+);
+mc(
+  "Progress",
+  "At a stage boundary the project manager reports the stage finished £2,000 under budget, but readiness rehearsals were dropped to hit the date. Why is under-spend alone not proof of stage success?",
+  "Success must be shown across scope, quality, time, cost, risk and benefits; low cost can mask omitted work",
+  [
+    "Under-spending proves the original estimates were deliberately inflated",
+    "A cost under-spend automatically triggers re-initiation",
+    "Stages are never allowed to finish under budget",
+  ],
+  "The performance targets are connected, so a cost saving bought by skipping quality activities is not success. The board reviews the whole picture, including what was actually delivered and the risks created.",
+);
+mc(
+  "Tailoring",
+  "Which of the following is NOT a factor to consider when tailoring PRINCE2 for a small, low-complexity project?",
+  "Dropping the principle of continued business justification",
+  [
+    "The project's scale and importance to the organisation",
+    "The team's capability, experience and delivery context",
+    "The risk profile, including sustainability commitments",
+  ],
+  "Tailoring considers scale, importance, capability, risk and the environment, but the seven principles are never tailored away. A small project still needs a business justification kept under review.",
+);
+mc(
+  "Risk",
+  "A software upgrade may cause database incompatibility and a two-day outage at cutover. The team reserves standby engineers who intervene only if the initial tests fail. What kind of response is this?",
+  "A contingent plan",
+  [
+    "Risk avoidance",
+    "Risk transfer",
+    "Exploiting an opportunity",
+  ],
+  "A contingent (fallback) plan is prepared action triggered only if the risk occurs. The risk is neither avoided nor shifted to a third party, and it is a threat rather than an opportunity.",
+);
+mc(
+  "Principles",
+  "Which of the following is NOT a standard requirement for lessons log entries?",
+  "Erasing earlier negative entries once the project closes",
+  [
+    "Categorising the lesson as project-specific or useful to the wider organisation",
+    "Recording the trigger, context, cause and a practical recommendation",
+    "Capturing early lessons from previous projects during start-up",
+  ],
+  "Lessons entries are categorised, given context, cause and recommendation, and start flowing from the very beginning. Uncomfortable lessons are the most valuable to keep, never deleted at closure.",
+);
+mc(
+  "Progress",
+  "A project has a baselined cost of £80,000 with a project cost tolerance of ±£5,000 set by the business layer. An exception report forecasts total spend of £87,500. How must this be handled?",
+  "The project board escalates the exception to corporate, programme management or the customer",
+  [
+    "The project manager absorbs it using stage cost tolerance",
+    "The board approves an exception plan without involving the business layer",
+    "The senior supplier raises the baseline unilaterally",
+  ],
+  "£87,500 breaches the £85,000 project tolerance ceiling. Project tolerance belongs to the layer above the board, so the board must escalate for a decision. Stage tolerance cannot cover a project-level breach.",
+);
+mc(
+  "Progress",
+  "Which of the following is NOT part of an end stage report?",
+  "Contractual salary reviews for supplier delivery personnel",
+  [
+    "A summary of stage performance against planned targets and tolerances",
+    "An updated review of the business case and benefits forecasts",
+    "A review of project objectives and the status of the overall plan",
+  ],
+  "The end stage report compares the stage against its plan, updates the business case and reviews objectives and overall status so the board can authorise the next stage. Supplier pay is a commercial matter, not project governance.",
+);
+mc(
+  "Progress",
+  "Which of the following is NOT an activity within directing a project?",
+  "Writing detailed product descriptions for specialist work packages",
+  [
+    "Authorising initiation on the basis of the project brief",
+    "Approving the PID and committing to the project",
+    "Authorising each stage and each stage boundary",
+  ],
+  "Directing a project holds the board's key decisions: authorising initiation, the project itself, stages, stage boundaries, exception responses and closure. Producing management products such as product descriptions is delivery-side work.",
+);
+
+// Additional practice batch 2 (9)
+mc(
+  "Plans",
+  "Which is NOT a minimum requirement of the plans practice?",
+  "Tracking every team plan with critical path software",
+  [
+    "Ensuring plans support the realisation of the business case",
+    "Using a product-based approach to decompose the project product description",
+    "Defining the roles, responsibilities and lessons that inform planning",
+  ],
+  "The plans practice requires plans that deliver the business case, a product-based planning approach, defined planning roles and the use of lessons. PRINCE2 never mandates particular software.",
+);
+mc(
+  "Quality",
+  "How do quality planning and quality control differ?",
+  "Planning defines the products, criteria and methods up front; control runs the checks that verify products meet them",
+  [
+    "Planning is done by quality assurance and control by the project board",
+    "Control defines the acceptance criteria and planning updates the quality register",
+    "Planning measures benefits after closure and control manages stage tolerances",
+  ],
+  "Quality planning sets out what quality means for each product before the work starts. Quality control is the operational activity of checking the products against those planned criteria.",
+);
+mc(
+  "Quality",
+  "Which of the following is NOT part of the quality management approach?",
+  "The maximum change budget delegated to the project manager",
+  [
+    "The quality process covering planning, control and assurance",
+    "The tools, techniques and systems used for quality activities",
+    "The quality records required and where they are stored",
+  ],
+  "The quality management approach covers the quality process, tools, responsibilities and records. Delegated change budgets belong in the change control approach.",
+);
+mc(
+  "Risk",
+  "A risk entry reads: 'Because specialist equipment travels a single route from an overseas supplier, holiday port congestion may delay its arrival, slipping the stage by two weeks.' Which part is the risk cause?",
+  "The equipment being sourced from an overseas supplier with a single transport route",
+  [
+    "Holiday port congestion delaying the arrival",
+    "The stage slipping by two weeks",
+    "The stage cost budget being exceeded",
+  ],
+  "Risk entries follow a cause–risk–effect structure. The cause is the existing fact (the single-route supplier), the risk is the uncertain event (congestion causing delay), and the effect is the impact on objectives (the two-week slip).",
+);
+mc(
+  "Risk",
+  "A senior database administrator monitors migration logs and runs a recovery script if the transfer fails, while the infrastructure lead answers for the overall response. What are their risk roles?",
+  "The infrastructure lead is the risk owner and the administrator is the risk actionee",
+  [
+    "The infrastructure lead is the change authority and the administrator is project support",
+    "The infrastructure lead holds project assurance and the administrator is the risk owner",
+    "The infrastructure lead is the risk actionee and the administrator is the senior supplier",
+  ],
+  "The risk owner is accountable for managing a particular risk, while the risk actionee carries out the specific response action. One person can hold both roles, but they are distinct.",
+);
+mc(
+  "Risk",
+  "In a probability impact grid, how is the severity of a threat in a given cell calculated?",
+  "By multiplying the probability score by the impact score",
+  [
+    "By adding the risk proximity to the cost impact",
+    "By dividing the expected monetary value by the stage cost tolerance",
+    "By subtracting the residual rating from the inherent rating",
+  ],
+  "The grid gives each risk a probability score and an impact score from the scales defined in the risk management approach; severity is their product, which decides the cell and the priority.",
+);
+mc(
+  "Issues",
+  "What is a project baseline?",
+  "The set of current approved versions of management and specialist products, held under change control",
+  [
+    "The original unedited draft of the project mandate",
+    "The cumulative actual costs recorded in the stage plan",
+    "The upper cost tolerance boundary set by corporate management",
+  ],
+  "A baseline is the approved reference set of products at a point in time. Once baselined, products can only change through the issue and change control procedure.",
+);
+mc(
+  "Issues",
+  "Which of the following is NOT a step in the PRINCE2 issue and change control procedure?",
+  "Auditing the corporate strategy",
+  [
+    "Capturing the issue and assessing its impact",
+    "Proposing responses and deciding which to take",
+    "Implementing the approved response",
+  ],
+  "The procedure runs capture, assess, propose, decide and implement. Auditing corporate strategy is an organisational activity, not part of handling a project issue.",
+);
+mc(
+  "Starting and initiating",
+  "Why must the PID approved at initiation be preserved throughout the project?",
+  "It is the baseline against which overall project performance is assessed at closure",
+  [
+    "So that later financial estimates cannot be audited",
+    "To stop new board members reviewing the original objectives",
+    "To force automatic rejection of scope changes raised later",
+  ],
+  "The PID evolves as the project is re-planned, but the original approved version stays as the reference point. The end project report compares what was achieved against that initiation baseline.",
+);
+
+// Additional practice batch 3 (11)
+mc(
+  "Delivering and closing",
+  "A technical issue raised in stage three will cost more than the project manager's delegated authority allows. Which process flow handles it?",
+  "The issue is captured in controlling a stage, escalated by exception report for the board to decide in directing a project, and an exception plan, if requested, is prepared in managing a stage boundary",
+  [
+    "The project manager alters the PID directly and instructs the teams to absorb the cost in managing product delivery",
+    "The team manager reports the issue straight to corporate management, bypassing the project manager and board",
+    "The project board takes over the day-to-day stage management until the issue is resolved",
+  ],
+  "Each process has its part: controlling a stage captures and assesses the issue, directing a project holds the board's decision on the exception, and managing a stage boundary produces the replacement plan. Escalation never skips levels or moves day-to-day control to the board.",
+);
+mc(
+  "Tailoring",
+  "A project faces high technical uncertainty and significant risk. How should the management stages be shaped?",
+  "Shorter, more frequent stages, giving the board tighter control and more decision points",
+  [
+    "One long delivery stage, to keep management overhead down",
+    "No initiation stage, so delivery can start sooner",
+    "Stages whose boundaries the suppliers decide for themselves",
+  ],
+  "Stage length is tailored to risk and uncertainty: the less certain the work, the more often the board should stop and review. Each boundary is a decision point on whether continued investment still makes sense.",
+);
+mc(
+  "Starting and initiating",
+  "What influences the initiation stage plan prepared during starting up a project?",
+  "The corporate, programme management or customer plan",
+  [
+    "The detailed team plans for the first delivery stage",
+    "The end project report from the initiation stage",
+    "The post-project benefits review schedule",
+  ],
+  "The initiation stage plan is shaped by the wider environment, such as corporate or programme schedules and release windows. Team plans come later, during delivery, and the other options do not exist at start-up.",
+);
+mc(
+  "Progress",
+  "At a stage boundary the project manager provides a product status account. What is it for?",
+  "Reporting the status of the products against the plan at a point in time",
+  [
+    "Calculating the bonus payments due to the delivery teams",
+    "Setting the branding guidelines for project communications",
+    "Requesting the closure of neighbouring projects",
+  ],
+  "A product status account summarises the state of products, usually from the product register or configuration records, so the board can see what is complete, in progress or approved when it reviews the stage.",
+);
+mc(
+  "Business case",
+  "In a commercial customer and supplier relationship, how do the two parties' business cases typically differ?",
+  "The customer's case rests on the benefits of the investment, while the supplier's rests on profit from delivering the contract",
+  [
+    "Both business cases must use identical figures and tolerances",
+    "The supplier's business case replaces the customer's project brief",
+    "PRINCE2 does not allow commercial customer and supplier relationships",
+  ],
+  "Each organisation justifies the project from its own perspective: the customer invests for benefits, the supplier contracts for profit. PRINCE2 brings both interests together on the project board under the executive.",
+);
+mc(
+  "Progress",
+  "What happens once the project board approves an exception plan?",
+  "It replaces the plan that was in exception and marks a new management stage boundary",
+  [
+    "The project closes automatically and the suppliers are penalised",
+    "The project manager is replaced by corporate management",
+    "All project tolerances are removed for the rest of the project",
+  ],
+  "An approved exception plan becomes the new baselined plan for the stage or project, and its approval marks a management stage boundary so progress is controlled against the revised plan.",
+);
+mc(
+  "Principles",
+  "What happens to the lessons log at project closure?",
+  "Relevant lessons are reviewed, summarised into reports where required, and passed to corporate, programme management or centres of excellence",
+  [
+    "It is erased once the end project report is signed",
+    "It is converted into a contract with the operations team",
+    "It is filed unreviewed until a future project raises an exception",
+  ],
+  "Closing includes reviewing the lessons log so the wider organisation can reuse the experience. Lessons only count as learned when they travel onward and change how future work is done.",
+);
+mc(
+  "Starting and initiating",
+  "What is the main purpose of starting up a project?",
+  "To check the prerequisites for initiation are in place, so time is not wasted on unviable proposals",
+  [
+    "To produce the detailed project plan and the full PID",
+    "To authorise delivery and assign the first work packages",
+    "To run the first delivery iterations and report to corporate",
+  ],
+  "Starting up a project is a short, pre-project filter: it appoints the executive and project manager, produces the project brief and initiation stage plan, and confirms the project is worth initiating. Detailed planning and delivery come later.",
+);
+mc(
+  "Starting and initiating",
+  "What triggers the starting up a project process?",
+  "The project mandate being submitted by corporate, programme management or the customer",
+  [
+    "The first highlight report from the project manager",
+    "An exception report from a delivery stage",
+    "A product status account from project support",
+  ],
+  "The mandate carries the initial instruction and rationale for the project. Starting up a project refines it into the project brief, which the board uses to decide whether to authorise initiation.",
+);
+mc(
+  "Delivering and closing",
+  "Why is managing a stage boundary not used near the end of the final delivery stage?",
+  "Because the review of the final stage is covered by the closing a project process",
+  [
+    "The final stage has no stage plan or tolerances to review",
+    "The project manager hands over the project before the final stage ends",
+    "The board approves the final stage in advance, along with the PID",
+  ],
+  "There is no next stage to plan after the final one, so closing a project takes over: confirming acceptance, evaluating performance against the PID and completing the closure activities.",
+);
+mc(
+  "Delivering and closing",
+  "Before a completed work package is returned to the project manager, what must the team manager demonstrate?",
+  "That each product meets its quality criteria through the specified quality methods and holds the required approvals",
+  [
+    "That the full stage budget has been committed to the work",
+    "That the project board has personally signed off every product",
+    "That the products have been handed to operational support",
+  ],
+  "Delivering a work package means showing the products are complete against their quality criteria and approvals, with records updated. The project manager then confirms acceptance in controlling a stage; board sign-off and operational handover are not the team's steps.",
+);
+
+// Additional practice batch 4 (6)
+mc(
+  "Foundations",
+  "Which of the following is NOT classed as a record in PRINCE2?",
+  "The end stage report",
+  [
+    "The issue register",
+    "The daily log",
+    "The lessons log",
+  ],
+  "Management products fall into baselines, records and reports. Registers and logs are records, holding information that is continuously updated. The end stage report is a report, produced at a point in time to support a board decision.",
+);
+mc(
+  "Organising",
+  "Which of the following is NOT a responsibility of the senior supplier?",
+  "Designing the communication approach for the user groups",
+  [
+    "Confirming the proposed specialist products are technically viable and affordable",
+    "Being accountable for the supplier-side business case, where one exists",
+    "Committing the supplier resources needed to deliver the stage plans",
+  ],
+  "The senior supplier represents those designing and building the products: technical viability, supplier resources and any supplier business case. Engaging users and their communication needs belong to the senior user side of the board.",
+);
+mc(
+  "Tailoring",
+  "What is the difference between tailoring PRINCE2 and embedding PRINCE2?",
+  "Tailoring adapts the method to a specific project, while embedding makes it part of how the organisation normally works",
+  [
+    "Embedding changes the seven principles, while tailoring only changes stage boundaries",
+    "Tailoring is done by quality assurance and embedding by the team managers",
+    "Embedding creates specialist products, while tailoring combines reports into baselines",
+  ],
+  "Tailoring is a project-level decision, proposed by the project manager and approved by the board. Embedding is organisation-level: adopting the method across the organisation so projects follow a common corporate approach, which is what raises maturity.",
+);
+mc(
+  "Business case",
+  "Who is accountable for the business case on a PRINCE2 project, and who usually prepares it?",
+  "The executive is accountable, and the project manager prepares it on their behalf",
+  [
+    "The senior supplier is accountable and project support prepares it",
+    "The senior user is accountable and the team managers prepare it",
+    "Corporate management is accountable and project assurance prepares it",
+  ],
+  "The executive owns the business justification throughout the project. The project manager drafts and updates the business case day to day, while project assurance provides independent checks for the board.",
+);
+mc(
+  "Plans",
+  "Which sequence represents the PRINCE2 approach to planning?",
+  "Design the plan, define and analyse the products, identify activities and dependencies, prepare estimates, prepare the schedule, document the plan",
+  [
+    "Prepare the schedule, identify the activities, write product descriptions, then seek board approval",
+    "Write the project product description, set cost budgets, draw a Gantt chart, then authorise work packages",
+    "Create team plans, set stage tolerances, compile the risk register, then issue highlight reports",
+  ],
+  "Planning starts by designing the plan's scope and style, then uses product-based planning to define and analyse the products before activities, dependencies, estimates and the schedule are prepared. The schedule comes from the products, not before them.",
+);
+mc(
+  "Issues",
+  "How do the quality register and a configuration item record differ?",
+  "The quality register summarises planned and completed quality activities, while a configuration item record holds the history, status and version of one product",
+  [
+    "The quality register is a baseline product and the configuration item record is a report",
+    "The quality register is kept by corporate management and configuration item records by the executive",
+    "The quality register captures user requirements and configuration item records capture invoices",
+  ],
+  "Both are records, not baselines or reports. The quality register points to the evidence that quality activities happened, such as review results and test records, while each configuration item record tracks one product's identity, versions and status for change control.",
+);
+
 export const simulatorPoolQuestions = questions;
