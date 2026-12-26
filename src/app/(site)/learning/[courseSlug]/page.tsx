@@ -11,6 +11,7 @@ import {
   Layers,
   ListChecks,
   Sparkles,
+  SquareStack,
   Timer,
 } from "lucide-react";
 import { SiteFooter } from "@/components/site-footer";
@@ -456,6 +457,38 @@ export default async function CoursePage({
             </div>
           </div>
         </section>
+
+        {course.slug === "prince2-foundation" ? (
+          <section className="shell pb-16 lg:pb-20">
+            <div className="flex flex-col items-start justify-between gap-6 rounded-[2rem] bg-navy p-8 text-white sm:p-10 lg:flex-row lg:items-center">
+              <div className="max-w-xl">
+                <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[0.68rem] font-semibold tracking-wide">
+                  <SquareStack className="size-3.5 text-gold" aria-hidden="true" />
+                  New: revision flashcards
+                </span>
+                <h2 className="display mt-4 text-balance text-2xl leading-tight sm:text-3xl">
+                  89 flashcards for the whole Foundation syllabus.
+                </h2>
+                <p className="mt-2 text-[0.85rem] leading-relaxed text-white/75">
+                  Flip each card, grade yourself honestly, and anything you
+                  miss comes back in the next round until it sticks. Perfect
+                  for the bus, the queue, the night before.
+                </p>
+              </div>
+              <Link
+                href="/flashcards/prince2-foundation"
+                className={buttonVariants({
+                  variant: "inverse",
+                  size: "cta-lg",
+                  className: "shrink-0",
+                })}
+              >
+                Start flipping
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </section>
+        ) : null}
       </main>
       <SiteFooter />
     </>
