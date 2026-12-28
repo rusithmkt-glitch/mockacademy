@@ -1239,7 +1239,7 @@ mc(
   "Products may be combined or simplified, as long as their purpose and content are met",
   [
     "PRINCE2 7th edition fixes a list of products that must never change",
-    "Products must keep their official names, so reviewers can find them",
+    "Products must keep their original names, so reviewers can find them",
     "Only the business layer may decide which products are used",
   ],
   "PRINCE2 cares about the information each product holds, not its format or name — products can be merged, simplified or kept in tools rather than documents. What cannot be lost is the purpose and content behind them. The project manager proposes these tailoring decisions and the project board approves them; they are not reserved for the business layer.",
@@ -2566,9 +2566,9 @@ mc(
   "A project needs skills the current team does not have. What people-focused action best addresses this?",
   "Plan how to build or acquire the needed capability, through training, recruitment or partnering",
   [
-    "Proceed without the skills and hope for the best",
-    "Cancel the project because the skills are missing",
-    "Assign the work to whoever is least busy regardless of skill",
+    "Rely on the existing team to absorb the work without closing the gap",
+    "Defer the work until a later project, when skills may be available",
+    "Allocate the work by availability rather than by the skills it needs",
   ],
   "The people element expects the project to ensure it has the capability to deliver — by developing, recruiting or partnering for missing skills. Ignoring the gap or misallocating work sets the project up to fail.",
 );
@@ -3240,14 +3240,14 @@ mc(
 );
 mc(
   "People",
-  "A mixed-use construction project has unclear early requirements and an uneasy team. What people-focused leadership response helps most?",
-  "Acknowledge the uncertainty, set a clear short-term focus and keep communication open as clarity emerges",
+  "Why is it important to communicate honestly about what is not yet known on a project?",
+  "It builds trust and lets people plan around uncertainty rather than fear it",
   [
-    "Pretend everything is certain to avoid worrying people",
-    "Freeze all work until every requirement is fixed",
-    "Let each person guess the priorities independently",
+    "It shows the project manager lacks competence",
+    "It guarantees the requirements will stabilise",
+    "It removes the need for a risk register",
   ],
-  "Leading through ambiguity means honesty about uncertainty plus a clear near-term focus and open communication, so people can act confidently and adapt as understanding grows.",
+  "Honest communication about unknowns builds trust and lets people plan sensibly around uncertainty. Pretending to certainty destroys credibility when reality emerges, and openness complements — never replaces — risk management.",
 );
 mc(
   "Starting and initiating",
@@ -3559,14 +3559,14 @@ mc(
 );
 mc(
   "Organising",
-  "A rail station upgrade uses an external construction contractor. Which board role represents the interests of those building the outputs and supplying the resources?",
-  "The senior supplier",
+  "On a hospital refurbishment board, the executive and senior user cannot agree on a change. Who has the deciding vote?",
+  "The executive, who holds ultimate accountability and the casting vote",
   [
-    "The senior user",
-    "The executive",
-    "The change authority",
+    "The senior supplier, as the delivery expert",
+    "The project manager, who runs the project day to day",
+    "The senior user, because users receive the benefits",
   ],
-  "The senior supplier represents the interests of those creating the outputs — designers, builders and resource providers — and ensures the supplier side is feasible and properly resourced.",
+  "The board represents business, user and supplier interests, but the executive is ultimately accountable for the project and has the casting vote when the board cannot reach agreement.",
 );
 mc(
   "Organising",
@@ -4323,25 +4323,25 @@ mc(
 );
 mc(
   "People",
-  "A housing association project lacks a skill it needs. What people-focused action best addresses this?",
-  "Plan to build or acquire the capability through training, recruitment or partnering",
+  "Why should a leader adapt their leadership style to the team's level of maturity?",
+  "Different stages of team development need different levels of direction and support",
   [
-    "Proceed without the skill and hope for the best",
-    "Cancel the project because the skill is missing",
-    "Assign the work to whoever is least busy",
+    "Because PRINCE2 requires a single fixed leadership style",
+    "So the loudest team member always sets the direction",
+    "Because mature teams need more micromanagement, not less",
   ],
-  "The people element expects the project to ensure it has the capability to deliver. Ignoring a skills gap or misallocating work sets the project up to fail; planning to close the gap is constructive.",
+  "As a team develops it needs different leadership: more direction early on, then more delegation as it matures. Adapting style to the team's stage builds capability and ownership rather than applying one approach to every situation.",
 );
 mc(
   "People",
-  "A telecoms fibre project lets a team manager decide within an agreed remit. What does this demonstrate?",
-  "Trust and clear delegated authority, which speeds delivery and builds ownership",
+  "Why should a project manager delegate decisions within a clear remit rather than decide everything?",
+  "It builds ownership and speeds decisions while keeping accountability clear",
   [
-    "A loss of control that should be reversed",
-    "That the project manager has no responsibilities left",
-    "That accountability no longer exists",
+    "It removes the manager's accountability for outcomes",
+    "It lets the team ignore the project's tolerances",
+    "It means the manager no longer needs to monitor progress",
   ],
-  "Delegating decisions within a clear remit shows trust and builds ownership, letting those closest to the work act quickly. Accountability still sits within the agreed roles — empowerment is not abdication.",
+  "Delegating within an agreed remit puts decisions close to the work, building ownership and speed. Accountability stays with the manager, tolerances still apply, and progress still needs monitoring — delegation is not abdication.",
 );
 mc(
   "People",
@@ -4764,14 +4764,14 @@ mc(
 );
 mc(
   "Plans",
-  "Which plan covers the whole project and is the board's baseline for overall progress?",
-  "The project plan",
+  "When is the full project plan first produced?",
+  "During initiating a project, as part of the PID",
   [
-    "A team plan",
-    "A stage plan for the current stage only",
-    "The initiation stage plan",
+    "During starting up a project, within the project brief",
+    "At the first delivery stage boundary",
+    "Only at project closure",
   ],
-  "The project plan covers the entire project and is the board's baseline for overall progress and cost. Stage plans detail the current stage; team plans detail a team's work; the initiation stage plan covers initiation only.",
+  "Starting up produces only the initiation stage plan. The full project plan is developed during initiation and forms part of the PID, giving the board its overall baseline before delivery is authorised.",
 );
 mc(
   "Plans",
@@ -5017,14 +5017,14 @@ mc(
 );
 mc(
   "Risk",
-  "A project sets aside a sum specifically to fund responses to risks that occur. What is this?",
-  "A risk budget",
+  "Why should a project consider the combined effect of several related risks?",
+  "Because their aggregate exposure can threaten objectives even when each looks small alone",
   [
-    "A change budget",
-    "A quality tolerance",
-    "A dis-benefit",
+    "Because risks must always be transferred together",
+    "Because the risk register can only hold one risk",
+    "Because individual risks never affect the business case",
   ],
-  "A risk budget is a sum set aside to fund responses to risks that occur, separate from the change budget. It is part of planning for uncertainty.",
+  "Risks can interact, so their combined probability and impact may be far greater than any single entry suggests. Assessing aggregation helps the project see the true exposure to its objectives and respond proportionately.",
 );
 mc(
   "Issues",
@@ -5394,25 +5394,25 @@ mc(
 );
 mc(
   "People",
-  "A water utility project lacks a specialist skill. What people-focused action best addresses this?",
-  "Plan to build or acquire the capability through training, recruitment or partnering",
+  "What is the difference between a work group and a project team?",
+  "A team shares a common purpose and mutual accountability for outcomes",
   [
-    "Proceed without the skill and hope for the best",
-    "Cancel the project because the skill is missing",
-    "Give the work to whoever is least busy",
+    "A group simply has more members than a team",
+    "They are identical in how they work and what they owe each other",
+    "A team avoids shared goals so members stay flexible",
   ],
-  "The people element expects the project to ensure it has the capability to deliver. Ignoring a skills gap or misallocating work sets the project up to fail; planning to close the gap is constructive.",
+  "A work group may coordinate individual tasks, but a team is bound by a shared purpose and mutual accountability for the result. Building that shared commitment is central to the people element.",
 );
 mc(
   "People",
-  "A rail project lets a team manager decide within an agreed remit. What does this demonstrate?",
-  "Trust and clear delegated authority, which speeds delivery and builds ownership",
+  "What does a shared sense of purpose give a project team?",
+  "A common reason for the work that aligns effort and sustains motivation",
   [
-    "A loss of control that should be reversed",
-    "That the project manager has no responsibilities left",
-    "That accountability no longer exists",
+    "A reason to avoid measuring progress",
+    "Permission to skip agreed ways of working",
+    "A substitute for a clear project plan",
   ],
-  "Delegating decisions within a clear remit shows trust and builds ownership, letting those closest to the work act quickly. Accountability still sits within the agreed roles — empowerment is not abdication.",
+  "A shared purpose gives people a common reason for the work, aligning effort and sustaining motivation through difficulties. It complements plans, measurement and agreed ways of working rather than replacing them.",
 );
 mc(
   "People",
@@ -5537,14 +5537,14 @@ mc(
 );
 mc(
   "Starting and initiating",
-  "Who authorises initiation?",
-  "The project board",
+  "Why are the executive and project manager appointed during starting up rather than initiation?",
+  "So the right people are in place to define and plan the project before initiation begins",
   [
-    "The project manager",
-    "The team managers",
-    "The supplier",
+    "Because the board is not allowed to meet during initiation",
+    "Because team managers must be appointed before the executive",
+    "Because the PID must be signed before any roles can exist",
   ],
-  "Authorising initiation is a directing decision taken by the project board, based on the project brief. The project manager then runs the initiation stage to produce the PID.",
+  "Starting up appoints the executive and project manager so that accountable leadership and day-to-day management are in place to shape the brief and then run initiation effectively.",
 );
 mc(
   "Starting and initiating",
@@ -5746,25 +5746,25 @@ mc(
 );
 mc(
   "Organising",
-  "On a water utility project, who specifies the required outcomes and represents the customers?",
-  "The senior user",
+  "A smart-metering board wants an independent check that the products will meet the needs of those who will use them. Which assurance covers this?",
+  "User assurance, on behalf of the senior user",
   [
-    "The senior supplier",
-    "The executive",
-    "The project manager",
+    "Business assurance, on behalf of the executive",
+    "Supplier assurance, on behalf of the senior supplier",
+    "Quality control, on behalf of the team manager",
   ],
-  "The senior user represents those who will use the outputs and be affected, specifying needs and ensuring the outcomes meet them. Here that is the customers' interest.",
+  "User assurance independently checks that user needs are specified and will be met by the products. It acts on behalf of the senior user and is separate from the project manager.",
 );
 mc(
   "Organising",
-  "A rail project's contractor interests are represented on the board by whom?",
-  "The senior supplier",
+  "A council board wants an independent check that its project still represents value for money. Which assurance provides this?",
+  "Business assurance, on behalf of the executive",
   [
-    "The senior user",
-    "The executive",
-    "The change authority",
+    "User assurance, on behalf of the senior user",
+    "Supplier assurance, on behalf of the senior supplier",
+    "Project support, on behalf of the project manager",
   ],
-  "The senior supplier represents those creating the outputs — designers, builders and resource providers — ensuring the supplier side is feasible and properly resourced.",
+  "Business assurance checks, independently of the project manager, that the project remains justified and value for money from the business perspective. It acts on behalf of the executive.",
 );
 mc(
   "Organising",
@@ -5812,26 +5812,26 @@ mc(
 );
 two(
   "Organising",
-  "Which two roles are part of the project board?",
+  "Which two statements about the make-up of the project board are correct?",
   [
-    "Senior supplier",
-    "Executive",
-    "Team manager",
-    "Project support",
+    "There is only one executive on the board.",
+    "The senior user and senior supplier roles may be held by more than one person.",
+    "The team manager is a full member of the project board.",
+    "Project support chairs the board when the executive is absent.",
   ],
   [1, 2],
-  "The board comprises the executive, senior user and senior supplier. Team managers and project support are part of the project management team but do not sit on the board.",
+  "The executive is a single person with ultimate accountability. The senior user and senior supplier can represent several interests and be held by more than one person. Team managers and project support are not board members.",
 );
 mc(
   "Organising",
-  "Why is single-point accountability important in PRINCE2?",
-  "So there is clear ownership of the investment decision, held by the executive",
+  "Why does the project board represent business, user and supplier interests together?",
+  "So decisions balance investment value, user needs and delivery feasibility",
   [
-    "So accountability is spread thinly across the team",
-    "So the project manager can avoid responsibility",
-    "So the supplier makes all decisions",
+    "So each interest can approve changes independently of the others",
+    "So the project manager reports to three separate bosses for daily work",
+    "To remove the need for any stakeholder analysis",
   ],
-  "PRINCE2 places single-point accountability with the executive, who owns the business case. Clear ownership avoids the diffusion of responsibility that comes with vague, shared accountability.",
+  "The three interests ensure no single perspective dominates: the executive guards value for money, the senior user guards needs and benefits, and the senior supplier guards feasible, properly resourced delivery.",
 );
 mc(
   "Plans",
@@ -5901,14 +5901,14 @@ mc(
 );
 mc(
   "Plans",
-  "Which plan does a team manager produce for a work package?",
-  "A team plan",
+  "Which level of plan is optional in PRINCE2?",
+  "The team plan",
   [
     "The project plan",
-    "The exception plan",
+    "The stage plan",
     "The initiation stage plan",
   ],
-  "Team plans detail the work a team manager will deliver for a work package. The project plan covers the whole project; stage plans cover a stage; exception plans replace a plan after a breach.",
+  "Project and stage plans are required. A team plan is optional — useful when a team manager needs to detail a work package, but not mandatory for every project.",
 );
 mc(
   "Plans",
@@ -5945,14 +5945,14 @@ mc(
 );
 mc(
   "Quality",
-  "A corporate team independently checks the project's quality processes are followed. Which activity is this?",
-  "Quality assurance",
+  "How does a quality criterion differ from a tolerance?",
+  "A criterion states what a product must achieve; a tolerance is the allowed deviation on a plan target",
   [
-    "Quality control",
-    "Quality planning",
-    "A product review",
+    "They are two names for the same limit",
+    "A criterion applies to budgets; a tolerance applies to products",
+    "A tolerance sets the product's quality standard",
   ],
-  "Quality assurance is independent of the project and checks that the right processes and standards are appropriate and followed, giving the board objective confidence.",
+  "Quality criteria define the measurable requirements a product must meet. Tolerances belong to plans and set the permissible deviation on targets such as time and cost, enabling manage by exception.",
 );
 mc(
   "Quality",
@@ -6066,25 +6066,25 @@ mc(
 );
 mc(
   "Risk",
-  "A housing project changes scope so a threat cannot occur. Which response is this?",
-  "Avoid",
+  "When assessing a risk, what does its proximity tell the project?",
+  "How soon the risk might occur, so responses can be timed",
   [
-    "Mitigate",
-    "Transfer",
-    "Accept",
+    "The total cost of the risk if it occurs",
+    "The number of people affected by the risk",
+    "The probability that the risk will occur",
   ],
-  "Avoid removes the threat entirely, often by changing the plan or scope so the risk can no longer arise. Mitigate lessens it; transfer shifts the impact; accept lives with it.",
+  "Proximity is the time dimension of a risk — how soon it could happen. It helps the project prioritise and schedule responses, alongside probability and impact which size the exposure.",
 );
 mc(
   "Risk",
-  "A retail project assigns extra resource to make an early-finish opportunity certain. Which response is this?",
-  "Exploit",
+  "In a risk statement, what is the 'effect'?",
+  "The impact on project objectives if the risk occurs",
   [
-    "Enhance",
-    "Share",
-    "Accept",
+    "The uncertain event itself",
+    "The source of the uncertainty",
+    "The planned response to the risk",
   ],
-  "Exploit makes an opportunity certain, removing the uncertainty so the benefit is realised. Enhance increases probability or impact; share passes ownership to a third party; accept takes it if it comes.",
+  "A risk statement separates cause (the source or condition), event (the uncertainty) and effect (the impact on objectives if it happens). The effect is what would change for the project's targets.",
 );
 mc(
   "Risk",
@@ -6099,14 +6099,14 @@ mc(
 );
 mc(
   "Risk",
-  "A bank states it will not accept any risk exposing customer data. What does this express?",
-  "The organisation's risk appetite",
+  "How does a risk tolerance differ from a risk appetite?",
+  "Tolerance is the acceptable deviation around a specific target; appetite is the overall amount of risk the organisation will take",
   [
-    "A quality criterion",
-    "A stage tolerance for cost",
-    "A benefit target",
+    "They are two names for the same measure",
+    "Tolerance is set by the supplier and appetite by the team",
+    "Appetite applies only to threats and tolerance only to opportunities",
   ],
-  "Risk appetite describes the amount and type of risk an organisation is willing to take. A zero-tolerance stance on data exposure sets a boundary shaping which responses are acceptable.",
+  "Risk appetite is the broad amount and type of risk an organisation is willing to take; risk tolerance is the permissible deviation around a particular objective or target. Appetite sets the boundary, tolerances operationalise it.",
 );
 mc(
   "Risk",
@@ -6121,14 +6121,14 @@ mc(
 );
 mc(
   "Issues",
-  "A stakeholder proposes altering a baselined product. What type of issue is this?",
-  "A request for change",
+  "A supplier has already missed a delivery date, disrupting the stage. How is this classified?",
+  "An issue, because it has already happened",
   [
-    "An off-specification",
-    "A risk opportunity",
-    "A dis-benefit",
+    "A risk, because it concerns the supplier",
+    "An opportunity, because it may prompt improvement",
+    "A dis-benefit, because it reduces value",
   ],
-  "A request for change is a proposal to alter a baselined product, specification or plan. It is assessed for impact and decided by the change authority within its delegated limits.",
+  "A risk is an uncertain future event; once it has occurred it becomes an issue to be managed through issue and change control. A missed delivery that is already disrupting the stage is a current issue, not a future uncertainty.",
 );
 mc(
   "Issues",
@@ -6143,14 +6143,14 @@ mc(
 );
 mc(
   "Issues",
-  "A stakeholder raises a general difficulty that is neither a change nor an off-specification. What type of issue is this?",
-  "A problem or concern",
+  "A product is forecast to miss its quality criteria unless action is taken. How is this raised?",
+  "As an off-specification, because a product is forecast not to meet its criteria",
   [
-    "A request for change",
-    "An off-specification",
-    "A benefit",
+    "As a request for change, because the criteria must change",
+    "As a risk, because it has not happened yet",
+    "As a benefit, because it can be corrected",
   ],
-  "The third issue type, a problem or concern, covers anything else needing resolution — a general question or difficulty that is not a change request or an off-specification.",
+  "An off-specification covers a product that does not, or is forecast not to, meet its agreed criteria. Forecasting the shortfall still raises an off-specification so it is assessed and controlled before delivery.",
 );
 mc(
   "Issues",
@@ -6165,14 +6165,14 @@ mc(
 );
 mc(
   "Issues",
-  "What must happen before a change request is decided?",
-  "Its impact on time, cost, quality, risk and benefits is assessed",
+  "Why must a significant change be assessed against the business case before approval?",
+  "To confirm the project remains justified after the change's costs and benefits are counted",
   [
-    "It is implemented immediately",
-    "It is ignored unless the supplier agrees",
-    "It is decided by whoever received it first",
+    "To let the supplier set the new baseline",
+    "To avoid updating the project plan",
+    "To remove the need for board approval",
   ],
-  "Change control requires an impact assessment so the change authority can make an informed decision. Implementing without assessment loses control of baselined products and their knock-on effects.",
+  "A change can alter costs, timescale, risk and benefits, so its impact on the business case must be assessed. The decision-makers need to know the project is still desirable, viable and achievable before approving it.",
 );
 mc(
   "Issues",
@@ -6220,25 +6220,25 @@ mc(
 );
 mc(
   "Progress",
-  "A stage is forecast to exceed its cost tolerance. What should the project manager do?",
-  "Escalate to the board with an exception report and options",
+  "What should an exception report contain?",
+  "The forecast breach, its causes, options and the project manager's recommendation",
   [
-    "Absorb the overrun silently",
-    "Cancel the project immediately",
-    "Reduce quality secretly to stay within cost",
+    "A detailed schedule of every team task",
+    "The full product breakdown structure",
+    "A list of stakeholder contact details",
   ],
-  "Manage by exception requires forecast breaches to be escalated with an exception report and options. The board then decides, keeping control without micromanagement.",
+  "An exception report describes the forecast tolerance breach, why it is happening, the options for recovery and a recommended way forward, so the board can make an informed decision without micromanaging the detail.",
 );
 mc(
   "Progress",
-  "Which report summarises stage progress for the board at regular intervals?",
-  "The highlight report",
+  "What is a lessons report used for?",
+  "To pass on experience so other projects can avoid mistakes and repeat successes",
   [
-    "The checkpoint report",
-    "The end project report",
-    "The project brief",
+    "To authorise the next management stage",
+    "To record the project's cost baseline",
+    "To assign work packages to team managers",
   ],
-  "Highlight reports give the board a regular summary of stage progress. Checkpoint reports feed them from team managers; end stage and end project reports come at boundaries and closure.",
+  "A lessons report distils the experience gathered in the lessons log into a form other projects can use. It is produced at stage boundaries and closure so learning is transferred, not just collected.",
 );
 mc(
   "Progress",
@@ -6253,14 +6253,14 @@ mc(
 );
 mc(
   "Progress",
-  "Who sets project-level tolerances for the project manager?",
-  "The project board",
+  "Who sets the tolerances within which a team manager delivers a work package?",
+  "The project manager, within the stage tolerances set by the board",
   [
-    "The project manager",
-    "The team managers",
-    "Project support",
+    "The team manager, for themselves",
+    "The supplier, under the contract",
+    "Corporate management, directly",
   ],
-  "The board sets project tolerances for the project manager, who sets stage tolerances for team managers within those limits. This cascade is how manage by exception works across levels.",
+  "Tolerances cascade: the board sets project tolerances for the project manager, who sets stage and work-package tolerances for team managers within those limits. Each level acts within its delegated authority under manage by exception.",
 );
 mc(
   "Progress",
@@ -6286,14 +6286,14 @@ mc(
 );
 mc(
   "Progress",
-  "A project is within all tolerances. What should the project manager do?",
-  "Continue managing the stage and report progress via highlight reports",
+  "A stage is forecast to slip but still within its time tolerance. What may the project manager do?",
+  "Take corrective action within their delegated authority, without board approval",
   [
-    "Escalate to the board immediately",
-    "Produce an exception plan",
-    "Stop work until the board meets",
+    "Raise an exception report to the board",
+    "Request an exception plan immediately",
+    "Escalate to corporate management",
   ],
-  "Within tolerance the project manager runs the stage and reports routine progress via highlight reports. Escalation and exception plans are only needed when a breach is forecast.",
+  "Within tolerance the project manager has delegated authority to act. A forecast slip inside the tolerance is managed with corrective action; only a forecast breach beyond tolerance requires escalation to the board.",
 );
 mc(
   "Tailoring",
@@ -6454,14 +6454,14 @@ mc(
 );
 mc(
   "People",
-  "A fire service station-rebuild team is in open conflict about sequencing. What should the project manager do first?",
-  "Facilitate a discussion to surface the underlying interests and agree a goal-focused way forward",
+  "What is the value of constructive conflict within a project team?",
+  "It surfaces different perspectives that can lead to better decisions",
   [
-    "Pick a winner publicly to end the debate",
-    "Ignore the conflict and push the schedule",
-    "Remove both leads from the project",
+    "It proves the team is failing and should be replaced",
+    "It always delays delivery with no benefit",
+    "It means the project manager has lost control",
   ],
-  "Constructive conflict resolution surfaces the real interests and works towards a shared, goal-focused agreement. Arbitrary decisions or avoidance leave resentment and the root cause unaddressed.",
+  "Handled constructively, disagreement surfaces perspectives a single viewpoint would miss, testing assumptions and improving decisions. It is a sign of engagement, not failure — the leader's job is to keep it focused on the goal.",
 );
 mc(
   "People",
@@ -6476,14 +6476,14 @@ mc(
 );
 mc(
   "People",
-  "A library refurbishment team is dispersed with little informal contact. What best builds collaboration?",
-  "Regular shared forums and agreed ways of working for communication and decisions",
+  "What should a leader do to build belonging in a team that rarely meets face to face?",
+  "Create regular shared rituals and recognise contributions so people feel part of the team",
   [
-    "A single monthly email to everyone",
-    "Letting each site work independently with no shared goals",
-    "Centralising every decision with one person",
+    "Assume belonging develops on its own without contact",
+    "Replace all meetings with a single monthly email",
+    "Leave each site to work in isolation",
   ],
-  "Dispersed teams need deliberate collaboration: shared goals, agreed ways of working and regular open forums replace the informal contact co-located teams get naturally.",
+  "Belonging in a dispersed team needs deliberate effort: shared rituals, visible recognition and regular contact make people feel part of something. Left alone, distance erodes identity and engagement.",
 );
 mc(
   "People",
@@ -6520,36 +6520,36 @@ mc(
 );
 mc(
   "People",
-  "A ferry terminal project lacks a specialist skill. What people-focused action best addresses this?",
-  "Plan to build or acquire the capability through training, recruitment or partnering",
+  "Why should a project manager understand each team member's strengths and development needs?",
+  "To allocate work to strengths and plan growth that benefits the project and the person",
   [
-    "Proceed without the skill and hope for the best",
-    "Cancel the project because the skill is missing",
-    "Give the work to whoever is least busy",
+    "To rank people so the weakest can be removed first",
+    "To concentrate all critical work on a single expert",
+    "To avoid giving anyone new responsibilities",
   ],
-  "The people element expects the project to ensure it has the capability to deliver. Ignoring a skills gap or misallocating work sets the project up to fail; planning to close the gap is constructive.",
+  "Knowing strengths and development needs lets the manager place work where it will succeed and grow capability over time. It supports both delivery and the individual, rather than hoarding work or labelling people.",
 );
 mc(
   "People",
-  "A broadband project lets a team manager decide within an agreed remit. What does this demonstrate?",
-  "Trust and clear delegated authority, which speeds delivery and builds ownership",
+  "How should a leader respond to healthy challenge of their ideas?",
+  "Welcome it as a way to improve decisions and strengthen the team's thinking",
   [
-    "A loss of control that should be reversed",
-    "That the project manager has no responsibilities left",
-    "That accountability no longer exists",
+    "Treat it as disloyalty and shut it down",
+    "Assume the challenger wants their job",
+    "Avoid anyone who questions the plan",
   ],
-  "Delegating decisions within a clear remit shows trust and builds ownership, letting those closest to the work act quickly. Accountability still sits within the agreed roles — empowerment is not abdication.",
+  "Welcoming healthy challenge improves decisions and signals that honest thinking is valued. Treating challenge as disloyalty silences the team, leaving weak assumptions untested until they cause failures.",
 );
 mc(
   "People",
-  "A social housing project faces tenants worried about disruption. Which response shows empathy?",
-  "Acknowledge the worry, check the facts together and explain honestly how disruption will be managed",
+  "What does empathetic listening involve?",
+  "Understanding the other person's perspective and feelings before responding",
   [
-    "Dismiss the worry as irrational",
-    "Tell tenants the disruption is none of their concern",
-    "Promise there will be no disruption without checking",
+    "Preparing your rebuttal while the other person talks",
+    "Agreeing with everything to avoid tension",
+    "Interrupting to fix the problem immediately",
   ],
-  "Empathetic engagement acknowledges feelings, verifies facts together and communicates honestly. Dismissal or unfounded promises break trust; empathy keeps the relationship intact.",
+  "Empathetic listening means genuinely understanding the other person's perspective and feelings first. Rebutting, rubber-stamping or rushing to fix skips the understanding that makes people feel heard and builds trust.",
 );
 two(
   "People",
@@ -6609,14 +6609,14 @@ mc(
 );
 mc(
   "Starting and initiating",
-  "Which is NOT part of the project initiation documentation?",
-  "The end project report",
+  "Which management stage must every PRINCE2 project include first?",
+  "An initiation stage",
   [
-    "The detailed business case",
-    "The project plan",
-    "The risk management approach",
+    "A delivery stage",
+    "A closure stage",
+    "An exception stage",
   ],
-  "The PID contains the business case, plans and management approaches. The end project report is a closure product, produced at the end of the project, not during initiation.",
+  "Every PRINCE2 project begins with an initiation stage to establish solid foundations, followed by at least one delivery stage. Closure is a process, not a management stage.",
 );
 mc(
   "Starting and initiating",
@@ -6928,15 +6928,15 @@ mc(
 );
 two(
   "Organising",
-  "Which two are project management team roles rather than board roles?",
+  "Which two statements about project support are correct?",
   [
-    "Team manager",
-    "Project support",
-    "Executive",
-    "Senior user",
+    "It provides administration and configuration management.",
+    "It can be combined with the project manager role.",
+    "It is independent of the project manager.",
+    "It authorises work packages.",
   ],
   [1, 2],
-  "Team managers and project support are part of the project management team. The executive and senior user sit on the project board, which is accountable for the project's success.",
+  "Project support provides administration, advice and configuration management, and on smaller projects the project manager may perform it. It is not independent — that describes project assurance — and work packages are authorised by the project manager.",
 );
 mc(
   "Plans",
@@ -7116,14 +7116,14 @@ mc(
 );
 mc(
   "Quality",
-  "Who carries out quality control of the products?",
-  "Those creating them, typically the team manager",
+  "What is the difference between quality control and quality assurance?",
+  "Control checks products against their criteria; assurance independently checks the processes",
   [
-    "The executive, through assurance",
-    "Corporate management, through the board",
-    "The senior user, through the benefits review",
+    "Control checks the processes; assurance checks the products",
+    "They are the same activity under two names",
+    "Control is done by the board; assurance by the delivery team",
   ],
-  "Quality control — checking products against criteria — is carried out by those creating them, typically the team manager. Quality assurance is independent and checks the processes, not individual products.",
+  "Quality control tests, inspects and reviews the products themselves against their criteria. Quality assurance is independent of the project and checks that the right processes are appropriate and being followed.",
 );
 mc(
   "Risk",
@@ -7369,14 +7369,14 @@ mc(
 );
 mc(
   "Progress",
-  "Who requests an exception plan after a forecast breach?",
-  "The project board",
+  "How does an exception plan differ from an exception report?",
+  "The report describes the breach and options; the plan is the proposed replacement baseline if the board asks for one",
   [
-    "The team manager",
-    "The supplier",
-    "Project support",
+    "They are the same document under two names",
+    "The report is produced by the team manager and the plan by the supplier",
+    "The plan describes the breach and the report replaces the baseline",
   ],
-  "When a breach is forecast, the project manager escalates with an exception report; the board may request an exception plan, which if approved replaces the affected plan as the new baseline.",
+  "An exception report tells the board about a forecast breach, its causes and options. If the board wants a detailed recovery proposal, it requests an exception plan, which if approved replaces the affected plan as the new baseline.",
 );
 mc(
   "Progress",
@@ -7424,14 +7424,14 @@ mc(
 );
 mc(
   "Tailoring",
-  "A Foundation question asks for the 'MOST likely' outcome. What does this signal?",
-  "Choose the option that best fits the method applied to the scenario",
+  "Who proposes tailoring decisions for a project, and who approves them?",
+  "The project manager proposes them; the project board approves them",
   [
-    "All options are equally correct",
-    "The longest option is always right",
-    "The question has no single answer",
+    "The board proposes them; the project manager approves them",
+    "Corporate management decides them alone",
+    "The senior supplier decides them for the whole project",
   ],
-  "'Most likely' questions have one best answer: the option that most correctly applies PRINCE2 to the situation. Identify the process, role and principle involved rather than guessing by length.",
+  "The project manager designs how PRINCE2 is tailored to the project and proposes those decisions; the project board approves them. Tailoring is not reserved for the business layer or the supplier.",
 );
 mc(
   "Tailoring",
@@ -7459,14 +7459,14 @@ mc(
 );
 mc(
   "Principles",
-  "A job centre project's business case is reviewed at each stage to confirm the project is still worthwhile. Which principle does this reflect?",
-  "Continued business justification",
+  "A project is on time and on budget, but a market shift has removed its expected benefits. What does continued business justification require?",
+  "Stop the project — healthy delivery does not justify continuing without a valid business case",
   [
-    "Manage by exception",
-    "Defined roles and responsibilities",
-    "Focus on products",
+    "Continue, because delivery performance is within tolerance",
+    "Continue until all products are complete, then review",
+    "Widen the tolerances so the project can finish",
   ],
-  "Continued business justification requires a documented, maintained reason for the project that is checked at each stage boundary — a project must remain desirable, viable and achievable to continue.",
+  "Continued business justification means the project must remain desirable, viable and achievable throughout. Being on time and on budget is not enough — if the justification disappears, the project should change or stop.",
 );
 mc(
   "Principles",
@@ -7639,9 +7639,9 @@ mc(
   "New staff on a garden centre project lack a needed skill. What people-focused action best addresses this?",
   "Plan to build the capability through training or partnering",
   [
-    "Proceed without the skill and hope for the best",
-    "Cancel the project because the skill is missing",
-    "Give the work to whoever is least busy",
+    "Rely on the existing team to absorb the work without closing the gap",
+    "Defer the work until a later project, when skills may be available",
+    "Allocate the work by availability rather than by the skills it needs",
   ],
   "The people element expects the project to ensure it has the capability to deliver. Planning to close a skills gap is constructive; ignoring or misallocating it sets the project up to fail.",
 );
@@ -7703,14 +7703,14 @@ mc(
 );
 mc(
   "Starting and initiating",
-  "What is the main purpose of the project brief?",
-  "To give the board enough information to decide whether to authorise initiation",
+  "A small project wants to skip initiation and move straight to delivery. Is this acceptable?",
+  "No — every project needs an initiation stage, though it can be scaled to the project's size",
   [
-    "To hand over the finished products",
-    "To record the lessons from closure",
-    "To assign work packages to team managers",
+    "Yes — small projects may omit initiation entirely",
+    "Yes — provided the executive agrees in writing",
+    "No — unless the project uses an Agile delivery approach",
   ],
-  "The project brief captures the outline scope, purpose, costs and timescales so the board can make an informed decision on whether to authorise initiation — it is a decision document, not a delivery plan.",
+  "Initiation establishes the foundations the board needs to commit to delivery. It is always required, but on a small project it can be lightweight and proportionate rather than skipped.",
 );
 mc(
   "Starting and initiating",
@@ -8045,14 +8045,14 @@ mc(
 );
 mc(
   "Plans",
-  "A cinema chain project's stage plan is too detailed for the board. Which plan does the board use as its baseline?",
-  "The project plan",
+  "Who approves the next stage plan at a stage boundary?",
+  "The project board",
   [
-    "A team plan",
-    "The initiation stage plan",
-    "A work package",
+    "The team managers",
+    "Project assurance",
+    "The senior supplier alone",
   ],
-  "The project plan provides the board's baseline for overall progress, cost and time across the whole project. Stage plans are the project manager's detailed control documents beneath it.",
+  "The project manager prepares the next stage plan, but the project board approves it as part of authorising the next stage. Team plans, by contrast, are agreed by the project manager.",
 );
 mc(
   "Plans",
@@ -8155,14 +8155,14 @@ mc(
 );
 mc(
   "Quality",
-  "What is the main purpose of a quality review?",
-  "To check a product against its criteria with the right people involved",
+  "What is the output of a quality review?",
+  "A record of the review and agreed actions to address any defects",
   [
-    "To authorise the next management stage",
-    "To assign work packages",
-    "To update the business case",
+    "A decision to authorise the next stage",
+    "A new work package for the team",
+    "An updated business case",
   ],
-  "A quality review brings the right people together to assess a product against its quality criteria, agreeing actions where it falls short. It is a quality control technique, not a directing decision.",
+  "A quality review records its results in the quality register and agrees actions to correct any defects found against the criteria. Those actions are then followed up to closure.",
 );
 mc(
   "Quality",
@@ -8310,14 +8310,14 @@ mc(
 );
 mc(
   "Issues",
-  "A cinema chain project's stakeholder requests a change to a baselined product. What type of issue is this?",
-  "A request for change",
+  "A serious problem needs a formal decision from the change authority. Which product documents its assessment and options?",
+  "An issue report",
   [
-    "An off-specification",
-    "A problem or concern",
-    "A risk opportunity",
+    "A checkpoint report",
+    "An exception report",
+    "A highlight report",
   ],
-  "A proposal to alter a baselined product is a request for change, logged and assessed through change control before any decision. It is distinct from an off-specification or a general concern.",
+  "An issue report defines the issue, assesses its impact on the business case, plans and risks, and sets out options and a recommendation for the change authority or board. Checkpoint, exception and highlight reports serve progress reporting, not issue decisions.",
 );
 mc(
   "Issues",
@@ -8332,25 +8332,25 @@ mc(
 );
 mc(
   "Issues",
-  "A garden centre project's delivered product misses its criteria. What type of issue is this?",
-  "An off-specification",
+  "Why does the project board delegate change decisions to a change authority?",
+  "To speed up decisions on changes within agreed limits, without board meetings for each one",
   [
-    "A request for change",
-    "A problem or concern",
-    "A risk opportunity",
+    "To remove the board's accountability for the project",
+    "To let the supplier approve its own changes",
+    "To avoid assessing the impact of changes",
   ],
-  "A product that does not meet its agreed criteria is an off-specification. A proposal to alter a baseline is a request for change; a general worry is a problem or concern.",
+  "A change authority lets the board delegate decisions on changes within set limits, so routine changes are decided quickly and proportionately. The board keeps accountability and handles changes beyond the delegated authority.",
 );
 mc(
   "Issues",
-  "A cycle hire project has a general concern raised by a user. What type of issue is this?",
-  "A problem or concern",
+  "Who can authorise a concession to accept an off-specification product?",
+  "The change authority or project board, within their delegated limits",
   [
-    "A request for change",
-    "An off-specification",
-    "A risk opportunity",
+    "The team manager who built the product",
+    "Any team member, to keep delivery moving",
+    "The supplier, without project agreement",
   ],
-  "A general problem or concern that is not a change request or an off-specification is logged as a problem or concern, the third issue type, and assessed through the issue and change control approach.",
+  "Accepting an off-specification product is a controlled decision. A concession is authorised by the change authority or project board within their delegated limits, after assessing the impact — not by the producer or supplier alone.",
 );
 mc(
   "Issues",
@@ -8409,14 +8409,14 @@ mc(
 );
 mc(
   "Progress",
-  "Where would you look to find the board's summary of stage progress?",
-  "The highlight report",
+  "What is the end project report used for?",
+  "To assess overall project performance against the PID and recommend closure",
   [
-    "The checkpoint report",
-    "The work package",
-    "The project mandate",
+    "To authorise the first delivery stage",
+    "To assign work packages to team managers",
+    "To record the project mandate",
   ],
-  "The highlight report gives the board a regular summary of stage progress, risks and issues. Checkpoint reports feed it from team managers, but the board reads the highlight report.",
+  "The end project report reviews how the project performed against the initiation baseline in the PID, confirms what was achieved and any follow-on actions, and supports the board's decision on whether to close the project.",
 );
 mc(
   "Progress",
@@ -8431,14 +8431,14 @@ mc(
 );
 mc(
   "Progress",
-  "Which report does the project manager produce for the board at regular intervals?",
-  "The highlight report",
+  "For which performance targets can tolerances be set?",
+  "Time, cost, quality, scope, risk, benefits and sustainability",
   [
-    "The checkpoint report",
-    "The end project report",
-    "The project brief",
+    "Only time and cost",
+    "Only quality and scope",
+    "Only benefits and sustainability",
   ],
-  "The project manager produces highlight reports for the board at agreed intervals, summarising stage progress, risks and issues. Checkpoint reports come from team managers to the project manager.",
+  "Tolerances can be set for all seven performance targets — time, cost, quality, scope, risk, benefits and sustainability — so manage by exception applies across the whole picture of project performance, not just the schedule and budget.",
 );
 mc(
   "Progress",
@@ -8542,14 +8542,14 @@ mc(
 );
 mc(
   "Tailoring",
-  "Two options look similar on a Foundation question. What should you do?",
-  "Re-read the scenario for the deciding detail — the role, process or point in the lifecycle",
+  "Where are the project's tailoring decisions recorded?",
+  "In the project initiation documentation",
   [
-    "Pick the longer option",
-    "Pick the first option",
-    "Assume both are correct",
+    "In the project mandate",
+    "Only in the end project report",
+    "In the highlight reports",
   ],
-  "Similar options are separated by a detail in the scenario: who is acting, which process applies, or where the project is in its lifecycle. Re-reading for that detail identifies the single best answer.",
+  "Tailoring choices are refined and recorded in the PID during initiation, so the board can see how the method will be applied. They are then reviewed at stage boundaries as the project evolves.",
 );
 
 // Batch 8: +100 questions using true-statement, timing and comparison stems.
@@ -8754,14 +8754,14 @@ mc(
 );
 mc(
   "People",
-  "A waste-to-energy project's new team lacks a needed capability. What people-focused action best addresses this?",
-  "Plan to build the capability through training or partnering",
+  "What does emotional intelligence help a project leader do?",
+  "Recognise and manage emotions — their own and others' — to build trust and handle conflict",
   [
-    "Proceed without the capability and hope for the best",
-    "Cancel the project because the capability is missing",
-    "Give the work to whoever is least busy",
+    "Replace the need for a project plan and controls",
+    "Make every decision without consulting the team",
+    "Avoid all difficult conversations to keep the peace",
   ],
-  "The people element expects the project to ensure it has the capability to deliver. Planning to close a capability gap is constructive; ignoring or misallocating it sets the project up to fail.",
+  "Emotional intelligence lets a leader read and manage emotions, build trust and work through conflict constructively. It complements, rather than replaces, the method's plans and controls.",
 );
 two(
   "People",
@@ -9284,14 +9284,14 @@ mc(
 );
 mc(
   "Quality",
-  "Which statement about a concession is true?",
-  "It is an authorised acceptance of an off-specification product",
+  "What must happen before a concession is granted?",
+  "The impact of accepting the off-specification product is assessed",
   [
-    "It is a silent lowering of standards",
-    "It is a type of risk response",
-    "It authorises the whole project",
+    "The product's quality criteria are quietly removed",
+    "The stage budget is automatically increased",
+    "Quality control is skipped to save time",
   ],
-  "A concession is an authorised decision to accept an off-specification product, usually after assessing the impact, made by the change authority or board. It is controlled, not a silent lowering of standards.",
+  "A concession is a controlled decision: the impact of accepting the off-specification product is assessed before the change authority or board authorises it. Standards are not silently lowered.",
 );
 mc(
   "Quality",
@@ -9637,14 +9637,14 @@ mc(
 );
 mc(
   "Tailoring",
-  "A Foundation question asks who is 'accountable'. What should you look for?",
-  "The single role with ultimate ownership, often the executive or board",
+  "Which delivery approach best suits a project with stable, well-understood requirements?",
+  "Linear-sequential",
   [
-    "The person doing the most work",
-    "The longest job title",
-    "The supplier, always",
+    "Iterative-incremental",
+    "Business as usual",
+    "No delivery approach is needed",
   ],
-  "Accountability means ultimate ownership, which in PRINCE2 sits with a single role — often the executive for the project or the board for directing decisions. Distinguish it from responsibility for doing the work.",
+  "When requirements are stable and understood up front, a linear-sequential approach that defines then builds the products fits well. Iterative-incremental suits requirements expected to evolve as work progresses.",
 );
 mc(
   "Tailoring",
@@ -9827,14 +9827,14 @@ mc(
 );
 mc(
   "People",
-  "Which is NOT inclusive leadership on a transplant logistics project?",
-  "Letting the loudest discipline decide everything",
+  "A team member admits a mistake early, before it affects delivery. What response builds psychological safety?",
+  "Thank them for raising it and focus on fixing the issue, not on blame",
   [
-    "Actively drawing out quieter voices",
-    "Valuing different disciplines' perspectives",
-    "Making space for people to challenge ideas",
+    "Criticise them publicly so others learn the lesson",
+    "Record it in their performance file before discussing it",
+    "Keep the mistake from the board to protect the team",
   ],
-  "Inclusive leadership deliberately uses diverse perspectives and makes space for quieter voices. Defaulting to the loudest wastes the team's range of insight, so it is not inclusive.",
+  "Psychological safety means people can speak up and admit mistakes without fear of blame. Thanking early honesty and fixing the problem encourages the openness that lets issues surface while they are still small.",
 );
 mc(
   "People",
@@ -9860,14 +9860,14 @@ mc(
 );
 mc(
   "People",
-  "New staff on a passport office project lack a needed skill. What people-focused action best addresses this?",
-  "Plan to build the capability through training or partnering",
+  "Why agree the team's ways of working early rather than letting them emerge informally?",
+  "Shared expectations for decisions and communication reduce friction as pressure rises",
   [
-    "Proceed without the skill and hope for the best",
-    "Cancel the project because the skill is missing",
-    "Give the work to whoever is least busy",
+    "To prevent anyone from challenging the plan later",
+    "So the loudest member can set the rules for everyone",
+    "Because ways of working cannot be changed once agreed",
   ],
-  "The people element expects the project to ensure it has the capability to deliver. Planning to close a skills gap is constructive; ignoring or misallocating it sets the project up to fail.",
+  "Agreeing ways of working early gives the team a shared basis for decisions, information flow and raising blockers. That shared understanding holds up under pressure; it is a living agreement, not a ban on challenge.",
 );
 two(
   "People",
@@ -9949,14 +9949,14 @@ mc(
 );
 mc(
   "Starting and initiating",
-  "Which would be inappropriate during 'starting up a project'?",
-  "Producing the detailed project plan",
+  "Why should 'starting up a project' be kept short and lightweight?",
+  "It is a viability check, so effort stays proportionate until initiation is authorised",
   [
-    "Appointing the executive",
-    "Producing the project brief",
-    "Producing the initiation stage plan",
+    "Because it must produce the detailed project plan",
+    "Because every product must be fully defined in it",
+    "Because corporate management forbids any planning",
   ],
-  "Starting up produces the brief and initiation stage plan, not the detailed project plan. The detailed project plan is produced during initiation, within the PID.",
+  "Starting up is a pre-project filter to avoid wasting effort on unviable proposals. It produces the brief and appointments, not detailed plans — that work belongs in initiation.",
 );
 mc(
   "Starting and initiating",
@@ -10018,9 +10018,9 @@ mc(
   "What is the risk if stage boundaries are skipped?",
   "Loss of board control and continued-justification checks",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Only a small increase in reporting effort",
+    "A shorter project plan with no loss of control",
+    "Less need for stage tolerances",
   ],
   "Stage boundaries give the board go/no-go control and a check that the project remains justified. Skipping them removes that control and risks continuing an unjustified project.",
 );
@@ -10062,9 +10062,9 @@ mc(
   "A MOT centre project's costs double. What is the risk if the business case is not reviewed?",
   "Continuing an unjustified project",
   [
-    "Automatic benefits realisation",
-    "A faster closure",
-    "A smaller risk register",
+    "The project closes automatically once costs rise",
+    "Benefits grow to offset the higher costs",
+    "The supplier absorbs the extra cost",
   ],
   "Continued business justification requires reassessing the balance of costs, benefits and risks when they change. Doubling costs may erode justification, so failing to review risks continuing an unjustified project.",
 );
@@ -10184,9 +10184,9 @@ mc(
   "What is the risk if the executive and project manager roles are confused?",
   "Unclear accountability for the investment versus delivery",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Faster decisions with no loss of accountability",
+    "Clearer ownership because the roles are merged",
+    "Less need for a project board",
   ],
   "The executive is accountable for the investment and owns the business case; the project manager runs day-to-day delivery. Confusing them blurs accountability for the decision versus the execution.",
 );
@@ -10217,9 +10217,9 @@ mc(
   "What is the risk of having no project assurance?",
   "The board's interests go unchecked and problems are missed",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller risk register",
+    "Quicker delivery because there is less checking",
+    "The project manager gains an independent check",
+    "Fewer issues raised, so quality improves",
   ],
   "Project assurance gives the board an independent check that the project is being conducted properly for each interest. Without it, problems and drift go unchecked until they become crises.",
 );
@@ -10273,9 +10273,9 @@ mc(
   "What is the risk of having no product descriptions?",
   "No shared, testable definition of done",
   [
-    "Faster delivery with no downside",
-    "Automatic quality assurance",
-    "A smaller business case",
+    "Less documentation with no loss of quality",
+    "Quality assurance is no longer needed",
+    "The team agrees criteria informally, so nothing is lost",
   ],
   "Product descriptions define each product's purpose, criteria and checking method. Without them the team has no shared, testable definition of acceptable, so quality is left to chance.",
 );
@@ -10292,23 +10292,23 @@ mc(
 );
 mc(
   "Plans",
-  "Which would be inappropriate in a work package?",
-  "The project's overall business case",
+  "A team manager thinks a work package's time tolerance is too tight to deliver safely. What should they do?",
+  "Negotiate the tolerance with the project manager before accepting the work package",
   [
-    "The products to be delivered",
-    "The reporting requirements",
-    "The constraints and tolerances",
+    "Accept it and raise an exception report as soon as work starts",
+    "Widen the tolerance themselves and inform the board afterwards",
+    "Refuse the work and ask the board to reassign the package",
   ],
-  "A work package defines the products, constraints, reporting and tolerances for a piece of work. The overall business case sits at project level, owned by the executive, not in a work package.",
+  "Work packages are agreed, not imposed. If a tolerance is unrealistic, the team manager negotiates with the project manager before acceptance; tolerances cannot be changed unilaterally once agreed.",
 );
 mc(
   "Plans",
   "What is the risk of estimating without considering dependencies?",
   "An unrealistic schedule",
   [
-    "A faster project with no downside",
-    "Automatic benefits realisation",
-    "A smaller risk register",
+    "A shorter schedule with no added risk",
+    "More accurate estimates because there is less detail",
+    "Automatic resource levelling",
   ],
   "Dependencies determine the sequence and shortest possible duration. Estimating without them ignores constraints that drive the schedule, producing an unrealistic plan.",
 );
@@ -10361,9 +10361,9 @@ mc(
   "What is the risk of having no quality planning?",
   "Products are built without agreed criteria",
   [
-    "Faster delivery with no downside",
-    "Automatic quality assurance",
-    "A smaller business case",
+    "Products reach acceptable quality by default",
+    "Quality assurance replaces the need for criteria",
+    "The board approves quality implicitly",
   ],
   "Quality planning defines the criteria and methods before delivery. Without it, products are built without a shared, testable definition of acceptable, so quality is left to chance.",
 );
@@ -10394,9 +10394,9 @@ mc(
   "What is the risk of accepting off-specification products without a concession?",
   "Uncontrolled lowering of standards",
   [
-    "Faster delivery with no downside",
-    "Automatic quality assurance",
-    "A smaller business case",
+    "Acceptance is faster with no quality impact",
+    "The product is automatically reclassified as acceptable",
+    "Quality assurance covers the shortfall",
   ],
   "A concession is an authorised decision to accept an off-specification product after assessing impact. Accepting without one lowers standards silently and loses control of quality.",
 );
@@ -10472,9 +10472,9 @@ mc(
   "What is the risk of having no risk register?",
   "Risks are forgotten and unmanaged",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Less administration with no added exposure",
+    "Risks are managed informally, so nothing is lost",
+    "The business case absorbs the uncertainty",
   ],
   "The risk register records each risk's assessment, owner and response so they are actively tracked. Without it, risks are forgotten and unmanaged until they become issues.",
 );
@@ -10505,9 +10505,9 @@ mc(
   "What is the risk of not reassessing risks?",
   "Outdated responses to changed circumstances",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Responses stay valid because risks are fixed",
+    "Less review effort with no added exposure",
+    "The risk budget covers any change",
   ],
   "Risks change as the project progresses, so they are reassessed continuously and at stage boundaries. Without reassessment, responses become outdated and the project is exposed to changed circumstances.",
 );
@@ -10560,9 +10560,9 @@ mc(
   "What is the risk of having no issue register?",
   "Issues are lost and uncontrolled",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Issues resolve themselves without a record",
+    "Less administration with no loss of control",
+    "Change control works without a record",
   ],
   "The issue register records every issue's type, status, assessment and decision so they are tracked and controlled. Without it, issues are lost and change is uncontrolled.",
 );
@@ -10593,9 +10593,9 @@ mc(
   "What is the risk of uncontrolled changes?",
   "Baselined products drift without oversight",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Products improve because changes are unrestricted",
+    "Faster delivery with no loss of control",
+    "The baseline updates itself automatically",
   ],
   "Change control keeps baselined products stable by assessing and authorising changes. Without it, products drift without oversight, breaking the baseline and knock-on plans.",
 );
@@ -10648,9 +10648,9 @@ mc(
   "What is the risk of having no tolerances?",
   "No clear delegated authority or escalation trigger",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Managers use judgement, so escalation is unchanged",
+    "Faster decisions with no loss of control",
+    "The board decides everything more efficiently",
   ],
   "Tolerances define delegated authority and the trigger for escalation under manage by exception. Without them, managers have no clear limits and breaches are not escalated consistently.",
 );
@@ -10681,9 +10681,9 @@ mc(
   "What is the risk of not comparing forecasts to the baseline?",
   "Breaches are missed until too late",
   [
-    "Faster delivery with no downside",
-    "Automatic benefits realisation",
-    "A smaller business case",
+    "Forecasts are accurate without a reference",
+    "Less reporting with no loss of control",
+    "Breaches surface automatically at closure",
   ],
   "Comparing forecasts to the baseline reveals likely breaches early so the manager can act or escalate. Without it, breaches are missed until too late to correct within authority.",
 );
@@ -10744,14 +10744,14 @@ mc(
 );
 mc(
   "Tailoring",
-  "A Foundation question asks what to do 'FIRST'. What should you do?",
-  "Identify the immediate next prescribed action, not a later one",
+  "Why should tailoring be reviewed at stage boundaries rather than fixed at initiation?",
+  "Because the project's context, risks and understanding can change as it progresses",
   [
-    "Pick the most senior role's action",
-    "Choose the longest option",
-    "Assume the board always decides first",
+    "Because the principles must eventually be dropped",
+    "Because tailoring is only valid at closure",
+    "Because the board cannot approve a fixed approach",
   ],
-  "'First' questions test the sequence: identify where the project is in the lifecycle and the immediate next prescribed action for that role and process, rather than a later or more senior step.",
+  "Tailoring is revisited as the project evolves: new risks, changed context or better understanding may call for different roles, products or controls. The principles still apply throughout.",
 );
 mc(
   "Tailoring",
@@ -10845,15 +10845,15 @@ mc(
 );
 two(
   "Principles",
-  "Which two are reasons the principles are universal?",
+  "Which two statements about 'manage by stages' are correct?",
   [
-    "They underpin good project governance.",
-    "They apply regardless of the project's scale or type.",
-    "They only apply to large, complex projects.",
-    "They are optional on small projects.",
+    "The project is planned, monitored and controlled stage by stage.",
+    "A project must have at least two management stages: initiation and at least one delivery stage.",
+    "Every management stage must last the same number of days.",
+    "The board authorises all stages in a single decision at the start.",
   ],
   [1, 2],
-  "The seven principles underpin good governance and apply to every PRINCE2 project regardless of scale or type. What is tailored is the practices, processes, roles and documentation — never the principles.",
+  "Manage by stages breaks the project into manageable chunks with a go/no-go decision at each boundary. At minimum there is an initiation stage and one delivery stage; stage lengths vary with risk and decision points.",
 );
 mc(
   "People",
@@ -10901,14 +10901,14 @@ mc(
 );
 mc(
   "People",
-  "Scientists on a tidal energy project question the project manager's authority. What is the most constructive response?",
-  "Respect their expertise and clarify the roles and decision rights",
+  "How should a leader handle specialist expertise they do not personally have?",
+  "Respect the specialist's expertise and involve them in decisions within their domain",
   [
-    "Assert authority without explanation",
-    "Dismiss their expertise as irrelevant",
-    "Hand all decisions to the scientists",
+    "Overrule specialists to assert authority",
+    "Assume seniority equals technical knowledge",
+    "Exclude experts so decisions stay simple",
   ],
-  "Constructive leadership respects specialist expertise while clarifying who decides what, preserving the relationship and the project's accountability rather than escalating a power struggle.",
+  "No leader knows everything. Respecting specialist expertise and involving experts in their domain produces better decisions and keeps specialists engaged; overruling or excluding them wastes the knowledge the project depends on.",
 );
 mc(
   "People",
@@ -10923,36 +10923,36 @@ mc(
 );
 mc(
   "People",
-  "Landowners distrust a rewilding project after a previous scheme failed. What best rebuilds trust?",
-  "Be transparent about progress and follow through on commitments",
+  "Why is consistency between words and actions important for a leader?",
+  "It builds credibility so people trust what the leader says",
   [
-    "Over-promise benefits to win them round",
-    "Hide bad news until it can no longer be concealed",
-    "Tell landowners the past is irrelevant",
+    "It lets the leader avoid making commitments",
+    "It guarantees everyone agrees with the plan",
+    "It removes the need for transparency",
   ],
-  "Trust is rebuilt through transparency and reliability — being honest about progress and keeping commitments. Over-promising or concealment destroys trust when reality surfaces.",
+  "When actions match words, people learn the leader can be relied on, and credibility grows. Gaps between the two teach people to discount what the leader says, whatever the intent.",
 );
 mc(
   "People",
-  "Which is NOT inclusive leadership on an urban tree planting project?",
-  "Letting the loudest discipline decide everything",
+  "A quiet team member has relevant expertise but rarely speaks in meetings. What should the leader do?",
+  "Create space and invite their input directly so their expertise shapes decisions",
   [
-    "Actively drawing out quieter voices",
-    "Valuing different disciplines' perspectives",
-    "Making space for people to challenge ideas",
+    "Assume their silence means they agree with the majority",
+    "Let the louder members continue to make the decisions",
+    "Ask them to leave technical decisions to senior staff",
   ],
-  "Inclusive leadership deliberately uses diverse perspectives and makes space for quieter voices. Defaulting to the loudest wastes the team's range of insight, so it is not inclusive.",
+  "Inclusive leadership actively draws out quieter voices rather than equating silence with agreement. Inviting the expert's input directly uses insight that would otherwise be lost to the loudest contributors.",
 );
 mc(
   "People",
-  "A cycle superhighway project's team is burned out mid-delivery. What helps most?",
-  "Recognise contribution and protect a sustainable pace",
+  "What is a sign that a team's pace of work is unsustainable?",
+  "Rising errors, fatigue and disengagement that signal the pace cannot continue",
   [
-    "Apply relentless deadline pressure",
-    "Keep the purpose vague so people focus on tasks",
-    "Wait until closure to give any recognition",
+    "Faster delivery with no change in quality",
+    "More ideas being raised in meetings",
+    "Improved morale across the team",
   ],
-  "Lasting motivation comes from purpose, timely recognition and a sustainable pace. Relentless pressure burns people out, and delayed recognition erodes engagement.",
+  "An unsustainable pace shows up as rising errors, fatigue and disengagement — output bought at the cost of quality and people. Spotting the signs early lets the leader protect a pace the team can maintain to the end.",
 );
 mc(
   "People",
@@ -10967,26 +10967,26 @@ mc(
 );
 mc(
   "People",
-  "New staff on a school meals kitchen project lack a needed skill. What people-focused action best addresses this?",
-  "Plan to build the capability through training or partnering",
+  "A setback has dented the team's morale. What is the most constructive people-focused response?",
+  "Acknowledge the setback honestly, refocus on achievable next steps and recognise effort",
   [
-    "Proceed without the skill and hope for the best",
-    "Cancel the project because the skill is missing",
-    "Give the work to whoever is least busy",
+    "Blame the team publicly so they try harder next time",
+    "Ignore morale and push for longer hours until it passes",
+    "Insist the setback never happened to keep spirits up",
   ],
-  "The people element expects the project to ensure it has the capability to deliver. Planning to close a skills gap is constructive; ignoring or misallocating it sets the project up to fail.",
+  "Leading through a setback means being honest about what happened, restoring a clear short-term focus and recognising effort. Blame, denial or relentless pressure erode the psychological safety and motivation the team needs to recover.",
 );
 two(
   "People",
-  "Which two help a hospital pharmacy team adapt to automation?",
+  "Which two help a newly formed team move through the 'storming' stage?",
   [
-    "Explaining the rationale for the change.",
-    "Involving the team in planning how to implement it.",
-    "Imposing the change silently to avoid debate.",
-    "Punishing anyone who questions the change.",
+    "Agreeing shared ways of working for decisions and communication.",
+    "Facilitating open discussion of the differences that have emerged.",
+    "Suppressing all disagreement to keep the peace.",
+    "Letting the loudest member set the rules for everyone.",
   ],
   [1, 2],
-  "People adapt to change when they understand why it is happening and have a hand in shaping it. Silent imposition and punishing questions breed resistance and undermine the change.",
+  "In storming, differences surface as the team works out how to collaborate. Agreeing ways of working and discussing differences openly moves the team toward norming and performing; suppressing conflict or letting one voice dominate stalls it.",
 );
 mc(
   "Starting and initiating",
@@ -11034,14 +11034,14 @@ mc(
 );
 mc(
   "Starting and initiating",
-  "Which best describes the project brief?",
-  "An outline giving the board a basis to decide whether to authorise initiation",
+  "At the end of initiation the board authorises the project. What does this authorisation cover?",
+  "The project plan and the first delivery stage — later stages are authorised one at a time",
   [
-    "The detailed plan for delivering all products",
-    "The report evaluating project closure",
-    "The record of work-package progress",
+    "Every remaining stage in a single decision",
+    "Only the initiation stage itself",
+    "The handover of the final products to users",
   ],
-  "The project brief captures the outline scope, purpose, costs and timescales so the board can make an informed decision on whether to authorise initiation. The detailed PID comes during initiation.",
+  "Authorising the project commits to the project plan and the first delivery stage. Subsequent stages are authorised individually at stage boundaries, keeping control with the board throughout.",
 );
 mc(
   "Starting and initiating",
@@ -11332,15 +11332,15 @@ mc(
 );
 two(
   "Organising",
-  "Which two are project management team roles?",
+  "Which two statements about project assurance are correct?",
   [
-    "Team manager",
-    "Project support",
-    "Executive",
-    "Senior supplier",
+    "Supplier assurance checks that the delivery side is feasible and properly resourced.",
+    "Project assurance is independent of the project manager.",
+    "Supplier assurance is performed by the project manager.",
+    "Project assurance administers the issue register day to day.",
   ],
   [1, 2],
-  "Team managers and project support are part of the project management team. The executive and senior supplier sit on the project board, which is accountable for the project's success.",
+  "Project assurance covers business, user and supplier interests and is independent of the project manager. Supplier assurance acts for the senior supplier; administering the issue register is a project support task.",
 );
 mc(
   "Plans",
@@ -11498,14 +11498,14 @@ mc(
 );
 mc(
   "Quality",
-  "Which best describes a quality review?",
-  "A technique to assess a product against its criteria with the right people",
+  "In a quality review, what does the administrator do?",
+  "Records the review results and tracks the agreed actions",
   [
-    "A board decision to authorise the next stage",
-    "A report of work-package progress",
-    "The trigger for starting up",
+    "Presents the product and answers questions about it",
+    "Chairs the meeting and keeps it focused on defects",
+    "Assesses the product against its criteria",
   ],
-  "A quality review brings the right people — chair, presenter, reviewers and administrator — to assess a product against its quality criteria and agree actions where it falls short. It is a quality control technique.",
+  "The administrator records the results and administers the follow-up of agreed actions. The chair runs the meeting, the presenter walks the product through, and the reviewers assess it and raise defects.",
 );
 mc(
   "Quality",
@@ -11851,14 +11851,14 @@ mc(
 );
 mc(
   "Tailoring",
-  "A Foundation question asks for the 'MAIN' purpose. What should you do?",
-  "Choose the primary reason, not a secondary effect",
+  "A small, low-risk project applies every process and product in full detail. What is the likely result?",
+  "Unnecessary overhead that slows delivery without adding useful control",
   [
-    "Pick the longest option",
-    "Pick the first option",
-    "Assume all options are equally correct",
+    "Stronger control that always justifies the extra effort",
+    "Faster delivery because every step is documented",
+    "No effect, because tailoring is optional",
   ],
-  "'Main purpose' questions have one best answer: the primary reason for the concept, not a secondary effect or a true-but-minor point. Identify the core purpose the method intends.",
+  "Tailoring scales the method to the project. Applying full detail to a small, low-risk project adds bureaucracy without proportionate benefit; the aim is enough control, not maximum paperwork.",
 );
 mc(
   "Tailoring",
