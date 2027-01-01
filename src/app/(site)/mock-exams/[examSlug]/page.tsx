@@ -30,6 +30,7 @@ export async function generateMetadata({
   return {
     title: exam.title,
     description: exam.description,
+    alternates: { canonical: `/mock-exams/${examSlug}` },
   };
 }
 

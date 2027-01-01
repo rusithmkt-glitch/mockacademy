@@ -42,6 +42,7 @@ export const metadata: Metadata = {
   title: "Free PRINCE2 Foundation and Practitioner learning",
   description:
     "Study PRINCE2 7th edition and PRINCE2 Agile for free: Foundation and Practitioner courses for both, with illustrated sessions, knowledge checks and mock exams.",
+  alternates: { canonical: "/learning" },
 };
 
 function CoursePickerPanel({

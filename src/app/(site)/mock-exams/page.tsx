@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   title: "Free PRINCE2, ITIL and IELTS mock exams",
   description:
     "Free mock exams: a fixed 60-question PRINCE2 Foundation paper, a random simulator, an open-book Practitioner paper worth 68 marks, PRINCE2 Agile Foundation and Practitioner papers against the Digital Shopfront, an ITIL 5 Foundation simulator and an IELTS Academic Reading test with three original passages.",
+  alternates: { canonical: "/mock-exams" },
 };
 
 export const instant = false;

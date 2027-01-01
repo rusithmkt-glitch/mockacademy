@@ -6,7 +6,9 @@ import { courses } from "@/data/courses";
 const base = "https://www.mockacademy.org";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // Stable dates: a lastmod that is "now" on every fetch teaches Google to ignore it.
+  const siteUpdated = new Date("2027-01-01");
+  const coursesUpdated = new Date("2026-12-03");
   const staticRoutes = [
     "",
     "/learning",
@@ -20,13 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes.map((route) => ({
       url: `${base}${route}`,
-      lastModified: now,
+      lastModified: siteUpdated,
       changeFrequency: "weekly" as const,
       priority: route === "" ? 1 : 0.8,
     })),
     ...examSets.map((exam) => ({
       url: `${base}/mock-exams/${exam.slug}`,
-      lastModified: now,
+      lastModified: siteUpdated,
       changeFrequency: "weekly" as const,
       priority: 0.9,
     })),
@@ -40,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entry.course.modules.flatMap((courseModule) =>
         courseModule.sessions.map((session) => ({
           url: `${base}/learning/${entry.course.slug}/${courseModule.slug}/${session.slug}`,
-          lastModified: now,
+          lastModified: coursesUpdated,
           changeFrequency: "monthly" as const,
           priority: 0.6,
         })),
